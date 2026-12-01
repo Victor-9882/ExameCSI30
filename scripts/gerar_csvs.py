@@ -2,17 +2,17 @@
 import csv
 from pathlib import Path
 
-PASTA = Path(__file__).resolve().parent
+RAIZ = Path(__file__).resolve().parent.parent
 TABELAS = {
-    'episodio': ('episodios.csv', 7),
-    'avaliacao_publico': ('avaliacoes.csv', 7),
-    'personagem': ('personagens.csv', 9),
-    'arco': ('dados_anime/arcos.csv', 7),
+    'episodio': ('dados/episodios.csv', 7),
+    'avaliacao_publico': ('dados/avaliacoes.csv', 7),
+    'personagem': ('dados/personagens.csv', 9),
+    'arco': ('dados/arcos.csv', 7),
 }
 
 
 def exportar():
-    with (PASTA / 'backup_animes_analitico.sql').open(encoding='utf-8') as sql:
+    with (RAIZ / 'banco' / 'backup_animes_analitico.sql').open(encoding='utf-8') as sql:
         for linha in sql:
             if not linha.startswith('COPY public.'):
                 continue
@@ -21,7 +21,7 @@ def exportar():
                 continue
             arquivo, largura = TABELAS[tabela]
             colunas = linha.split('(', 1)[1].split(')', 1)[0].split(', ')[:largura]
-            with (PASTA / arquivo).open('w', encoding='utf-8', newline='') as saida:
+            with (RAIZ / arquivo).open('w', encoding='utf-8', newline='') as saida:
                 writer = csv.writer(saida, lineterminator='\n')
                 writer.writerow(colunas)
                 for registro in sql:

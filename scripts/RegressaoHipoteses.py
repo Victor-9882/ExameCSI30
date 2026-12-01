@@ -26,15 +26,16 @@ import numpy as np
 import pandas as pd
 import statsmodels.formula.api as smf
 
-PASTA = Path(__file__).resolve().parent
-PASTA_IMG = PASTA / 'imagens'
+RAIZ = Path(__file__).resolve().parent.parent
+PASTA = RAIZ / 'dados'
+PASTA_IMG = RAIZ / 'relatorio' / 'imagens'
 PASTA_IMG.mkdir(exist_ok=True)
 
 
 # ─── 1. Carregamento dos dados ───────────────────────────────────────────────
 def ler_copy_do_backup(tabela):
     """Lê o bloco COPY de uma tabela no backup .sql (pg_dump em texto)."""
-    texto = (PASTA / 'backup_animes_analitico.sql').read_text(encoding='utf-8')
+    texto = (RAIZ / 'banco' / 'backup_animes_analitico.sql').read_text(encoding='utf-8')
     m = re.search(rf'^COPY public\.{tabela} \((.*?)\) FROM stdin;\n(.*?)^\\\.$', texto, re.S | re.M)
     colunas = [c.strip() for c in m.group(1).split(',')]
     linhas = [l.split('\t') for l in m.group(2).splitlines()]

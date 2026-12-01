@@ -27,7 +27,7 @@ np.random.seed(seed)
 sns.set_theme(style='whitegrid')
 
 # ─── 1. Carregamento dos dados (CSV ou PostgreSQL animes_analitico) ──────────
-pasta = Path(__file__).resolve().parent
+pasta = Path(__file__).resolve().parent.parent / 'dados'
 if os.getenv('DATABASE_URL'):
     from sqlalchemy import create_engine
     engine = create_engine(os.environ['DATABASE_URL'])

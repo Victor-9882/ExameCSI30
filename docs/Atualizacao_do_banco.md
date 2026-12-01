@@ -22,13 +22,13 @@ O gerador usava a semente 42 e atribuía a cada arco uma nota-base e um volume-b
 - Os votos rotulados IMDb eram o volume-base multiplicado por um fator uniforme entre 0,8 e 1,35, com truncamento para inteiro e mínimo de 500.
 - A nota rotulada MyAnimeList era a primeira nota menos um valor uniforme entre 0,05 e 0,25, limitada ao intervalo de 3,8 a 9,9. Os votos eram os votos IMDb simulados multiplicados por um fator entre 1,1 e 1,5, com mínimo de 800.
 
-O código e o banco anteriores permitem reproduzir e inspecionar essa etapa. [Gerador histórico](DadosAntigos/gerador_sintetico.py) · [Backup histórico](DadosAntigos/backup_sintetico.sql)
+O código e o banco anteriores permitem reproduzir e inspecionar essa etapa. [Gerador histórico](../dados/sintetico_antigo/gerador_sintetico.py) · [Backup histórico](../dados/sintetico_antigo/backup_sintetico.sql)
 
 ## Como os episódios foram identificados
 
-Cruzei o vínculo entre série e episódio de `title.episode` com os títulos de `title.basics` e os campos `averageRating` e `numVotes` de `title.ratings`. A chave externa é o identificador IMDb do episódio. Para associá-lo à numeração geral do projeto, ordenei as temporadas e seus episódios dentro de cada série, conferi as contagens e tratei recapitulações e especiais explicitamente. As fontes de transmissão e os guias de narrativa serviram à auditoria editorial. Os votos vêm do IMDb. [Documentação dos datasets IMDb](https://developer.imdb.com/non-commercial-datasets/) · [Cobertura e ajustes por obra](dados_anime/cobertura_imdb.csv)
+Cruzei o vínculo entre série e episódio de `title.episode` com os títulos de `title.basics` e os campos `averageRating` e `numVotes` de `title.ratings`. A chave externa é o identificador IMDb do episódio. Para associá-lo à numeração geral do projeto, ordenei as temporadas e seus episódios dentro de cada série, conferi as contagens e tratei recapitulações e especiais explicitamente. As fontes de transmissão e os guias de narrativa serviram à auditoria editorial. Os votos vêm do IMDb. [Documentação dos datasets IMDb](https://developer.imdb.com/non-commercial-datasets/) · [Cobertura e ajustes por obra](../dados/auditoria/cobertura_imdb.csv)
 
-Em One Piece, a comparação cobre os episódios 1 a 1.085 da série `tt0388629`. O primeiro episódio, por exemplo, tinha nota simulada 7,70 e 3.044 votos simulados. O registro real `tt0947442` tinha nota 8,4 e 43.932 votos na coleta. [Cruzamento dos 1.085 episódios](dados_anime/one_piece_avaliacoes_imdb.csv)
+Em One Piece, a comparação cobre os episódios 1 a 1.085 da série `tt0388629`. O primeiro episódio, por exemplo, tinha nota simulada 7,70 e 3.044 votos simulados. O registro real `tt0947442` tinha nota 8,4 e 43.932 votos na coleta. [Cruzamento dos 1.085 episódios](../dados/auditoria/one_piece_avaliacoes_imdb.csv)
 
 | Anime | Episódios com nota e votos | Ajuste de numeração |
 |---|---:|---|
@@ -56,7 +56,7 @@ Em One Piece, a comparação cobre os episódios 1 a 1.085 da série `tt0388629`
 
 ## Arcos revisados
 
-Dos 89 registros auditados, 32 tinham faixas compatíveis, 19 apresentavam divergência de limite ou nome e 38 seguiam uma convenção de agrupamento. Em One Piece, usei as grandes divisões do guia oficial e identifiquei os blocos intermediários. Em Black Clover, ampliei o nome do bloco 73–129 para abranger a seleção dos Cavaleiros Reais e a reencarnação dos elfos. A tabela mostra cada faixa criada, renomeada ou redimensionada. [Auditoria com fontes por arco](dados_anime/auditoria_arcos.csv) · [Guia oficial de One Piece](https://one-piece.com/story/) · [Cadastro final](dados_anime/arcos.csv)
+Dos 89 registros auditados, 32 tinham faixas compatíveis, 19 apresentavam divergência de limite ou nome e 38 seguiam uma convenção de agrupamento. Em One Piece, usei as grandes divisões do guia oficial e identifiquei os blocos intermediários. Em Black Clover, ampliei o nome do bloco 73–129 para abranger a seleção dos Cavaleiros Reais e a reencarnação dos elfos. A tabela mostra cada faixa criada, renomeada ou redimensionada. [Auditoria com fontes por arco](../dados/auditoria/auditoria_arcos.csv) · [Guia oficial de One Piece](https://one-piece.com/story/) · [Cadastro final](../dados/arcos.csv)
 
 | Anime | Arco atual | Faixa anterior do mesmo ID | Faixa atual |
 |---|---|---:|---:|
@@ -113,7 +113,7 @@ Dos 89 registros auditados, 32 tinham faixas compatíveis, 19 apresentavam diver
 
 ## Estreias de personagens
 
-A auditoria encontrou 31 divergências diretas, 15 casos dependentes do critério e dois inicialmente inconclusivos. Quatro registros ficaram com a estreia em aberto. Para Cell, contei a forma imperfeita no episódio 141. Para Geto, contei a aparição do próprio indivíduo na série. Haise permanece como identidade de Ken Kaneki e conta uma única vez na métrica de novos personagens. Corrigi também o nome de Toguro Caçula. Nas tabelas abaixo, os números correspondem ao episódio dentro do anime. No banco, os campos apontam para a chave do episódio. [Auditoria com uma fonte por personagem](dados_anime/auditoria_estreias.csv) · [Cadastro final de personagens](personagens.csv)
+A auditoria encontrou 31 divergências diretas, 15 casos dependentes do critério e dois inicialmente inconclusivos. Quatro registros ficaram com a estreia em aberto. Para Cell, contei a forma imperfeita no episódio 141. Para Geto, contei a aparição do próprio indivíduo na série. Haise permanece como identidade de Ken Kaneki e conta uma única vez na métrica de novos personagens. Corrigi também o nome de Toguro Caçula. Nas tabelas abaixo, os números correspondem ao episódio dentro do anime. No banco, os campos apontam para a chave do episódio. [Auditoria com uma fonte por personagem](../dados/auditoria/auditoria_estreias.csv) · [Cadastro final de personagens](../dados/personagens.csv)
 
 | Anime | Personagem | Estreia anterior | Estreia adotada | Apresentação posterior | Observação |
 |---|---|---:|---:|---:|---|
@@ -169,10 +169,10 @@ A auditoria encontrou 31 divergências diretas, 15 casos dependentes do critéri
 
 ## Entrega e verificação
 
-- Atualizei as tabelas de avaliações, episódios, personagens e arcos. Conferi uma avaliação por episódio, identificadores IMDb únicos, notas e votos preenchidos, faixas contíguas em cada arco e vínculos de estreia dentro do mesmo anime. [Avaliações](avaliacoes.csv) · [Episódios](episodios.csv)
+- Atualizei as tabelas de avaliações, episódios, personagens e arcos. Conferi uma avaliação por episódio, identificadores IMDb únicos, notas e votos preenchidos, faixas contíguas em cada arco e vínculos de estreia dentro do mesmo anime. [Avaliações](../dados/avaliacoes.csv) · [Episódios](../dados/episodios.csv)
 - Ajustei a visão analítica para que cada episódio tenha o mesmo peso na média do arco, mesmo quando vários personagens estreiam juntos. As contagens de personagens excluem aliases e estreias sem episódio definido.
-- Apliquei a migração ao backup original em um PostgreSQL 16 isolado, gerei um novo dump e restaurei esse dump em um segundo banco vazio. A migração verifica a assinatura das avaliações sintéticas antes de substituí-las. O dump completo serve para instalação em banco vazio. [Migração SQL](atualizar_banco.sql) · [Backup atualizado](backup_animes_analitico.sql)
-- O gerador de CSVs agora exporta o backup atualizado. Os dois scripts de análise passaram a consumir as avaliações reais do IMDb e a tratar aliases. As figuras e o relatório estatístico anteriores refletem a base usada na época. Os modelos estatísticos não foram reestimados nesta atualização. [Exportador](gerar_csvs.py) · [Análise de resultados](AnaliseResultados.py) · [Regressões](RegressaoHipoteses.py)
+- Apliquei a migração ao backup original em um PostgreSQL 16 isolado, gerei um novo dump e restaurei esse dump em um segundo banco vazio. A migração verifica a assinatura das avaliações sintéticas antes de substituí-las. O dump completo serve para instalação em banco vazio. [Migração SQL](../banco/atualizar_banco.sql) · [Backup atualizado](../banco/backup_animes_analitico.sql)
+- O gerador de CSVs agora exporta o backup atualizado. Os dois scripts de análise passaram a consumir as avaliações reais do IMDb e a tratar aliases. As figuras e o relatório estatístico anteriores refletem a base usada na época. Os modelos estatísticos não foram reestimados nesta atualização. [Exportador](../scripts/gerar_csvs.py) · [Análise de resultados](../scripts/AnaliseResultados.py) · [Regressões](../scripts/RegressaoHipoteses.py)
 
 ### Instância ativa
 
