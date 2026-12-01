@@ -77,7 +77,7 @@ df['data_exibicao'] = pd.to_datetime(df['data_exibicao'])
 df['trimestre'] = df['data_exibicao'].dt.quarter
 df['estreias'] = df['id_episodio'].map(pers['id_episodio_estreia'].value_counts()).fillna(0)
 df['filler'] = (df['tipo_canonico'] == 'Filler').astype(int)
-df['misto'] = (df['tipo_canonico'] == 'Misto').astype(int)
+df['recap'] = (df['tipo_canonico'] == 'Recap').astype(int)   # recapitulação (marcação do MyAnimeList)
 
 df = df.sort_values(['id_arco', 'numero_geral']).reset_index(drop=True)
 g = df.groupby('id_arco')
@@ -90,7 +90,7 @@ df['ano_estreia_arco'] = g['data_exibicao'].transform('min').dt.year
 # Base no nível do arco (uma linha por arco)
 arcos = df.groupby('id_arco').agg(
     nota=('nota', 'mean'), log_votos=('log_votos', 'mean'), id_anime=('id_anime', 'first'),
-    pct_filler=('filler', 'mean'), misto=('misto', 'max'), densidade_pers=('densidade_pers', 'first'),
+    pct_filler=('filler', 'mean'), recap=('recap', 'max'), densidade_pers=('densidade_pers', 'first'),
     log_duracao=('log_duracao', 'first'), ordem_cronologica=('ordem_cronologica', 'first'),
     ano_estreia_arco=('ano_estreia_arco', 'first')).reset_index()
 arcos['pct_filler'] *= 100   # em pontos percentuais
@@ -115,16 +115,16 @@ for resp in ['nota', 'log_votos']:
 # ─── 4. Modelo de episódio: efeitos dentro do arco ───────────────────────────
 # Efeito fixo de arco absorve tudo que é constante no arco (qualidade da história,
 # obra, emissora, época). Erros-padrão agrupados por arco.
-TERMOS_EP = ['filler', 'climax', 'estreias', 'C(trimestre)[T.2]', 'C(trimestre)[T.3]', 'C(trimestre)[T.4]']
+TERMOS_EP = ['filler', 'recap', 'climax', 'estreias', 'C(trimestre)[T.2]', 'C(trimestre)[T.3]', 'C(trimestre)[T.4]']
 print('\n' + '=' * 70, '\n2a. Episódio, efeito fixo de arco (EP agrupado por arco)')
 for resp in ['nota', 'log_votos']:
-    m = smf.ols(f'{resp} ~ filler + climax + estreias + C(trimestre) + C(id_arco)', df).fit(
+    m = smf.ols(f'{resp} ~ filler + recap + climax + estreias + C(trimestre) + C(id_arco)', df).fit(
         cov_type='cluster', cov_kwds={'groups': df['id_arco']})
     print(f'\n  Resposta: {resp}  (R² = {m.rsquared:.3f})')
     print(tabela_coef(m, TERMOS_EP).to_string())
 
 # ─── 5. Modelo de arco: efeitos entre arcos ──────────────────────────────────
-TERMOS_ARCO = ['pct_filler', 'misto', 'densidade_pers', 'log_duracao', 'ordem_cronologica', 'ano_estreia_arco']
+TERMOS_ARCO = ['pct_filler', 'recap', 'densidade_pers', 'log_duracao', 'ordem_cronologica', 'ano_estreia_arco']
 FORM_ARCO = ' + '.join(TERMOS_ARCO)
 print('\n' + '=' * 70, f'\n2b. Arco (n = {len(arcos)}), erros-padrão robustos HC3')
 for resp in ['nota', 'log_votos']:
@@ -139,7 +139,7 @@ for resp in ['nota', 'log_votos']:
 # ─── 6. Decomposição de Shapley (LMG) do R² ──────────────────────────────────
 GRUPOS = {
     'Episódio filler': ['filler'],
-    'Arco com episódio misto': ['arco_misto'],
+    'Episódio de recapitulação': ['recap'],
     'Últimos dois episódios': ['climax'],
     'Ano de estreia do arco': ['ano_estreia_arco'],
     'Duração do arco': ['log_duracao'],
@@ -148,7 +148,6 @@ GRUPOS = {
     'Estreias no episódio': ['estreias'],
     'Trimestre de exibição': ['tri_2', 'tri_3', 'tri_4'],
 }
-df['arco_misto'] = g['misto'].transform('max')
 for k in (2, 3, 4):
     df[f'tri_{k}'] = (df['trimestre'] == k).astype(int)
 
@@ -185,7 +184,7 @@ decomp = {}
 for resp in ['nota', 'log_votos']:
     y = df[resp].to_numpy(float)
     contrib, r2_obs = shapley_r2(y)
-    r2_total = smf.ols(f'{resp} ~ C(id_arco) + filler + climax + estreias + C(trimestre)', df).fit().rsquared
+    r2_total = smf.ols(f'{resp} ~ C(id_arco) + filler + recap + climax + estreias + C(trimestre)', df).fit().rsquared
     contrib['Ganho ao identificar o arco'] = r2_total - r2_obs
     contrib['Variação residual'] = 1 - r2_total
     decomp[resp] = contrib * 100

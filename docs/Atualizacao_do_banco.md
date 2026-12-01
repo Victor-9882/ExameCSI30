@@ -11,8 +11,8 @@ Em 30 de novembro de 2026, o projeto passou de 7.146 avaliações simuladas para
 | Obra, estúdio e emissora | Cadastros herdados do projeto. A auditoria concentrou-se nos episódios, nos arcos e nas estreias. |
 | Arco | Classificação editorial baseada nos guias registrados na auditoria. Algumas séries usam sagas amplas, temporadas ou blocos temáticos. |
 | Personagem | Primeira aparição identificável na série de TV, incluindo cenas breves, flashbacks e, quando registrado, voz, silhueta ou identidade alternativa. O banco registra estreias. Uma filmografia completa de aparições exigiria outra coleta. |
-| Datas de exibição e duração em dias | O gerador original avançava sete dias por episódio dentro de cada arco. A duração atual é a diferença entre a maior e a menor data cadastrada. Esses campos continuam aproximados. |
-| Canônico, misto ou filler | O gerador histórico simulava parte da classificação. Houve ajustes pontuais nos blocos identificados na revisão. A origem das demais marcações limita análises sobre filler. |
+| Datas de exibição e duração em dias | Data de exibição original no MyAnimeList (3.504 episódios) ou, onde o MAL não informa, na lista de episódios da Wikipédia (68 de Cavaleiros do Zodíaco e o especial 76 de Hajime no Ippo). A duração é a diferença entre a maior e a menor data do arco. Ver [Fillers e datas reais](#fillers-e-datas-reais). |
+| Canônico, filler ou recapitulação | Marcações oficiais Filler e Recap do MyAnimeList. Os demais episódios são canônicos. Exceção: a Saga de Asgard de Cavaleiros do Zodíaco (eps. 74–99), história original do anime que o MAL não marca, conta como filler. O valor `Misto` deixou de ser usado. |
 
 ### Como funcionava a simulação
 
@@ -167,12 +167,34 @@ A auditoria encontrou 31 divergências diretas, 15 casos dependentes do critéri
 | Steins;Gate | Itaru Hashida | 2 | 1 | — |  |
 | Sword Art Online | Asuna Yuuki | 2 | 1 | 2 | Breve aparição no 1 e apresentação no 2. |
 
+## Fillers e datas reais
+
+Uma segunda migração substituiu as duas últimas heranças do gerador sintético: a classificação dos episódios e as datas de exibição. [Migração SQL](../banco/atualizar_fillers_datas.sql) · [Auditoria por episódio](../dados/auditoria/auditoria_fillers_datas.csv)
+
+| Fonte | Uso | Script |
+|---|---|---|
+| MyAnimeList, páginas de episódios de 44 entradas (as temporadas ficam em entradas separadas) | Marcações Filler e Recap e data de exibição | [coletar_mal.py](../scripts/coletar_mal.py) → [mal_episodios.csv](../dados/fontes_externas/mal_episodios.csv) |
+| Wikipédia, listas de episódios de Saint Seiya e Hajime no Ippo | Datas que o MAL não informa | [coletar_datas_wikipedia.py](../scripts/coletar_datas_wikipedia.py) → [wikipedia_datas.csv](../dados/fontes_externas/wikipedia_datas.csv) |
+
+O casamento usa o anime e o número geral do episódio. Em 3.343 dos 3.572 episódios com correspondência no MAL, os títulos do IMDb e do MAL têm similaridade de pelo menos 0,6. Os casos abaixo disso são traduções diferentes do mesmo episódio. Em Yu-Gi-Oh!, por exemplo, a entrada japonesa do IMDb traduz literalmente o título original, e o MAL usa o título da dublagem.
+
+| Mudança | Episódios |
+|---|---:|
+| Canônico → Filler | 136 |
+| Filler → Canônico | 103 |
+| Misto → Canônico | 63 |
+| Misto → Filler | 19 |
+| Canônico ou Filler → Recap | 21 |
+| Data de exibição alterada | 2.716 |
+
+Resultado: 3.023 canônicos, 529 fillers e 21 recapitulações. A restrição de `tipo_canonico` passou a aceitar `Recap`. O especial 76 de Hajime no Ippo, ausente do MAL, manteve a classificação anterior e recebeu a data da Wikipédia (21/03/2003). Nos scripts de análise, o indicador de episódio misto foi substituído pelo de recapitulação. A regressão foi reestimada, e a seção correspondente do relatório e a figura de contribuição das variáveis foram atualizadas.
+
 ## Entrega e verificação
 
 - Atualizei as tabelas de avaliações, episódios, personagens e arcos. Conferi uma avaliação por episódio, identificadores IMDb únicos, notas e votos preenchidos, faixas contíguas em cada arco e vínculos de estreia dentro do mesmo anime. [Avaliações](../dados/avaliacoes.csv) · [Episódios](../dados/episodios.csv)
 - Ajustei a visão analítica para que cada episódio tenha o mesmo peso na média do arco, mesmo quando vários personagens estreiam juntos. As contagens de personagens excluem aliases e estreias sem episódio definido.
 - Apliquei a migração ao backup original em um PostgreSQL 16 isolado, gerei um novo dump e restaurei esse dump em um segundo banco vazio. A migração verifica a assinatura das avaliações sintéticas antes de substituí-las. O dump completo serve para instalação em banco vazio. [Migração SQL](../banco/atualizar_banco.sql) · [Backup atualizado](../banco/backup_animes_analitico.sql)
-- O gerador de CSVs agora exporta o backup atualizado. Os dois scripts de análise passaram a consumir as avaliações reais do IMDb e a tratar aliases. As figuras e o relatório estatístico anteriores refletem a base usada na época. Os modelos estatísticos não foram reestimados nesta atualização. [Exportador](../scripts/gerar_csvs.py) · [Análise de resultados](../scripts/AnaliseResultados.py) · [Regressões](../scripts/RegressaoHipoteses.py)
+- O gerador de CSVs agora exporta o backup atualizado. Os dois scripts de análise passaram a consumir as avaliações reais do IMDb e a tratar aliases. Após a migração de fillers e datas, a regressão, a matriz de correlação e o LaTeX do relatório foram atualizados. O PDF em `relatorio/Relatorio_atualizado.pdf` ainda é da versão anterior e precisa ser recompilado a partir de `relatorio/versoes/Relatorio_atualizado_LaTeX.zip`. [Exportador](../scripts/gerar_csvs.py) · [Análise de resultados](../scripts/AnaliseResultados.py) · [Regressões](../scripts/RegressaoHipoteses.py)
 
 ### Instância ativa
 

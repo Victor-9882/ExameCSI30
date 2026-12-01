@@ -65,7 +65,7 @@ df['pos_no_arco'] = df['numero_geral'] - df['ep_inicio_arco'] + 1
 df['progresso_arco'] = df['pos_no_arco'] / df['duracao_arco']
 df['eh_climax_arco'] = (df['ep_fim_arco'] - df['numero_geral'] <= 1).astype(int)
 df['eh_filler'] = (df['tipo_canonico'] == 'Filler').astype(int)
-df['eh_misto'] = (df['tipo_canonico'] == 'Misto').astype(int)
+df['eh_recap'] = (df['tipo_canonico'] == 'Recap').astype(int)
 
 df = df.sort_values(['id_arco', 'numero_geral']).reset_index(drop=True)
 df['estreias_acum_arco'] = df.groupby('id_arco')['qtd_estreias_ep'].cumsum()
@@ -75,7 +75,7 @@ df['alta_nota'] = (df['nota_media'] >= 8.5).astype(int)
 
 # ─── 3. Matriz de Correlação (estilo CMC15_profb) ────────────────────────────
 corr_cols = [
-    'nota_media', 'alta_nota', 'votos_totais', 'eh_filler', 'eh_misto',
+    'nota_media', 'alta_nota', 'votos_totais', 'eh_filler', 'eh_recap',
     'eh_climax_arco', 'duracao_arco', 'progresso_arco', 'numero_geral',
     'qtd_estreias_ep', 'estreias_no_arco', 'ano_exibicao'
 ]
@@ -86,6 +86,7 @@ sns.heatmap(corr, annot=True, fmt='.2f', cmap='coolwarm', center=0, vmin=-1, vma
             square=True, cbar_kws={'label': 'correlação de Pearson'})
 plt.title('Matriz de Correlação — Atributos Estruturais, Engajamento e Alvo', pad=16)
 plt.tight_layout()
+plt.savefig(Path(__file__).resolve().parent.parent / 'relatorio' / 'imagens' / 'MatrizCorrelacao.png', dpi=150)
 plt.show()
 
 # ─── 4. Codificador Compacto de Frequência (reaproveitado do CMC15_profb) ────
@@ -107,7 +108,7 @@ class FrequencyEncoder(BaseEstimator, TransformerMixin):
 # ─── 5. Definição das Variantes e Validação Cruzada Aninhada ─────────────────
 FEATS_NUM = [
     'numero_geral', 'duracao_arco', 'pos_no_arco', 'progresso_arco',
-    'eh_climax_arco', 'eh_filler', 'eh_misto',
+    'eh_climax_arco', 'eh_filler', 'eh_recap',
     'qtd_estreias_ep', 'estreias_no_arco', 'estreias_acum_arco',
     'ano_exibicao', 'mes_exibicao'
 ]
