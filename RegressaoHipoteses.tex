@@ -1,0 +1,82 @@
+\subsection{Quantificação das hipóteses por regressão}
+
+Os 3.573 episódios de 21 animes têm nota e contagem de votos no IMDb na coleta de 30 de novembro de 2026. Cada episódio recebe o mesmo peso na regressão, independentemente de quantos usuários votaram. A revisão da narrativa identificou 116 arcos e blocos, incluindo especiais e agrupamentos por temporada. Em \emph{One Piece}, por exemplo, Water 7 ocupa os episódios 229--263 e Enies Lobby, os episódios 264--325. Essa fronteira determina quais episódios entram como finais de arco.
+
+\subsubsection{Variáveis e modelos}
+
+As respostas são a nota publicada pelo IMDb e o logaritmo natural do número de votos por episódio. Para um indicador binário, $100(\exp(\beta)-1)\%$ expressa a diferença percentual estimada na média geométrica de votos, mantidas as demais variáveis do modelo.
+
+\begin{enumerate}
+    \item \textbf{Comparação dentro do arco.} Ajustamos uma regressão com intercepto próprio para cada arco, indicador de filler, indicador das duas últimas posições, número de estreias e trimestre cadastrado (referência: primeiro trimestre). Os intervalos de confiança agrupam os erros-padrão por arco. A posição final é uma aproximação do clímax narrativo. Nos blocos de um ou dois episódios, todos ocupam posições finais.
+    \item \textbf{Comparação entre arcos.} Cada arco contribui com uma observação. As respostas são a média das notas e a média dos logaritmos dos votos de seus episódios. Os preditores são percentual de filler, presença de ao menos um episódio misto, estreias por dez episódios, logaritmo da duração, posição do arco na obra e ano da primeira data cadastrada. Usamos erros-padrão robustos HC3.
+    \item \textbf{Decomposição da variância.} Para os atributos observados, usamos a decomposição de Shapley do $R^2$, que distribui o ajuste compartilhado pela média das contribuições marginais em todas as ordens de entrada. Em seguida, medimos o ganho de $R^2$ ao identificar o arco e a fração residual. Os percentuais se referem à variância total dos episódios analisados.
+\end{enumerate}
+
+As estreias abrangem 131 personagens com episódio identificado, entre 136 cadastros. A contagem exclui a identidade alternativa de Haise Sasaki e quatro estreias em aberto. Adotamos a primeira aparição identificável da série de TV. Para Zoro, por exemplo, conta a cena breve no episódio 1, com apresentação principal no 2.
+
+\subsubsection{Resultados}
+
+Usar apenas a obra explica 19,8\% da variância das notas e 86,6\% da variância do log dos votos. Usar apenas o arco eleva os percentuais a 43,3\% e 92,1\%, respectivamente. Assim, a contagem de votos varia sobretudo entre obras, enquanto 56,7\% da variação das notas ocorre entre episódios de um mesmo arco.
+
+\begin{table}[H]
+    \centering
+    \caption{Modelo de episódio com efeito fixo de arco (3.573 episódios, 116 arcos). Intervalos de confiança de 95\% com erros-padrão agrupados por arco.}
+    \label{tab:regressao_episodio}
+    \resizebox{\textwidth}{!}{%
+    \begin{tabular}{lcccccc}
+        \toprule
+        & \multicolumn{3}{c}{Nota média} & \multicolumn{3}{c}{Log do nº de votos} \\
+        \cmidrule(lr){2-4} \cmidrule(lr){5-7}
+        Variável & Coef. & IC 95\% & $p$ & Coef. & IC 95\% & $p$ \\
+        \midrule
+        Episódio filler         & $-$0,208 & [$-$0,389; $-$0,027] & 0,024 & $-$0,041 & [$-$0,111; 0,029] & 0,248 \\
+        Duas últimas posições          & 0,376 & [0,233; 0,519] & $<$0,001 & 0,176 & [0,096; 0,257] & $<$0,001 \\
+        Estreias no episódio    & $-$0,039 & [$-$0,086; 0,009] & 0,114 & 0,137 & [0,069; 0,205] & $<$0,001 \\
+        2º trimestre            & $-$0,094 & [$-$0,222; 0,034] & 0,152 & $-$0,031 & [$-$0,134; 0,071] & 0,547 \\
+        3º trimestre            & 0,064 & [$-$0,066; 0,194] & 0,332 & $-$0,005 & [$-$0,089; 0,080] & 0,911 \\
+        4º trimestre            & 0,119 & [$-$0,005; 0,244] & 0,060 & 0,116 & [0,039; 0,192] & 0,003 \\
+        \midrule
+        $R^2$ & \multicolumn{3}{c}{0,450} & \multicolumn{3}{c}{0,924} \\
+        \bottomrule
+    \end{tabular}}
+\end{table}
+
+\begin{table}[H]
+    \centering
+    \caption{Modelo de arco (116 arcos). Intervalos de confiança de 95\% com erros-padrão robustos HC3. Densidade de personagens medida em estreias a cada 10 episódios.}
+    \label{tab:regressao_arco}
+    \resizebox{\textwidth}{!}{%
+    \begin{tabular}{lcccccc}
+        \toprule
+        & \multicolumn{3}{c}{Nota média do arco} & \multicolumn{3}{c}{Log do nº de votos} \\
+        \cmidrule(lr){2-4} \cmidrule(lr){5-7}
+        Variável & Coef. & IC 95\% & $p$ & Coef. & IC 95\% & $p$ \\
+        \midrule
+        \% filler (p.p.) & $-$0,011 & [$-$0,016; $-$0,007] & $<$0,001 & $-$0,006 & [$-$0,015; 0,002] & 0,146 \\
+        Arco com episódio misto                            & $-$0,693 & [$-$1,416; 0,029] & 0,060 & $-$0,695 & [$-$1,554; 0,165] & 0,113 \\
+        Densidade de pers. & $-$0,041 & [$-$0,154; 0,072] & 0,478 & 0,191 & [$-$0,099; 0,481] & 0,196 \\
+        Log da duração & 0,059 & [$-$0,126; 0,245] & 0,530 & $-$0,127 & [$-$0,395; 0,140] & 0,350 \\
+        Ordem na obra & $-$0,016 & [$-$0,034; 0,002] & 0,083 & $-$0,012 & [$-$0,043; 0,018] & 0,431 \\
+        Ano de estreia & 0,016 & [0,003; 0,029] & 0,015 & 0,095 & [0,069; 0,120] & $<$0,001 \\
+        \midrule
+        $R^2$ & \multicolumn{3}{c}{0,488} & \multicolumn{3}{c}{0,380} \\
+        \bottomrule
+    \end{tabular}}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{imagens/ContribuicaoVariaveis.png}
+    \caption{Parcela da variância da nota e do engajamento atribuída a cada variável (decomposição de Shapley do $R^2$). Em cinza, a parcela explicada apenas pela identidade do arco e a variância residual.}
+    \label{fig:ContribuicaoVariaveis}
+\end{figure}
+
+\subsubsection{Interpretação}
+
+\textbf{Nota.} Dentro do mesmo arco, as duas últimas posições estão associadas a uma nota 0,376 ponto maior, com intervalo de 95\% de 0,233 a 0,519. A classificação filler está associada a uma nota 0,208 ponto menor (Tabela~\ref{tab:regressao_episodio}). Entre arcos, dez pontos percentuais adicionais de filler correspondem a cerca de 0,11 ponto a menos na nota média. A associação persiste ao incluir efeitos fixos de obra. Para as estreias, tanto o intervalo por episódio quanto o da densidade por arco incluem zero.
+
+A classificação filler responde pela maior parcela entre os atributos medidos da nota (9,2\% da variância total). O conjunto desses atributos explica 19,6\%. Identificar o arco acrescenta 25,4 pontos percentuais ao ajuste, e 55,0\% da variância permanece residual (Figura~\ref{fig:ContribuicaoVariaveis}).
+
+\textbf{Votos.} Dentro do mesmo arco, os episódios nas duas últimas posições têm cerca de 19\% mais votos em média geométrica. Uma estreia adicional está associada a cerca de 15\% mais votos, embora sua associação com a nota seja imprecisa. O ano cadastrado de início do arco recebe a maior parcela entre os atributos medidos do engajamento (26,0\% da variância do log dos votos). Identificar o arco acrescenta 55,7 pontos percentuais ao ajuste. Os votos são cumulativos e dependem da participação dos usuários do IMDb.
+
+\textbf{Limitações.} As notas e os votos são observados. As datas de exibição incluem estimativas semanais e parte da classificação filler foi atribuída pelo gerador histórico. Isso limita sobretudo a interpretação do trimestre, do ano e da penalidade associada a filler. A seleção de obras e personagens também restringe a generalização. Os coeficientes e o $R^2$ descrevem associações nesta amostra. O código de reprodução está em \texttt{RegressaoHipoteses.py}.

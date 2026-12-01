@@ -1,0 +1,137 @@
+id_personagem,id_anime,id_episodio_estreia,nome,faccao,id_episodio_apresentacao,id_personagem_original,observacao_estreia,fonte_estreia
+1,1,1,Monkey D. Luffy,Chapeus de Palha,,,,https://www.imdb.com/title/tt0947442/
+2,1,1,Nami,Chapeus de Palha,,,,https://onepiece.fandom.com/wiki/Nami
+3,1,1,Roronoa Zoro,Chapeus de Palha,2,,Breve aparição no fim do primeiro episódio. O 2 traz a apresentação central.,https://onepiece.fandom.com/wiki/Roronoa_Zoro
+4,1,8,Usopp,Chapeus de Palha,9,,A estreia ocorre no fim do 8. O episódio 9 desenvolve a história de Usopp.,https://onepiece.fandom.com/wiki/Usopp/History
+5,1,20,Sanji,Chapeus de Palha,,,,https://onepiece.fandom.com/wiki/Sanji
+6,1,67,Nico Robin,Chapeus de Palha,,,,https://onepiece.fandom.com/wiki/Nico_Robin
+7,1,81,Tony Tony Chopper,Chapeus de Palha,,,,https://onepiece.fandom.com/wiki/Tony_Tony_Chopper
+8,1,91,Portgas D. Ace,Piratas do Barba Branca,,,,https://onepiece.fandom.com/es/wiki/Portgas_D._Ace
+9,1,233,Franky,Chapeus de Palha,,,,https://onepiece.fandom.com/wiki/Franky/History/During_and_After_the_Timeskip
+10,1,337,Brook,Chapeus de Palha,,,,https://onepiece.fandom.com/wiki/Brook
+11,1,392,Trafalgar Law,Piratas Heart,,,,https://onepiece.fandom.com/wiki/Trafalgar_D._Water_Law
+12,1,736,Kaido,Piratas das Feras,739,,Figura sombreada no 736 e apresentação completa no 739. Há representações anteriores ao se falar dos imperadores.,https://onepiece.fandom.com/wiki/Kaidou/History
+13,2,1086,Naruto Uzumaki,Konoha,,,,https://naruto.fandom.com/wiki/Naruto_Uzumaki
+14,2,1086,Sasuke Uchiha,Konoha,,,,https://naruto.fandom.com/wiki/Infobox%3ASasuke_Uchiha
+15,2,1086,Sakura Haruno,Konoha,,,,https://naruto.fandom.com/wiki/Sakura_Haruno
+16,2,1088,Kakashi Hatake,Konoha,,,,https://naruto.fandom.com/wiki/Kakashi_Hatake
+17,2,1105,Gaara,Vila da Areia,,,,https://naruto.fandom.com/wiki/Gaara
+18,2,1106,Rock Lee,Konoha,,,,https://naruto.fandom.com/wiki/Rock_Lee
+19,2,1112,Orochimaru,Vila do Som,,,,https://naruto.fandom.com/wiki/Orochimaru
+20,2,1137,Jiraiya,Sannin,,,,https://naruto.fandom.com/wiki/Jiraiya
+21,2,1165,Itachi Uchiha,Akatsuki,,,,https://naruto.fandom.com/wiki/Itachi_Uchiha
+22,2,1168,Tsunade,Sannin,,,,https://naruto.fandom.com/wiki/Tsunade
+23,3,1306,Ichigo Kurosaki,Shinigami Substituto,,,,https://bleach.fandom.com/de/wiki/Ichigo_Kurosaki
+24,3,1306,Rukia Kuchiki,Gotei 13,,,,https://bleach.fandom.com/wiki/Rukia_Kuchiki/Anime_Continuity
+25,3,1312,Uryu Ishida,Quincy,,,,https://bleach.fandom.com/wiki/Ury%C5%AB_Ishida/Anime_Continuity
+26,3,1320,Renji Abarai,Gotei 13,,,,https://bleach.fandom.com/wiki/Renji_Abarai
+27,3,1320,Byakuya Kuchiki,Gotei 13,,,,https://bleach.fandom.com/wiki/Byakuya_Kuchiki
+28,3,1328,Sosuke Aizen,Gotei 13,,,,https://bleachhd.fandom.com/wiki/S%C5%8Dsuke_Aizen
+29,3,1325,Kenpachi Zaraki,Gotei 13,,,,https://anibase.net/en/character/ma0kj/Kenpachi-Zaraki
+30,3,1418,Ulquiorra Cifer,Espada,,,,https://bleachhd.fandom.com/wiki/Ulquiorra_Cifer
+31,3,1421,Grimmjow Jaegerjaquez,Espada,,,,https://bleachhd.fandom.com/wiki/Grimmjow_Jaegerjaquez
+32,4,1672,Son Goku,Guerreiros Z,,,,https://www.imdb.com/title/tt0845124/
+33,4,1672,Son Gohan,Guerreiros Z,,,,https://www.kanzenshuu.com/wiki/Gohan
+34,4,1672,Piccolo,Guerreiros Z,,,,https://www.imdb.com/title/tt0845124/
+35,4,1676,Vegeta,Saiyajins,,,,https://www.kanzenshuu.com/wiki/Vegeta
+36,4,1715,Freeza,Exercito de Freeza,,,,https://www.kanzenshuu.com/wiki/Freeza
+37,4,1790,Trunks do Futuro,Guerreiros Z,,,,https://www.kanzenshuu.com/wiki/Future_Trunks
+38,4,1812,Cell,Androides,,,Distinguir vestígios e casca da aparição do personagem em forma imperfeita.,https://www.daizex.com/guides/transformations/cell/
+39,4,1903,Majin Boo,Forca Majin,,,,https://www.crunchyroll.com/watch/GMKUXWQ09/buu-is-hatched
+40,5,1963,Gon Freecss,Associacao Hunter,,,,https://hunterxhunter.fandom.com/wiki/Gon_Freecss
+41,5,1963,Kurapika,Associacao Hunter,,,,https://hunterxhunter.fandom.com/wiki/Kurapika
+42,5,1963,Leorio Paradinight,Associacao Hunter,,,,https://hunterxhunter.fandom.com/wiki/Episode_1_%282011%29
+43,5,1965,Killua Zoldyck,Familia Zoldyck,,,,https://hunterxhunter.fandom.com/wiki/Killua_Zoldyck?file=HxH2011_EP40_Gon_and_Killua_on_their_way_to_Yorknew.png
+44,5,1965,Hisoka Morow,Trupe Fantasma,,,,https://hunterxhunter.fandom.com/wiki/Hisoka_Morow
+45,5,2003,Chrollo Lucilfer,Trupe Fantasma,,,,https://hunterxhunter.fandom.com/wiki/Chrollo_Lucilfer?file=HxH2011_EP57_Chrollo_captured_and_Kurapika_stating_his_demands.png
+46,5,2040,Neferpitou,Formigas Quimera,2046,,Silhueta anterior ao nascimento. O cadastro usa a aparição efetiva.,https://daddyjim.com/hunter-x-hunter/character/Neferpitou
+47,5,2046,Meruem,Formigas Quimera,2053,,Imagem antecipada no 84 e nascimento no 91.,https://hunterxhunter.fandom.com/wiki/Meruem
+48,6,2111,Eren Yeager,Tropa de Exploracao,,,,https://attackontitan.fandom.com/wiki/Eren_Jaeger_%28Anime%29
+49,6,2111,Mikasa Ackerman,Tropa de Exploracao,,,,https://attackontitan.fandom.com/wiki/Mikasa_Ackermann_%28Anime%29
+50,6,2111,Armin Arlert,Tropa de Exploracao,,,,https://attackontitan.fandom.com/wiki/Armin_Arlelt_%28Anime%29
+51,6,2112,Reiner Braun,Guerreiros de Marley,,,A segunda parte da Queda de Shiganshina é o episódio 2.,https://attackontitan.fandom.com/wiki/Reiner_Braun_%28Anime%29
+52,6,2114,Levi Ackerman,Tropa de Exploracao,2119,,Aparição breve no 4 e apresentação desenvolvida no 9.,https://attackontitan.fandom.com/wiki/Levi_Ackermann_%28Anime%29
+53,6,2111,Erwin Smith,Tropa de Exploracao,,,,https://attackontitan.fandom.com/wiki/Erwin_Smith_%28Anime%29
+54,6,2136,Zeke Yeager,Guerreiros de Marley,2147,,Forma de Titã no 26 e forma humana no 37.,https://animesweet.com/anime/the-attack-of-the-giants-everything-we-know-about-zeke-from-the-anime/
+55,7,2200,Ken Kaneki,Anteiku,,,,https://tokyoghoul.fandom.com/wiki/Episode_1
+56,7,2200,Touka Kirishima,Anteiku,,,,https://tokyoghoul.fandom.com/wiki/Episode_1
+57,7,2200,Rize Kamishiro,Ghoul Independente,,,,https://thetokyoghoul.fandom.com/wiki/Rize_Kamishiro
+58,7,2208,Juzo Suzuya,CCG,,,,https://tokyoghoul.fandom.com/wiki/Juuzou_Suzuya
+59,7,2208,Kishou Arima,CCG,,,Aparece em flashback no episódio 9.,https://tokyoghoul.fandom.com/wiki/Episode_9
+60,7,2224,Haise Sasaki,Esquadrao Quinx,,55,Haise Sasaki é a identidade adotada por Ken Kaneki. O 25 abre :re e conta a introdução dessa identidade.,https://tokyoghoul.fandom.com/wiki/Ken_Kaneki
+61,8,2248,Light Yagami,Kira,,,,https://www.imdb.com/title/tt0885243/
+62,8,2248,Ryuk,Shinigami,,,,https://www.imdb.com/title/tt0885243/
+63,8,2249,L Lawliet,Forca-Tarefa,,,Primeiro contato por comunicação mediada. Verificar convenção para presença física.,https://www.absoluteanime.com/death_note/l
+64,8,2258,Misa Amane,Segundo Kira,,,,https://deathnote.fandom.com/wiki/Misa_Amane
+65,8,2273,Near,SPK,2274,,Breve aparição no 26 e apresentação no 27.,https://www.absoluteanime.com/death_note/near
+66,8,2273,Mello,Mafia,2274,,Breve aparição no 26 e apresentação no 27.,https://www.absoluteanime.com/death_note/mello
+67,9,2285,Edward Elric,Alquimistas Federais,,,,https://www.tvmaze.com/characters/124364/fullmetal-alchemist-brotherhood-edward-elric
+68,9,2285,Alphonse Elric,Alquimistas Federais,,,,https://www.tvmaze.com/characters/124363/fullmetal-alchemist-brotherhood-alphonse-elric
+69,9,2285,Roy Mustang,Exercito de Amestris,,,,https://www.tvmaze.com/characters/124366/fullmetal-alchemist-brotherhood-roy-mustang
+70,9,2286,Winry Rockbell,Resembool,,,,https://fullmetal-alchemist-database.fandom.com/wiki/Winry_Rockbell
+71,9,,Scar,Ishvalianos,,,A presença no 4 está documentada. Há incerteza sobre aparições breves anteriores na adaptação de 2009.,https://daddyjim.com/fullmetal-alchemist/character/Scar
+72,9,2299,Ling Yao,Xing,,,,https://fullmetal-alchemist-database.fandom.com/wiki/Ling_Yao
+73,10,2349,Ippo Makunouchi,Ginasio Kamogawa,,,,https://www.absoluteanime.com/fighting_spirit/ippo
+74,10,2349,Mamoru Takamura,Ginasio Kamogawa,,,,https://ippo.fandom.com/wiki/Episode_1_%28Season_1%29
+75,10,2350,Genji Kamogawa,Ginasio Kamogawa,,,,https://ippo.fandom.com/wiki/Episode_2_%28Season_1%29
+76,10,2350,Ichiro Miyata,Ginasio Kawahara,,,,https://ippo.fandom.com/wiki/Episode_2_%28Season_1%29
+77,10,2357,Ryo Mashiba,Ginasio Toho,,,,https://ippo.fandom.com/wiki/Ry%C5%8D_Mashiba
+78,10,2376,Takeshi Sendo,Ginasio Naniwa,,,,https://ippo.fandom.com/wiki/Takeshi_Send%C5%8D
+79,11,2425,Yusuke Urameshi,Detetives Espirituais,,,,https://yuyuhakusho.fandom.com/wiki/Episode_1
+80,11,2425,Kazuma Kuwabara,Detetives Espirituais,,,,https://yuyuhakusho.fandom.com/wiki/Episode_1
+81,11,2430,Hiei,Makai,,,,https://daddyjim.com/yu-yu-hakusho/episode/Episode-6
+82,11,2430,Kurama,Makai,,,,https://yuyuhakusho.fandom.com/wiki/Episode_6
+83,11,2446,Toguro Caçula,Time Toguro,,,"A fonte identifica o irmão mais novo, Toguro caçula. O cadastro traz ‘Caculador’.",https://daddyjim.com/yu-yu-hakusho/character/Younger-Toguro
+84,11,2491,Shinobu Sensui,Sete de Sensui,,,,https://yuyuhakusho.fandom.com/wiki/Episode_67
+85,12,2537,Yuji Itadori,Escola Jujutsu Tokyo,,,,https://jujutsu-kaisen.fandom.com/wiki/Episode_1
+86,12,2537,Megumi Fushiguro,Escola Jujutsu Tokyo,,,,https://jujutsu-kaisen.fandom.com/wiki/Episode_1
+87,12,2537,Satoru Gojo,Escola Jujutsu Tokyo,,,,https://jujutsu-kaisen.fandom.com/wiki/Episode_1
+88,12,2538,Nobara Kugisaki,Escola Jujutsu Tokyo,,,,https://www.jjk.guide/characters/nobara-kugisaki
+89,12,2543,Mahito,Maldicoes,,,,https://www.jjk.guide/characters/mahito
+90,12,2561,Suguru Geto,Usuarios de Maldicao,,,"No 5 aparece Kenjaku usando o corpo de Geto. Distinguir identidade e corpo, considerando apenas a série de TV.",https://jujutsu-kaisen.fandom.com/wiki/Kenjaku
+91,13,2584,Baki Hanma,Lutadores Subterraneos,,,,https://daddyjim.com/baki/episode/Moving-Towards-Destiny
+92,13,2590,Yujiro Hanma,Ogro,,,,https://bakithegrappler.fandom.com/wiki/Yujiro_Hanma
+93,13,2585,Kaoru Hanayama,Yakuza,,,,https://baki.fandom.com/wiki/Those_Who_Squirm
+94,13,2600,Doppo Orochi,Shinshinkai,,,,https://baki.fandom.com/wiki/The_Gathering
+95,13,2608,Jack Hanma,Lutadores Subterraneos,,,"Episódio 1 do Torneio Máximo, equivalente ao episódio geral 25.",https://baki.fandom.com/wiki/Jack_Hanma
+96,14,2632,Yugi Muto,Duelistas,,,,https://ftp.yugipedia.com/wiki/Yugi_Muto
+97,14,2632,Seto Kaiba,KaibaCorp,,,,https://ftp.yugipedia.com/wiki/Kaiba_Seto
+98,14,2632,Joey Wheeler,Duelistas,,,,https://ftp.yugipedia.com/wiki/Joey
+99,14,2632,Maximillion Pegasus,Ilusoes Industriais,,,,https://ftp.yugipedia.com/wiki/Maximillion_J._Pegasus
+100,14,2681,Marik Ishtar,Rare Hunters,,,,https://ftp.yugipedia.com/wiki/Marik_Ishtar
+101,15,2856,Jonathan Joestar,Familia Joestar,,,,https://www.imdb.com/title/tt3277342/
+102,15,2856,Dio Brando,Vampiros,,,,https://www.imdb.com/title/tt3277342/
+103,15,2865,Joseph Joestar,Familia Joestar,,,,https://jojowiki.com/Joseph_Joestar/Infobox
+104,15,2881,Jotaro Kujo,Crusaders,2882,,"Jotaro aparece brevemente ao fim do 26, antes do primeiro episódio de Stardust Crusaders.",https://jojowiki.com/Jotaro_Kujo
+105,15,2930,Josuke Higashikata,Morioh,,,,https://www.imdb.com/title/tt5816152/
+106,15,2969,Giorno Giovanna,Passione,,,,https://jojowiki.com/GW_Episode_1
+107,15,3008,Jolyne Cujoh,Familia Joestar,,,,https://www.imdb.com/title/tt14391188/
+108,16,3046,Hanamichi Sakuragi,Shohoku,,,,https://slamdunk.fandom.com/wiki/Hanamichi_Sakuragi
+109,16,3046,Kaede Rukawa,Shohoku,,,,https://slamdunk.fandom.com/wiki/Kaede_Rukawa
+110,16,3047,Takenori Akagi,Shohoku,,,,https://slamdunk.fandom.com/wiki/Takenori_Akagi
+111,16,3065,Ryota Miyagi,Shohoku,,,,https://slamdunk.fandom.com/wiki/Ryota_Miyagi
+112,16,3066,Hisashi Mitsui,Shohoku,,,,https://slamdunk.fandom.com/wiki/Hisashi_Mitsui
+113,16,3058,Akira Sendoh,Ryonan,,,,https://slamdunk.fandom.com/wiki/Akira_Sendoh
+114,17,3147,Seiya de Pegaso,Cavaleiros de Bronze,,,,https://www.cavzodiaco.com.br/animes/saga-do-santuario
+115,17,3148,Shiryu de Dragao,Cavaleiros de Bronze,,,,https://www.saintseiyapedia.com/wiki/Shiry%C5%AB
+116,17,3149,Hyoga de Cisne,Cavaleiros de Bronze,,,,https://saintseiyapedia.com/wiki/Hyoga
+117,17,3148,Shun de Andromeda,Cavaleiros de Bronze,,,,https://saintseiyapedia.com/wiki/Shun
+118,17,3151,Ikki de Fenix,Cavaleiros de Bronze,,,,https://www.saintseiyapedia.com/wiki/Ikki_du_Phoenix
+119,17,,Saga de Gemeos,Cavaleiros de Ouro,,,A identidade de Saga sob o elmo do Grande Mestre e as diferenças de continuidade exigem definir a cena.,https://www.saintseiyapedia.com/wiki/Les_Popes_dans_l%27anime
+120,18,3261,Asta,Touros Negros,,,,https://blackclover.fandom.com/wiki/Episode_1
+121,18,3261,Yuno,Alvorecer Dourado,,,,https://blackclover.fandom.com/wiki/Episode_1
+122,18,,Yami Sukehiro,Touros Negros,,,A ficha da franquia indica o 4. Há guias que listam participação anterior no anime.,https://blackclover.fandom.com/wiki/Yami_Sukehiro
+123,18,3264,Noelle Silva,Touros Negros,,,,https://blackclover.fandom.com/wiki/Noelle_Silva
+124,18,,Licht,Olho do Sol da Meia-Noite,,,Patry usa o nome de Licht. Identificar qual indivíduo foi codificado antes de atribuir a estreia.,https://blackclover.fandom.com/wiki/Licht
+125,19,3431,Rintaro Okabe,Laboratorio de Gadgets,,,,https://steins-gate.fandom.com/wiki/Rintaro_Okabe
+126,19,3431,Kurisu Makise,Laboratorio de Gadgets,,,,https://steins-gate.fandom.com/wiki/Kurisu_Makise
+127,19,3431,Mayuri Shiina,Laboratorio de Gadgets,,,,https://steins-gate.fandom.com/wiki/Mayuri_Shiina?page=3
+128,19,3431,Itaru Hashida,Laboratorio de Gadgets,,,,https://steins-gate.fandom.com/wiki/Itaru_Hashida
+129,20,3455,Kirito,Aincrad,,,,https://swordartonline.fandom.com/wiki/Sword_Art_Online_Episode_01
+130,20,3455,Asuna Yuuki,Cavaleiros do Juramento,3456,,Breve aparição no 1 e apresentação no 2.,https://newikis.com/en/Asuna_%28Sword_Art_Online%29
+131,20,3480,Sinon,Gun Gale Online,,,T2E1 equivale ao episódio geral 26.,https://dengeki.fandom.com/wiki/Asada_Shino
+132,20,3504,Eugeo,Underworld,,,Alicization E1 equivale ao episódio geral 50.,https://swordartonline.fandom.com/wiki/Eugeo
+133,21,3551,Emma,Grace Field,,,,https://yakusokunoneverland.fandom.com/wiki/Emma_%28Anime%29
+134,21,3551,Norman,Grace Field,,,,https://yakusokunoneverland.fandom.com/wiki/Norman_%28Anime%29
+135,21,3551,Ray,Grace Field,,,,https://www.tvmaze.com/characters/900241/the-promised-neverland-ray
+136,21,3551,Isabella,Grace Field,,,,https://www.tvmaze.com/characters/900245/the-promised-neverland-isabella

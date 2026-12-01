@@ -1,0 +1,137 @@
+id_personagem,anime,personagem,episodio_no_projeto,resultado,episodio_na_referencia,observacao,fonte
+1,One Piece,Monkey D. Luffy,1,compatível,1,,https://www.imdb.com/title/tt0947442/
+2,One Piece,Nami,1,compatível,1,,https://onepiece.fandom.com/wiki/Nami
+3,One Piece,Roronoa Zoro,2,divergente,1,Breve aparição no fim do primeiro episódio. O 2 traz a apresentação central.,https://onepiece.fandom.com/wiki/Roronoa_Zoro
+4,One Piece,Usopp,9,divergente,8,A estreia ocorre no fim do 8. O episódio 9 desenvolve a história de Usopp.,https://onepiece.fandom.com/wiki/Usopp/History
+5,One Piece,Sanji,20,compatível,20,,https://onepiece.fandom.com/wiki/Sanji
+6,One Piece,Nico Robin,67,compatível,67,,https://onepiece.fandom.com/wiki/Nico_Robin
+7,One Piece,Tony Tony Chopper,81,compatível,81,,https://onepiece.fandom.com/wiki/Tony_Tony_Chopper
+8,One Piece,Portgas D. Ace,91,compatível,91,,https://onepiece.fandom.com/es/wiki/Portgas_D._Ace
+9,One Piece,Franky,233,compatível,233,,https://onepiece.fandom.com/wiki/Franky/History/During_and_After_the_Timeskip
+10,One Piece,Brook,337,compatível,337,,https://onepiece.fandom.com/wiki/Brook
+11,One Piece,Trafalgar Law,392,compatível,392,,https://onepiece.fandom.com/wiki/Trafalgar_D._Water_Law
+12,One Piece,Kaido,739,depende do critério,736 / 739,Figura sombreada no 736 e apresentação completa no 739. Há representações anteriores ao se falar dos imperadores.,https://onepiece.fandom.com/wiki/Kaidou/History
+13,Naruto,Naruto Uzumaki,1,compatível,1,,https://naruto.fandom.com/wiki/Naruto_Uzumaki
+14,Naruto,Sasuke Uchiha,1,compatível,1,,https://naruto.fandom.com/wiki/Infobox%3ASasuke_Uchiha
+15,Naruto,Sakura Haruno,1,compatível,1,,https://naruto.fandom.com/wiki/Sakura_Haruno
+16,Naruto,Kakashi Hatake,3,compatível,3,,https://naruto.fandom.com/wiki/Kakashi_Hatake
+17,Naruto,Gaara,20,compatível,20,,https://naruto.fandom.com/wiki/Gaara
+18,Naruto,Rock Lee,21,compatível,21,,https://naruto.fandom.com/wiki/Rock_Lee
+19,Naruto,Orochimaru,27,compatível,27,,https://naruto.fandom.com/wiki/Orochimaru
+20,Naruto,Jiraiya,52,compatível,52,,https://naruto.fandom.com/wiki/Jiraiya
+21,Naruto,Itachi Uchiha,80,compatível,80,,https://naruto.fandom.com/wiki/Itachi_Uchiha
+22,Naruto,Tsunade,85,divergente,83,,https://naruto.fandom.com/wiki/Tsunade
+23,Bleach,Ichigo Kurosaki,1,compatível,1,,https://bleach.fandom.com/de/wiki/Ichigo_Kurosaki
+24,Bleach,Rukia Kuchiki,1,compatível,1,,https://bleach.fandom.com/wiki/Rukia_Kuchiki/Anime_Continuity
+25,Bleach,Uryu Ishida,11,divergente,7,,https://bleach.fandom.com/wiki/Ury%C5%AB_Ishida/Anime_Continuity
+26,Bleach,Renji Abarai,16,divergente,15,,https://bleach.fandom.com/wiki/Renji_Abarai
+27,Bleach,Byakuya Kuchiki,16,divergente,15,,https://bleach.fandom.com/wiki/Byakuya_Kuchiki
+28,Bleach,Sosuke Aizen,23,compatível,23,,https://bleachhd.fandom.com/wiki/S%C5%8Dsuke_Aizen
+29,Bleach,Kenpachi Zaraki,36,divergente,20,,https://anibase.net/en/character/ma0kj/Kenpachi-Zaraki
+30,Bleach,Ulquiorra Cifer,113,compatível,113,,https://bleachhd.fandom.com/wiki/Ulquiorra_Cifer
+31,Bleach,Grimmjow Jaegerjaquez,116,compatível,116,,https://bleachhd.fandom.com/wiki/Grimmjow_Jaegerjaquez
+32,Dragon Ball Z,Son Goku,1,compatível,1,,https://www.imdb.com/title/tt0845124/
+33,Dragon Ball Z,Son Gohan,1,compatível,1,,https://www.kanzenshuu.com/wiki/Gohan
+34,Dragon Ball Z,Piccolo,1,compatível,1,,https://www.imdb.com/title/tt0845124/
+35,Dragon Ball Z,Vegeta,5,compatível,5,,https://www.kanzenshuu.com/wiki/Vegeta
+36,Dragon Ball Z,Freeza,44,compatível,44,,https://www.kanzenshuu.com/wiki/Freeza
+37,Dragon Ball Z,Trunks do Futuro,119,compatível,119,,https://www.kanzenshuu.com/wiki/Future_Trunks
+38,Dragon Ball Z,Cell,141,depende do critério,140 / 141,Distinguir vestígios e casca da aparição do personagem em forma imperfeita.,https://www.daizex.com/guides/transformations/cell/
+39,Dragon Ball Z,Majin Boo,231,divergente,232,,https://www.crunchyroll.com/watch/GMKUXWQ09/buu-is-hatched
+40,Hunter x Hunter (2011),Gon Freecss,1,compatível,1,,https://hunterxhunter.fandom.com/wiki/Gon_Freecss
+41,Hunter x Hunter (2011),Kurapika,1,compatível,1,,https://hunterxhunter.fandom.com/wiki/Kurapika
+42,Hunter x Hunter (2011),Leorio Paradinight,1,compatível,1,,https://hunterxhunter.fandom.com/wiki/Episode_1_%282011%29
+43,Hunter x Hunter (2011),Killua Zoldyck,3,compatível,3,,https://hunterxhunter.fandom.com/wiki/Killua_Zoldyck?file=HxH2011_EP40_Gon_and_Killua_on_their_way_to_Yorknew.png
+44,Hunter x Hunter (2011),Hisoka Morow,3,compatível,3,,https://hunterxhunter.fandom.com/wiki/Hisoka_Morow
+45,Hunter x Hunter (2011),Chrollo Lucilfer,41,compatível,41,,https://hunterxhunter.fandom.com/wiki/Chrollo_Lucilfer?file=HxH2011_EP57_Chrollo_captured_and_Kurapika_stating_his_demands.png
+46,Hunter x Hunter (2011),Neferpitou,84,depende do critério,78 / 84,Silhueta anterior ao nascimento. O cadastro usa a aparição efetiva.,https://daddyjim.com/hunter-x-hunter/character/Neferpitou
+47,Hunter x Hunter (2011),Meruem,91,depende do critério,84 / 91,Imagem antecipada no 84 e nascimento no 91.,https://hunterxhunter.fandom.com/wiki/Meruem
+48,Attack on Titan,Eren Yeager,1,compatível,1,,https://attackontitan.fandom.com/wiki/Eren_Jaeger_%28Anime%29
+49,Attack on Titan,Mikasa Ackerman,1,compatível,1,,https://attackontitan.fandom.com/wiki/Mikasa_Ackermann_%28Anime%29
+50,Attack on Titan,Armin Arlert,1,compatível,1,,https://attackontitan.fandom.com/wiki/Armin_Arlelt_%28Anime%29
+51,Attack on Titan,Reiner Braun,2,compatível,2,A segunda parte da Queda de Shiganshina é o episódio 2.,https://attackontitan.fandom.com/wiki/Reiner_Braun_%28Anime%29
+52,Attack on Titan,Levi Ackerman,9,depende do critério,4 / 9,Aparição breve no 4 e apresentação desenvolvida no 9.,https://attackontitan.fandom.com/wiki/Levi_Ackermann_%28Anime%29
+53,Attack on Titan,Erwin Smith,12,divergente,1,,https://attackontitan.fandom.com/wiki/Erwin_Smith_%28Anime%29
+54,Attack on Titan,Zeke Yeager,37,depende do critério,26 / 37,Forma de Titã no 26 e forma humana no 37.,https://animesweet.com/anime/the-attack-of-the-giants-everything-we-know-about-zeke-from-the-anime/
+55,Tokyo Ghoul,Ken Kaneki,1,compatível,1,,https://tokyoghoul.fandom.com/wiki/Episode_1
+56,Tokyo Ghoul,Touka Kirishima,1,compatível,1,,https://tokyoghoul.fandom.com/wiki/Episode_1
+57,Tokyo Ghoul,Rize Kamishiro,1,compatível,1,,https://thetokyoghoul.fandom.com/wiki/Rize_Kamishiro
+58,Tokyo Ghoul,Juzo Suzuya,8,divergente,9,,https://tokyoghoul.fandom.com/wiki/Juuzou_Suzuya
+59,Tokyo Ghoul,Kishou Arima,24,divergente,9,Aparece em flashback no episódio 9.,https://tokyoghoul.fandom.com/wiki/Episode_9
+60,Tokyo Ghoul,Haise Sasaki,25,depende do critério,1 / 25,Haise Sasaki é a identidade adotada por Ken Kaneki. O 25 abre :re e conta a introdução dessa identidade.,https://tokyoghoul.fandom.com/wiki/Ken_Kaneki
+61,Death Note,Light Yagami,1,compatível,1,,https://www.imdb.com/title/tt0885243/
+62,Death Note,Ryuk,1,compatível,1,,https://www.imdb.com/title/tt0885243/
+63,Death Note,L Lawliet,2,depende do critério,2,Primeiro contato por comunicação mediada. Verificar convenção para presença física.,https://www.absoluteanime.com/death_note/l
+64,Death Note,Misa Amane,11,compatível,11,,https://deathnote.fandom.com/wiki/Misa_Amane
+65,Death Note,Near,26,depende do critério,26 / 27,Breve aparição no 26 e apresentação no 27.,https://www.absoluteanime.com/death_note/near
+66,Death Note,Mello,26,depende do critério,26 / 27,Breve aparição no 26 e apresentação no 27.,https://www.absoluteanime.com/death_note/mello
+67,Fullmetal Alchemist: Brotherhood,Edward Elric,1,compatível,1,,https://www.tvmaze.com/characters/124364/fullmetal-alchemist-brotherhood-edward-elric
+68,Fullmetal Alchemist: Brotherhood,Alphonse Elric,1,compatível,1,,https://www.tvmaze.com/characters/124363/fullmetal-alchemist-brotherhood-alphonse-elric
+69,Fullmetal Alchemist: Brotherhood,Roy Mustang,1,compatível,1,,https://www.tvmaze.com/characters/124366/fullmetal-alchemist-brotherhood-roy-mustang
+70,Fullmetal Alchemist: Brotherhood,Winry Rockbell,2,compatível,2,,https://fullmetal-alchemist-database.fandom.com/wiki/Winry_Rockbell
+71,Fullmetal Alchemist: Brotherhood,Scar,4,verificação inconclusiva,,A presença no 4 está documentada. Há incerteza sobre aparições breves anteriores na adaptação de 2009.,https://daddyjim.com/fullmetal-alchemist/character/Scar
+72,Fullmetal Alchemist: Brotherhood,Ling Yao,15,compatível,15,,https://fullmetal-alchemist-database.fandom.com/wiki/Ling_Yao
+73,Hajime no Ippo,Ippo Makunouchi,1,compatível,1,,https://www.absoluteanime.com/fighting_spirit/ippo
+74,Hajime no Ippo,Mamoru Takamura,1,compatível,1,,https://ippo.fandom.com/wiki/Episode_1_%28Season_1%29
+75,Hajime no Ippo,Genji Kamogawa,2,compatível,2,,https://ippo.fandom.com/wiki/Episode_2_%28Season_1%29
+76,Hajime no Ippo,Ichiro Miyata,5,divergente,2,,https://ippo.fandom.com/wiki/Episode_2_%28Season_1%29
+77,Hajime no Ippo,Ryo Mashiba,21,divergente,9,,https://ippo.fandom.com/wiki/Ry%C5%8D_Mashiba
+78,Hajime no Ippo,Takeshi Sendo,33,divergente,28,,https://ippo.fandom.com/wiki/Takeshi_Send%C5%8D
+79,Yu Yu Hakusho,Yusuke Urameshi,1,compatível,1,,https://yuyuhakusho.fandom.com/wiki/Episode_1
+80,Yu Yu Hakusho,Kazuma Kuwabara,1,compatível,1,,https://yuyuhakusho.fandom.com/wiki/Episode_1
+81,Yu Yu Hakusho,Hiei,6,compatível,6,,https://daddyjim.com/yu-yu-hakusho/episode/Episode-6
+82,Yu Yu Hakusho,Kurama,6,compatível,6,,https://yuyuhakusho.fandom.com/wiki/Episode_6
+83,Yu Yu Hakusho,Toguro Caculador,22,compatível,22,"A fonte identifica o irmão mais novo, Toguro caçula. O cadastro traz ‘Caculador’.",https://daddyjim.com/yu-yu-hakusho/character/Younger-Toguro
+84,Yu Yu Hakusho,Shinobu Sensui,67,compatível,67,,https://yuyuhakusho.fandom.com/wiki/Episode_67
+85,Jujutsu Kaisen,Yuji Itadori,1,compatível,1,,https://jujutsu-kaisen.fandom.com/wiki/Episode_1
+86,Jujutsu Kaisen,Megumi Fushiguro,1,compatível,1,,https://jujutsu-kaisen.fandom.com/wiki/Episode_1
+87,Jujutsu Kaisen,Satoru Gojo,2,divergente,1,,https://jujutsu-kaisen.fandom.com/wiki/Episode_1
+88,Jujutsu Kaisen,Nobara Kugisaki,3,divergente,2,,https://www.jjk.guide/characters/nobara-kugisaki
+89,Jujutsu Kaisen,Mahito,8,divergente,7,,https://www.jjk.guide/characters/mahito
+90,Jujutsu Kaisen,Suguru Geto,25,depende do critério,5 / 25,"No 5 aparece Kenjaku usando o corpo de Geto. Distinguir identidade e corpo, considerando apenas a série de TV.",https://jujutsu-kaisen.fandom.com/wiki/Kenjaku
+91,Baki the Grappler,Baki Hanma,1,compatível,1,,https://daddyjim.com/baki/episode/Moving-Towards-Destiny
+92,Baki the Grappler,Yujiro Hanma,4,divergente,7,,https://bakithegrappler.fandom.com/wiki/Yujiro_Hanma
+93,Baki the Grappler,Kaoru Hanayama,17,divergente,2,,https://baki.fandom.com/wiki/Those_Who_Squirm
+94,Baki the Grappler,Doppo Orochi,25,divergente,17,,https://baki.fandom.com/wiki/The_Gathering
+95,Baki the Grappler,Jack Hanma,35,divergente,25,"Episódio 1 do Torneio Máximo, equivalente ao episódio geral 25.",https://baki.fandom.com/wiki/Jack_Hanma
+96,Yu-Gi-Oh! Duel Monsters,Yugi Muto,1,compatível,1,,https://ftp.yugipedia.com/wiki/Yugi_Muto
+97,Yu-Gi-Oh! Duel Monsters,Seto Kaiba,1,compatível,1,,https://ftp.yugipedia.com/wiki/Kaiba_Seto
+98,Yu-Gi-Oh! Duel Monsters,Joey Wheeler,1,compatível,1,,https://ftp.yugipedia.com/wiki/Joey
+99,Yu-Gi-Oh! Duel Monsters,Maximillion Pegasus,2,divergente,1,,https://ftp.yugipedia.com/wiki/Maximillion_J._Pegasus
+100,Yu-Gi-Oh! Duel Monsters,Marik Ishtar,52,divergente,50,,https://ftp.yugipedia.com/wiki/Marik_Ishtar
+101,JoJos Bizarre Adventure,Jonathan Joestar,1,compatível,1,,https://www.imdb.com/title/tt3277342/
+102,JoJos Bizarre Adventure,Dio Brando,1,compatível,1,,https://www.imdb.com/title/tt3277342/
+103,JoJos Bizarre Adventure,Joseph Joestar,10,compatível,10,,https://jojowiki.com/Joseph_Joestar/Infobox
+104,JoJos Bizarre Adventure,Jotaro Kujo,27,depende do critério,26 / 27,"Jotaro aparece brevemente ao fim do 26, antes do primeiro episódio de Stardust Crusaders.",https://jojowiki.com/Jotaro_Kujo
+105,JoJos Bizarre Adventure,Josuke Higashikata,75,compatível,75,,https://www.imdb.com/title/tt5816152/
+106,JoJos Bizarre Adventure,Giorno Giovanna,114,compatível,114,,https://jojowiki.com/GW_Episode_1
+107,JoJos Bizarre Adventure,Jolyne Cujoh,153,compatível,153,,https://www.imdb.com/title/tt14391188/
+108,Slam Dunk,Hanamichi Sakuragi,1,compatível,1,,https://slamdunk.fandom.com/wiki/Hanamichi_Sakuragi
+109,Slam Dunk,Kaede Rukawa,2,divergente,1,,https://slamdunk.fandom.com/wiki/Kaede_Rukawa
+110,Slam Dunk,Takenori Akagi,4,divergente,2,,https://slamdunk.fandom.com/wiki/Takenori_Akagi
+111,Slam Dunk,Ryota Miyagi,20,compatível,20,,https://slamdunk.fandom.com/wiki/Ryota_Miyagi
+112,Slam Dunk,Hisashi Mitsui,22,divergente,21,,https://slamdunk.fandom.com/wiki/Hisashi_Mitsui
+113,Slam Dunk,Akira Sendoh,37,divergente,13,,https://slamdunk.fandom.com/wiki/Akira_Sendoh
+114,Cavaleiros do Zodiaco,Seiya de Pegaso,1,compatível,1,,https://www.cavzodiaco.com.br/animes/saga-do-santuario
+115,Cavaleiros do Zodiaco,Shiryu de Dragao,2,compatível,2,,https://www.saintseiyapedia.com/wiki/Shiry%C5%AB
+116,Cavaleiros do Zodiaco,Hyoga de Cisne,3,compatível,3,,https://saintseiyapedia.com/wiki/Hyoga
+117,Cavaleiros do Zodiaco,Shun de Andromeda,4,divergente,2,,https://saintseiyapedia.com/wiki/Shun
+118,Cavaleiros do Zodiaco,Ikki de Fenix,8,divergente,5,,https://www.saintseiyapedia.com/wiki/Ikki_du_Phoenix
+119,Cavaleiros do Zodiaco,Saga de Gemeos,42,depende do critério,,A identidade de Saga sob o elmo do Grande Mestre e as diferenças de continuidade exigem definir a cena.,https://www.saintseiyapedia.com/wiki/Les_Popes_dans_l%27anime
+120,Black Clover,Asta,1,compatível,1,,https://blackclover.fandom.com/wiki/Episode_1
+121,Black Clover,Yuno,1,compatível,1,,https://blackclover.fandom.com/wiki/Episode_1
+122,Black Clover,Yami Sukehiro,4,verificação inconclusiva,,A ficha da franquia indica o 4. Há guias que listam participação anterior no anime.,https://blackclover.fandom.com/wiki/Yami_Sukehiro
+123,Black Clover,Noelle Silva,5,divergente,4,,https://blackclover.fandom.com/wiki/Noelle_Silva
+124,Black Clover,Licht,34,depende do critério,,Patry usa o nome de Licht. Identificar qual indivíduo foi codificado antes de atribuir a estreia.,https://blackclover.fandom.com/wiki/Licht
+125,Steins;Gate,Rintaro Okabe,1,compatível,1,,https://steins-gate.fandom.com/wiki/Rintaro_Okabe
+126,Steins;Gate,Kurisu Makise,1,compatível,1,,https://steins-gate.fandom.com/wiki/Kurisu_Makise
+127,Steins;Gate,Mayuri Shiina,1,compatível,1,,https://steins-gate.fandom.com/wiki/Mayuri_Shiina?page=3
+128,Steins;Gate,Itaru Hashida,2,divergente,1,,https://steins-gate.fandom.com/wiki/Itaru_Hashida
+129,Sword Art Online,Kirito,1,compatível,1,,https://swordartonline.fandom.com/wiki/Sword_Art_Online_Episode_01
+130,Sword Art Online,Asuna Yuuki,2,depende do critério,1 / 2,Breve aparição no 1 e apresentação no 2.,https://newikis.com/en/Asuna_%28Sword_Art_Online%29
+131,Sword Art Online,Sinon,26,compatível,26,T2E1 equivale ao episódio geral 26.,https://dengeki.fandom.com/wiki/Asada_Shino
+132,Sword Art Online,Eugeo,50,compatível,50,Alicization E1 equivale ao episódio geral 50.,https://swordartonline.fandom.com/wiki/Eugeo
+133,The Promised Neverland,Emma,1,compatível,1,,https://yakusokunoneverland.fandom.com/wiki/Emma_%28Anime%29
+134,The Promised Neverland,Norman,1,compatível,1,,https://yakusokunoneverland.fandom.com/wiki/Norman_%28Anime%29
+135,The Promised Neverland,Ray,1,compatível,1,,https://www.tvmaze.com/characters/900241/the-promised-neverland-ray
+136,The Promised Neverland,Isabella,1,compatível,1,,https://www.tvmaze.com/characters/900245/the-promised-neverland-isabella

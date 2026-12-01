@@ -1,0 +1,1086 @@
+id_episodio,id_arco,numero_geral,imdb_id_serie,imdb_temporada,imdb_numero_episodio,imdb_id_episodio,titulo_imdb,nota,num_votos,fonte
+1,1,1,tt0388629,1,1,tt0947442,I'm Luffy! The Man Who Will Become the Pirate King!,8.4,43932,IMDb
+2,1,2,tt0388629,1,2,tt0947176,"The Great Swordsman Appears! Pirate Hunter, Roronoa Zoro",8.4,27103,IMDb
+3,1,3,tt0388629,1,3,tt0947175,Morgan vs. Luffy! Who's This Beautiful Young Girl?,8.0,9717,IMDb
+4,1,4,tt0388629,1,4,tt0947174,Luffy's Past! The Red-haired Shanks Appears!,8.4,8471,IMDb
+5,1,5,tt0388629,1,5,tt0948320,"Fear, Mysterious Power! Pirate Clown Captain Buggy!",7.5,6232,IMDb
+6,1,6,tt0388629,1,6,tt0949128,Desperate Situation! Beast Tamer Mohji vs. Luffy!,7.7,6143,IMDb
+7,1,7,tt0388629,1,7,tt0952145,Souzetsu Kettou! Kengou Zoro vs Kyokugei no Cabaji!,7.5,5622,IMDb
+8,1,8,tt0388629,1,8,tt0952148,Shousha wa Dotchi? Akuma no Mi no Nouryoku Taiketsu!,7.7,5367,IMDb
+9,1,9,tt0388629,1,9,tt0952146,Seigi no Usotsuki? Captain Usopp,7.1,4891,IMDb
+10,1,10,tt0388629,1,10,tt0952147,Shijou Saikyou no Hen na Yatsu! Saiminjutsushi Jango,7.3,4604,IMDb
+11,1,11,tt0388629,1,11,tt0957058,Inbou wo Abake! Kaizoku Shitsuji Captain Kuro,7.2,4442,IMDb
+12,1,12,tt0388629,1,12,tt0957053,Gekitotsu! Kuroneko Kaizoku-dan Sakamichi no Daikoubou!,7.5,4294,IMDb
+13,1,13,tt0388629,1,13,tt0957059,Kyoufu no Futarigumi! Nyaban Brothers VS Zoro,7.5,4177,IMDb
+14,1,14,tt0388629,1,14,tt0957056,Luffy Fukkatsu! Kaya-ojousama no Kesshi no Teikou,7.5,4095,IMDb
+15,1,15,tt0388629,1,15,tt0957055,Kuro wo Taose! Otoko Usopp Namida no Ketsui!,7.4,4041,IMDb
+16,1,16,tt0388629,1,16,tt0957057,Kayaw wo Mamore! Usopp Kaizoku-dan dai Katsuyaku!,7.6,4006,IMDb
+17,1,17,tt0388629,1,17,tt0957054,Ikari Bakuhatsu! Kuro vs Luffy Ketchaku no Yukue!,8.1,4309,IMDb
+18,1,18,tt0388629,1,18,tt0960523,Anta ga Chinju! Gaimon to Kimyou na Nakama,6.7,4053,IMDb
+19,1,19,tt0388629,1,19,tt0961581,Santouryuu no Kako! Zoro to Kuina no Chikai!,8.9,6829,IMDb
+20,1,20,tt0388629,1,20,tt0961579,Meibutsu Kokku! Kaijou Restaurant no Sanji,7.6,3913,IMDb
+21,1,21,tt0388629,1,21,tt0961572,Manekarezaru Kyaku! Sanji no Meshi to Gin no On,7.6,3762,IMDb
+22,1,22,tt0388629,1,22,tt0961580,Saikyou no Kaizoku Kantai! Teitoku Don Krieg,7.5,3659,IMDb
+23,1,23,tt0388629,1,23,tt0961576,Mamore Baratie! Dai Kaizoku: Akaashi no Zeff,7.8,3869,IMDb
+24,1,24,tt0388629,1,24,tt0961573,Taka no Me no Mihawk! Kengou Zoro Umi ni Chiru,9.2,8163,IMDb
+25,1,25,tt0388629,1,25,tt0961578,Hissatsu Ashiwaza Sakuretsu! Sanji vs Teppeki no Pearl,7.5,3616,IMDb
+26,1,26,tt0388629,1,26,tt0961582,Zeff to Sanji no Yume Maboroshi no All Blue,8.8,5422,IMDb
+27,1,27,tt0388629,1,27,tt0961577,Reitetsu Hijou no Kijin Kaizoku Kantai Souchou Gin,7.5,3531,IMDb
+28,1,28,tt0388629,1,28,tt0961574,Shinanee yo! Gekitou Luffy vs Krieg!,7.7,3476,IMDb
+29,1,29,tt0388629,1,29,tt0961575,Shitou no Ketchaku! Hara ni Kukutta Ippon no Yari!,7.9,3679,IMDb
+30,1,30,tt0388629,1,30,tt0963014,Tabidachi! Umi no Kokku wa Luffy to Tomo Ni,8.5,4609,IMDb
+31,1,31,tt0388629,1,31,tt0963015,Higashi no Umi Saiaku no Otoko! Gyojin Kaizoku Arlong!,7.5,3372,IMDb
+32,1,32,tt0388629,1,32,tt0963016,Kokoyashi Mura no Majo! Arlong no Onna Kanbu,7.6,3313,IMDb
+33,1,33,tt0388629,1,33,tt0963615,Usopp Shisu? Luffy Jouriku wa Mada?,7.8,3433,IMDb
+34,1,34,tt0388629,1,34,tt0964362,Zenin Shuuketsu! Usopp ga Kataru Nami no Shinjitsu,7.4,3404,IMDb
+35,1,35,tt0388629,1,35,tt0965145,Himerareta Kako! Onna Senshi Bellemere!,8.2,3890,IMDb
+36,1,36,tt0388629,1,36,tt0965144,Ikinuke! Haha Bellemere to Nami no Kizuna!,9.0,6245,IMDb
+37,1,37,tt0388629,1,37,tt0965142,Luffy Tatsu! Uragirareta Yakusoku no Ketsumatsu!,9.4,8462,IMDb
+38,1,38,tt0388629,1,38,tt0965143,Luffy Dai Pinchi! Gyojin vs Luffy Kaizoku-dan,8.2,3904,IMDb
+39,1,39,tt0388629,1,39,tt0967036,Luffy Suibotsu! Zoro vs Tako no Hatchan,8.1,3631,IMDb
+40,1,40,tt0388629,1,40,tt0967038,Hokoritakaki Senshi! Gekitou Sanji to Usopp,8.0,3562,IMDb
+41,1,41,tt0388629,1,41,tt0967037,Luffy Zenkai! Nami no Ketsui to Mugiwara Boushi,8.1,3503,IMDb
+42,1,42,tt0388629,1,42,tt0967034,Sakuretsu! Gyojin Arlong Umi kara no Moukougeki!,8.0,3473,IMDb
+43,1,43,tt0388629,1,43,tt0967040,Gyojin Teikoku no Owari! Nami wa Ore no Nakama Da!,8.7,4701,IMDb
+44,1,44,tt0388629,1,44,tt0967039,Egao no Tabidachi! Saraba Furusato Cocoyashi Mura,7.9,3514,IMDb
+45,1,45,tt0388629,1,45,tt0967033,Joukinkubi! Mugiwara no Luffy Yo ni Shirewataru,7.8,3442,IMDb
+46,1,46,tt0388629,1,46,tt0967035,Mugiwara o Oe! Chiisana Buggy no Daibouken,6.3,3240,IMDb
+47,1,47,tt0388629,1,47,tt0967042,Omachikane! Aa Fukkatsu no Buggy Senchou!,6.1,3208,IMDb
+48,1,48,tt0388629,1,48,tt0967041,Hajimari to Owari no Machi: Loguetown Jouriku,7.9,3518,IMDb
+49,1,49,tt0388629,1,49,tt0968127,Sandai Kitetsu to Yubashiri! Zoro no Shintou to Onna Souchou,8.1,3784,IMDb
+50,1,50,tt0388629,1,50,tt0968128,Usopp Tai Kozure no Daddy: Mahiru no Kettou,7.4,3279,IMDb
+51,1,51,tt0388629,1,51,tt0968125,Honoo no Ryouri Battle? Sanji VS Bijin Chef,6.9,2846,IMDb
+52,1,52,tt0388629,1,52,tt0968126,Buggy no Revenge! Shokeidai de Warau Otoko!,8.3,3390,IMDb
+53,1,53,tt0388629,1,53,tt0969499,Densetsu wa Hajimatta! Mezase Grand Line,8.5,3912,IMDb
+54,1,54,tt0388629,1,54,tt0970336,Aratanaru Bouken no Yokan! Nazo no Shoujo Apis,7.0,2315,IMDb
+55,1,55,tt0388629,1,55,tt0971061,Kiseki no Seibutsu! Apis no Himitsu to Densetsu no Shima,6.7,2277,IMDb
+56,1,56,tt0388629,1,56,tt0971059,Eric Shutsugeki! Gunkanjima kara no Daidasshutsu!,6.6,2213,IMDb
+57,1,57,tt0388629,1,57,tt0971060,Zekkai no Kotou! Densetsu no Lost Island,6.5,2190,IMDb
+58,1,58,tt0388629,1,58,tt0971909,Haikyo no Kettou! Kinpaku no Zoro VS Erik!,6.6,2159,IMDb
+59,1,59,tt0388629,1,59,tt0971910,Luffy Kanzen Houi! Teitoku Nelson no Hisaku,6.8,2159,IMDb
+60,1,60,tt0388629,1,60,tt0971911,Oozora o Mau Mono! Yomigaeru Sennen no Densetsu!,7.0,2159,IMDb
+61,1,61,tt0388629,1,61,tt0973526,Ikari no Kecchaku! Red Line o Norikoero!,7.5,2444,IMDb
+62,2,62,tt0388629,1,62,tt0975812,Saisho no Toride? Kyodai Kujira Laboon Arawaru,7.5,2593,IMDb
+63,2,63,tt0388629,1,63,tt0976906,Otoko no Yakusoku! Luffy to Kujira Saikai no Chikai,7.5,2579,IMDb
+64,2,64,tt0388629,1,64,tt0976907,Kaizoku Kangei no Machi? Whiskey Peak Jouriku,7.6,2492,IMDb
+65,2,65,tt0388629,1,65,tt0976911,Sakuretsu Santouryuu! Zoro VS Baroque Works!,8.2,2745,IMDb
+66,2,66,tt0388629,1,66,tt0976915,Shinken Shoubu! Luffy VS Zoro Nazo no Daikettou!,8.0,2650,IMDb
+67,2,67,tt0388629,1,67,tt0976910,Oujo Vivi o Todokero! Luffy Kaizoku Dan Shukkou,7.9,2646,IMDb
+68,2,68,tt0388629,1,68,tt0976917,Ganbare Coby! Coby-Meppo Kaigun Funtou Ki,6.6,2428,IMDb
+69,2,69,tt0388629,1,69,tt0976909,Coby-Meppo no Ketsui! Garp Chuujou no Oyagokoro,6.8,2425,IMDb
+70,2,70,tt0388629,1,70,tt0976914,Taiko no Shima! Little Garden ni Hisomu Kage!,7.1,2404,IMDb
+71,2,71,tt0388629,1,71,tt0976912,Dekkai Kettou! Kyojin Dorry to Brogy,7.3,2421,IMDb
+72,2,72,tt0388629,1,72,tt0976913,Luffy Ikaru! Seinaru Kettou ni Hiretsu na Wana!,7.2,2365,IMDb
+73,2,73,tt0388629,1,73,tt0976908,Brogy Shouri no Goukyuu! Elbaf no Kecchaku,7.4,2354,IMDb
+74,2,74,tt0388629,1,74,tt0976916,Ma no Candle! Munen no Namida to Ikari no Namida,7.6,2390,IMDb
+75,2,75,tt0388629,1,75,tt0979320,Luffy o Osou Maryoku! Colors Trap,7.5,2345,IMDb
+76,2,76,tt0388629,1,76,tt0980659,Iza Hangeki! Usopp no Kiten to Kaenboshi!,7.6,2329,IMDb
+77,2,77,tt0388629,1,77,tt0980660,Saraba Kyojin no Shima! Arabasuta o Mezase,7.5,2351,IMDb
+78,2,78,tt0388629,1,78,tt0980661,Nami ga Byouki? Umi ni Furu Yuki no Mukou ni!,7.2,2327,IMDb
+79,2,79,tt0388629,1,79,tt0980658,Kishuu! Bliking Gou to Blik no Wapol,7.5,2290,IMDb
+80,2,80,tt0388629,1,80,tt0980657,Isha no Inai Shima? Na mo Naki Kuni no Bouken!,7.5,2299,IMDb
+81,2,81,tt0388629,1,81,tt0980662,Happy kai? Majo to Yobareta Isha!,7.4,2268,IMDb
+82,2,82,tt0388629,1,82,tt0982392,Dolton no Kakugo! Wapol Gundan Shima ni Jouriku,7.5,2273,IMDb
+83,2,83,tt0388629,1,83,tt0982399,Yuki no Sumu Shima! Drum-Rocky o Nobore!,8.1,2885,IMDb
+84,2,84,tt0388629,1,84,tt0982402,Tonakai wa Aoppana! Chopper no Himitsu,7.9,2461,IMDb
+85,2,85,tt0388629,1,85,tt0982394,Hamidashi Mono no Yume! Yabuisha Hiluluk!,8.6,3356,IMDb
+86,2,86,tt0388629,1,86,tt0982397,Hiluluk no Sakura to Uketsugareyuku Ishi!,9.4,6416,IMDb
+87,2,87,tt0388629,1,87,tt0982405,Versus Wapol Gundan! Bakubaku no Mi no Nouryoku!,8.1,2755,IMDb
+88,2,88,tt0388629,1,88,tt0982393,Zoan-kei Akuma no Mi! Chopper Nanadan Henkei,7.7,2316,IMDb
+89,2,89,tt0388629,1,89,tt0982406,Oukoku no Shihai Owaru Toki! Shinnen no Hata wa Eien ni,7.8,2290,IMDb
+90,2,90,tt0388629,1,90,tt0982398,Hiluluk no Sakura! Drum Rocky no Kiseki,8.9,4386,IMDb
+91,2,91,tt0388629,1,91,tt0982395,Sayonara Drum-tou! Boku wa Umi e Deru!,7.8,2351,IMDb
+92,2,92,tt0388629,1,92,tt0982404,Arabasta no Eiyuu to Senjou no Ballerina,7.6,2250,IMDb
+93,2,93,tt0388629,1,93,tt0982391,Iza Sabaku no Kuni e! Ame o Yobu Kona to Hanrangun,7.2,2230,IMDb
+94,2,94,tt0388629,1,94,tt0982400,Gouketsu-tachi no Saikai! Yatsu no Na wa Hiken no Ace,8.9,4721,IMDb
+95,2,95,tt0388629,1,95,tt0982389,Ace to Luffy! Atsuki Omoi to Kyoudai no Kizuna,8.2,2543,IMDb
+96,2,96,tt0388629,1,96,tt0982403,Midori no Machi Erumaru to Kung Fu Jugon!,7.3,2227,IMDb
+97,2,97,tt0388629,1,97,tt0982390,Suna no Kuni no Bouken! Ennetsu no Daichi ni Sumu Mamono,7.2,2161,IMDb
+98,2,98,tt0388629,1,98,tt0982396,Sabaku no Kaizokudan Toujou! Jiyuu ni Ikiru Otoko-tachi,6.8,1989,IMDb
+99,2,99,tt0388629,1,99,tt0982401,Nisemono no Iji! Kokoro no Hanrangun Kamyu!,6.8,1953,IMDb
+100,2,100,tt0388629,1,100,tt0983631,Hanrangun Senshi Kouza! Vivi ni Chikatta Yume!,7.4,2203,IMDb
+101,2,101,tt0388629,1,101,tt0984619,Kagerou no Kettou! Ace vs Otoko Scorpion,6.7,1971,IMDb
+102,2,102,tt0388629,1,102,tt1015305,Iseki to Mayoigo! Vivi to Nakama to Kuni no Katachi,7.0,1860,IMDb
+103,2,103,tt0388629,1,103,tt0987431,Spiders Cafe ni 8-ji Teki Kanbu Shuugou,7.2,2006,IMDb
+104,2,104,tt0388629,1,104,tt0987433,Luffy Tai Vivi! Nakama ni Kakeru Namida no Chikai,7.8,2186,IMDb
+105,2,105,tt0388629,1,105,tt0987440,Alabasta Sensen! Yume no Machi Rainbase,7.7,1988,IMDb
+106,2,106,tt0388629,1,106,tt0987447,Zettai Zetsumei no Wana! Rain Dinners Totsunyuu,8.1,2092,IMDb
+107,2,107,tt0388629,1,107,tt0987436,Utopia Sakusen Hatsudou! Ugokidashita Uneri,8.1,2083,IMDb
+108,2,108,tt0388629,1,108,tt0987442,Kyoufu no Bananawani to Mr. Prince,8.2,2111,IMDb
+109,2,109,tt0388629,1,109,tt0987443,Gyakuten Dai Dasshutsu e no Kagi! Doru-Doru Ball!,8.4,2648,IMDb
+110,2,110,tt0388629,1,110,tt0987434,Nasake Muyou no Shitou! Luffy vs Crocodile,9.2,4909,IMDb
+111,2,111,tt0388629,1,111,tt0987444,Kiseki e no Shissou! Arabasta Doubutsu Land,7.8,2024,IMDb
+112,2,112,tt0388629,1,112,tt0987437,Hanrangun Tai Kokuougun! Kessen wa Alubarna!,8.1,2104,IMDb
+113,2,113,tt0388629,1,113,tt0987430,Nageki no Alubarna! Gekitou Carue Taichou!,7.6,1976,IMDb
+114,2,114,tt0388629,1,114,tt0987439,Nakama no Yume ni Chikau! Kettou Mogurazuka 4-bangai,7.7,2066,IMDb
+115,2,115,tt0388629,1,115,tt0987445,Honjitsu Daikoukai! Mane-Mane Montage!,8.0,2156,IMDb
+116,2,116,tt0388629,1,116,tt0987446,Nami ni Henshin! Bon Clay Renpatsu Ballet Kenpou,7.9,2061,IMDb
+117,2,117,tt0388629,1,117,tt0987435,Nami no Senpuu Chuuihou! Clima Takt Sakuretsu,7.8,2072,IMDb
+118,2,118,tt0388629,1,118,tt0987438,Ouke ni Tsutawaru Himitsu! Kodai Heiki Pluton,7.7,1966,IMDb
+119,2,119,tt0388629,1,119,tt0987432,Gouken no Gokui! Koutetsu o Kiru Chikara to Mono no Kokyuu,9.2,5121,IMDb
+120,2,120,tt0388629,1,120,tt0987441,Tatakai wa Owatta! Kooza ga Kakageta Shiroi Hata,7.9,2049,IMDb
+121,2,121,tt0388629,1,121,tt0989332,Vivi no Koe no Yukue! Hero wa Maiorita!,8.4,2545,IMDb
+122,2,122,tt0388629,1,122,tt0990866,Suna Wani to Mizu Luffy! Kettou Dai 2 Round,8.8,3427,IMDb
+123,2,123,tt0388629,1,123,tt0990867,Wanippoi! Ouke no Haka e Hashire Luffy!,8.2,2137,IMDb
+124,2,124,tt0388629,1,124,tt0992438,Akumu no Toki Semaru! Koko wa Sunasunadan Himitsu Kichi,8.1,2065,IMDb
+125,2,125,tt0388629,1,125,tt0992435,Idainaru Tsubasa! Waga Na wa Kuni no Shugoshin Pell,9.0,4184,IMDb
+126,2,126,tt0388629,1,126,tt0992430,Koeteiku! Arabasta ni Ame ga Furu!,9.5,7612,IMDb
+127,2,127,tt0388629,1,127,tt0992426,Buki yo Saraba! Kaizoku to Ikutsuka no Seigi,8.2,2091,IMDb
+128,2,128,tt0388629,1,128,tt0992439,Kaizoku-tachi no Utage to Arabasta Dasshutsu Sakusen!,8.0,2087,IMDb
+129,2,129,tt0388629,1,129,tt0992428,Hajimari wa Ano Hi! Vivi ga Kataru Boukentan!,9.2,4952,IMDb
+130,2,130,tt0388629,1,130,tt0992427,Kiken na Kaori! Shichininme wa Nico Robin!,8.6,3045,IMDb
+131,90,131,tt0388629,1,131,tt0992436,Hajimete no Kranke! Rumble Ball Hiwa,7.1,1621,IMDb
+132,90,132,tt0388629,1,132,tt0992437,Koukaishi no Hanran! Yuzurenai Yume no Tame ni!,6.5,1585,IMDb
+133,90,133,tt0388629,1,133,tt0992433,Uketsugareru Recipe! Curry no Tetsujin Sanji,6.7,1546,IMDb
+134,90,134,tt0388629,1,134,tt0992431,Sakasete Misemasu! Otoko Usopp Hasshakudama,6.7,1540,IMDb
+135,90,135,tt0388629,1,135,tt0992432,Uwasa no Kaizokugari! Sasurai no Kenshi Zoro,6.8,1499,IMDb
+136,91,136,tt0388629,1,136,tt0992441,Yagi no Shima no Zenny to Yama no Naka no Kaizokusen!,6.4,1513,IMDb
+137,91,137,tt0388629,1,137,tt0992429,Moukarimakka? Kanekashi Zenny no Yabou!,6.5,1499,IMDb
+138,91,138,tt0388629,1,138,tt0992440,Shima no Otakara no Yukue! Zenny Kaizokudan Shutsugeki!,6.5,1498,IMDb
+139,92,139,tt0388629,1,139,tt0992434,Niji-iro no Kiri Densetsu! Ruluka Tou no Roujin Henzo,6.6,1482,IMDb
+140,92,140,tt0388629,1,140,tt0993407,Eien no Kuni no Juunin! Pumpkin Kaizokudan!,6.6,1467,IMDb
+141,92,141,tt0388629,1,141,tt0993404,Furusato e no Omoi! Dasshutsu Funou no Kaizoku Hakaba!,6.5,1455,IMDb
+142,92,142,tt0388629,1,142,tt0993406,Ransen Hisshi! Wetton no Yabou to Niji no Tou,6.6,1448,IMDb
+143,92,143,tt0388629,1,143,tt0993405,Soshite Densetsu ga Hajimaru! Iza Niji no Kanata e,7.3,1472,IMDb
+144,3,144,tt0388629,1,144,tt0995514,Ubawareta Log! Salvage-ou Mashira!,7.2,1805,IMDb
+145,3,145,tt0388629,1,145,tt0995512,Kaibutsu Toujou! Shirohige Ichimi ni wa Te o Dasuna,7.5,1878,IMDb
+146,3,146,tt0388629,1,146,tt0995513,Yume o Miruna! Azakeri no Machi Mock Town!,8.1,2110,IMDb
+147,3,147,tt0388629,1,147,tt0998824,Kaizoku no Takami! Yume o Kataru Otoko to Kaitei Tansaku Ou,7.7,1943,IMDb
+148,3,148,tt0388629,1,148,tt0998829,"Densetsu no Ichizoku! ""Usotsuki Norland""",7.5,1798,IMDb
+149,3,149,tt0388629,1,149,tt0998826,Kumo Kaji Ippai! Southbird o Oe!,7.3,1757,IMDb
+150,3,150,tt0388629,1,150,tt0998825,Yume wa Kanawanai!? Bellamy VS Saruyama Rengou,8.1,1927,IMDb
+151,3,151,tt0388629,1,151,tt0998828,Ichioku no Otoko! Sekai Saikou Kenryoku to Kaizoku Kurohige,9.4,5750,IMDb
+152,3,152,tt0388629,1,152,tt0998827,Fune wa Sora o Yuku! Knock-Up Stream ni Nore,8.3,2009,IMDb
+153,3,153,tt0388629,1,153,tt0998830,Koko wa Sora no Umi! Sora no Kishi to Tengoku no Mon,7.7,1750,IMDb
+154,3,154,tt0388629,1,154,tt1005569,Kami no Kuni Skypiea! Kumo no Nagisa no Tenshi-tachi,7.4,1729,IMDb
+155,3,155,tt0388629,1,155,tt1005566,Kindan no Seichi! Kami no Sumu Shima to Ten no Sabaki!,7.4,1705,IMDb
+156,3,156,tt0388629,1,156,tt1005562,Hayaku mo Hanzaisha!? Skypiea no Hou no Bannin,7.4,1690,IMDb
+157,3,157,tt0388629,1,157,tt1005560,Dasshutsu Naru ka!? Ugokihajimeta Kami no Shiren!,7.3,1672,IMDb
+158,3,158,tt0388629,1,158,tt1005575,Lovely-doori no Wana! Zennounaru God Enel,7.6,1704,IMDb
+159,3,159,tt0388629,1,159,tt1005567,Susume Karasumaru! Ikenie no Saidan o Mezase,7.5,1669,IMDb
+160,3,160,tt0388629,1,160,tt1005572,Seizonritsu 10%! Mantra-tsukai no Shinkan Satori!,7.5,1663,IMDb
+161,3,161,tt0388629,1,161,tt1005571,"""Tama no Shiren"" no Kyoui! Mayoi no Mori no Shitou",7.3,1672,IMDb
+162,3,162,tt0388629,1,162,tt1005561,Chopper Abunau Shi! Moto Kami vs Shinkan Shura,7.7,1659,IMDb
+163,3,163,tt0388629,1,163,tt1005564,Makafushigi! Himo no Shiren to Koi no Shiren!?,7.6,1644,IMDb
+164,3,164,tt0388629,1,164,tt1005570,Shandora no tou wo Nobose! Senshi Wiper,7.8,1694,IMDb
+165,3,165,tt0388629,1,165,tt1005565,Tenkuu no Ougonkyou Jaya! Mezase Kami no Yashiro!,7.5,1622,IMDb
+166,3,166,tt0388629,1,166,tt1005563,Ougon Zenya Matsuri! Varse e no Omoi!,7.3,1654,IMDb
+167,3,167,tt0388629,1,167,tt1005568,God Enel Toujou!! Ikinokori e no Yoake Kyoku,7.4,1616,IMDb
+168,3,168,tt0388629,1,168,tt1005574,Kibamuku Uwabami! Tsui ni Hajimaru Survival Game,7.3,1648,IMDb
+169,3,169,tt0388629,1,169,tt1005573,Sutemi no Haigeki! Senki Wiper no Kakugo,7.7,1704,IMDb
+170,3,170,tt0388629,1,170,tt1008756,Kuuchuu no Gekisen! Kaizoku Zoro VS Senshi Braham,7.9,1749,IMDb
+171,3,171,tt0388629,1,171,tt1008761,Unaru Burn Bazooka!! Luffy VS Senki Wiper,7.6,1654,IMDb
+172,3,172,tt0388629,1,172,tt1008767,Numa no Shiren! Chopper VS Shinkan Gedatsu!!,7.7,1661,IMDb
+173,3,173,tt0388629,1,173,tt1008769,Muteki no Nouryoku! Akasareru Enel no Shoutai,7.8,1696,IMDb
+174,3,174,tt0388629,1,174,tt1008772,Maburoshi no Miyako! Yuudai Naru Shandra no Iseki!!,7.9,1748,IMDb
+175,3,175,tt0388629,1,175,tt1008753,Seizonritsu 0%!! Chopper VS Shinkan Ohm,7.6,1652,IMDb
+176,3,176,tt0388629,1,176,tt1008754,Giant Jack o Nobore!! Jouzou Iseki no Shitou,7.9,1732,IMDb
+177,3,177,tt0388629,1,177,tt1008774,Tetsu no Shiren no Shinkoccyou! Shiruibara Death Match!!,7.8,1697,IMDb
+178,3,178,tt0388629,1,178,tt1008760,Hotobashiru Zangeki! Zoro VS Shinkan Ohm!!,8.3,2186,IMDb
+179,3,179,tt0388629,1,179,tt1008771,Kuzure Yuku Jousou Iseki! Finale e no Quintet!!,8.1,1809,IMDb
+180,3,180,tt0388629,1,180,tt1008751,Kodai Iseki no Taiketsu! God Enel no Mokuteki!!,8.9,3566,IMDb
+181,3,181,tt0388629,1,181,tt1008445,Fairy Vearth e no Yabou Hakobune Maxim!!,8.2,1797,IMDb
+182,3,182,tt0388629,1,182,tt1008757,Tsuini Gekitotsu! Kaizoku Luffy VS God Enel!!,9.0,3742,IMDb
+183,3,183,tt0388629,1,183,tt1008765,Maxim Fujou! Ugoki Hajimeta Deathpiea!!,9.0,3683,IMDb
+184,3,184,tt0388629,1,184,tt1008764,Luffy Rakka! Kami no Sabaki to Nami no Nozomi!!,8.0,1756,IMDb
+185,3,185,tt0388629,1,185,tt1008773,Mezameta Futari! Moeru Koi no Kyuushutsu Zensen,8.7,3143,IMDb
+186,3,186,tt0388629,1,186,tt1008752,Zetsubou e no Capriccio Semaei Kuru Sora Shima no Shoumetsu!!,7.8,1652,IMDb
+187,3,187,tt0388629,1,187,tt1008759,Kane no Ne no Michibiki! Daisenshi to Tankenka no Monogatari,7.7,1734,IMDb
+188,3,188,tt0388629,1,188,tt1008758,Jubaku kara no Kaihou! Daisenshi ga Nagashita Namida!!,7.8,1760,IMDb
+189,3,189,tt0388629,1,189,tt1008755,Eien no Shinyuu! Oo-unabari ni Hibikuchikai no Kane!!,9.1,3924,IMDb
+190,3,190,tt0388629,1,190,tt1008750,Angel-tou Shoumetsu! Raigou Kourin no Kyoufu!!,8.0,1738,IMDb
+191,3,191,tt0388629,1,191,tt1008763,Giant Jack o Taose! Dasshutsu e no Saigo no Nozomi,8.2,1737,IMDb
+192,3,192,tt0388629,1,192,tt1008770,Kami no Kune no Kiseki! Tenshi no Todoita Love Song,9.3,4395,IMDb
+193,3,193,tt0388629,1,193,tt1008768,Tatakai no Shuuen! Tooku Hibiku Hokori Takaki Fantasia,8.0,1811,IMDb
+194,3,194,tt0388629,1,194,tt1008762,Ware Koko ni Itaru! Poneglyphs ga Tsumugu Mono,8.0,1722,IMDb
+195,3,195,tt0388629,1,195,tt1008766,Iza Seikai e!! Omoi ga Orinasu Saishuu Gakushou,7.7,1622,IMDb
+196,93,196,tt0388629,1,196,tt1010187,Hijoujitai Hatsurei! Akumei Takaki Kaisokusen Sennyuu!,7.2,1386,IMDb
+197,93,197,tt0388629,1,197,tt1010190,Ryourinin Sanji! Kaigun Shokudou de Shinka Hakki!,7.3,1378,IMDb
+198,93,198,tt0388629,1,198,tt1010196,Torawareru Zoro to Chopper Kinkyuu Shittou,7.1,1363,IMDb
+199,93,199,tt0388629,1,199,tt1010192,Semaru Kaigun no Sousa mou! Torawareta Futari Me!,7.4,1406,IMDb
+200,93,200,tt0388629,1,200,tt1010188,Kesshi no Luffy to Sanji! Kyuushutsu Dai Sakusen!,7.5,1389,IMDb
+201,93,201,tt0388629,1,201,tt1010195,Nekketsu Tokubetsu Butai Sansen! Bridge Koubousen!,7.3,1301,IMDb
+202,93,202,tt0388629,1,202,tt1010186,Houi Mou Toppa! Dakkan Going Merry Gou,7.3,1308,IMDb
+203,93,203,tt0388629,1,203,tt1010194,Kieta Kaizokusen! Yousai Koubou Dai 2 Round,7.0,1314,IMDb
+204,93,204,tt0388629,1,204,tt1010189,Ougon Dakkan Sakusen to Waver Kaishuu Sakusen!,7.2,1293,IMDb
+205,93,205,tt0388629,1,205,tt1010193,Ichimoudajin Keikaku! Jonathan Jishin no Hisaku,7.2,1296,IMDb
+206,93,206,tt0388629,1,206,tt1010191,Saraba Kaigun Yousai! Dasshutsu e no Saigo no Koubou,7.6,1345,IMDb
+207,94,207,tt0388629,1,207,tt1011804,Long Ring Long Land no Dai Bouken!,7.2,1528,IMDb
+208,94,208,tt0388629,1,208,tt1011809,Foxy Kaizoku Dan to Davy Back!,6.9,1519,IMDb
+209,94,209,tt0388629,1,209,tt1011807,Dai Ikkaisen! Gururi Isshuu Doughnut Race,7.0,1494,IMDb
+210,94,210,tt0388629,1,210,tt1011805,Gingitsune no Foxy! Mouretsu Bougai Kousei,7.0,1491,IMDb
+211,94,211,tt0388629,1,211,tt1011808,Dai 2 Kaisen! Buchi Kome Groggy Ring,7.1,1511,IMDb
+212,94,212,tt0388629,1,212,tt1011806,Red Card Renpatsu! Groggy Ring,7.5,1501,IMDb
+213,94,213,tt0388629,1,213,tt1015304,Dai Sankaisen! Guru Guru Roller Race!,6.9,1404,IMDb
+214,94,214,tt0388629,1,214,tt1015830,Hakunetsu Bakusou Race! Saishuu Round Totsunyuu!,7.2,1386,IMDb
+215,94,215,tt0388629,1,215,tt1015837,Unaru Netsukyuu Goukyuu! Kaizoku Dodgeball!,6.6,1443,IMDb
+216,94,216,tt0388629,1,216,tt1015832,Dangai no Kessen! Daruma-san ga Koronda!,6.5,1431,IMDb
+217,94,217,tt0388629,1,217,tt1015831,Captain Taiketsu! Saishuusen Combat!,6.8,1518,IMDb
+218,94,218,tt0388629,1,218,tt1015833,Zenkai Noro Noro Kougeki VS Fujimi no Luffy,6.9,1514,IMDb
+219,94,219,tt0388629,1,219,tt1015835,Souzetsu Nettou Combat! Unmei no Saishuu Kecchaku,7.2,1442,IMDb
+220,94,220,tt0388629,1,220,tt1015838,Ushinatta? Ubawareta? Omae wa Dare Da?,7.0,1313,IMDb
+221,94,221,tt0388629,1,221,tt1015836,Fue o Idaita Nazo no Shounen to Robin no Suiri!,6.8,1304,IMDb
+222,94,222,tt0388629,1,222,tt1015834,Iza Kioku o Dakkan Seyo! Kaizoku Dan Shima ni Jouriku,6.6,1208,IMDb
+223,94,223,tt0388629,1,223,tt1017187,Kiba o Muku Zoro! Tachihadakatta Yajuu!,6.9,1201,IMDb
+224,94,224,tt0388629,1,224,tt1017185,Honjou o Awarashita Kioku Dorobou no Saigo Gyakushuu,6.7,1193,IMDb
+225,94,225,tt0388629,1,225,tt1017183,Hokori takaki otoko! Gin Gitsune no Foxy,6.3,1249,IMDb
+226,94,226,tt0388629,1,226,tt1017186,Mottomo Muteki ni Tsuyoi Yatsu? Tomottomo Kiken na Otoko!,6.4,1298,IMDb
+227,94,227,tt0388629,1,227,tt1017178,Kaigun Honbu Taishou Aokiji! Saikou Senryoku no Kyoui,8.9,3797,IMDb
+228,94,228,tt0388629,1,228,tt1017179,Gomu to Koori no Ikkiuchi! Luffy vs Aokiji,8.3,2023,IMDb
+229,4,229,tt0388629,1,229,tt1017180,Shissou Umi Ressha to Mizu no Toshi Water Seven,7.6,1656,IMDb
+230,4,230,tt0388629,1,230,tt1017181,Suijou Toshi no Bouken! Mokushise Kyodai Zousen Koujou,7.6,1589,IMDb
+231,4,231,tt0388629,1,231,tt1017182,Franky ikka to Iceberg san!,7.6,1577,IMDb
+232,4,232,tt0388629,1,232,tt1017177,Garera Company! Soukan Ichiban Dock,7.7,1571,IMDb
+233,4,233,tt0388629,1,233,tt1017184,Kaizoku Yuukai Jiken to Shi o Matsu Dake no Kaizokusen,8.0,1643,IMDb
+234,4,234,tt0388629,1,234,tt1021874,Nakama Kyuushutsu! Harikomi Franky House,9.1,4050,IMDb
+235,4,235,tt0388629,1,235,tt1021873,Gekka no Oogenka! Kanashimi ni Hirugaeru Kaizokuki!,9.5,5738,IMDb
+236,4,236,tt0388629,1,236,tt1023407,Luffy vs Usopp! Butsukaru Otoko no Iji,9.7,12314,IMDb
+237,4,237,tt0388629,1,237,tt1023409,Genkishin Mizu no Toshi! Nerawareta Iceberg,7.7,1567,IMDb
+238,4,238,tt0388629,1,238,tt1023408,Gomu Gomu Ningen VS Ka o Fuku Cyborg,8.0,1625,IMDb
+239,4,239,tt0388629,1,239,tt1023410,Hannin wa Mugiwara Kaizukudan? Mizu no Toshi Youjinbou,7.8,1541,IMDb
+240,4,240,tt0388629,1,240,tt1026049,Eien no Wakare? Yamo o Hiku Onna Nico Robin,8.1,1683,IMDb
+241,4,241,tt0388629,1,241,tt1026051,Robin o Tsukamaero! Mugiwara Ichimi no Ketsui,7.7,1533,IMDb
+242,4,242,tt0388629,1,242,tt1026054,Aizu wa Hougeki to Tomoni! Ugokidashita CP9,8.1,1648,IMDb
+243,4,243,tt0388629,1,243,tt1026050,Kamen o Totta CP9! Sono Odoroki no Sugao,9.1,3917,IMDb
+244,4,244,tt0388629,1,244,tt1026053,Himeta Kizuna! Iceberg to Franky,9.0,3528,IMDb
+245,4,245,tt0388629,1,245,tt1026052,Kaete Koi Robin! CP9 to no Taiketsu!,8.6,2264,IMDb
+246,4,246,tt0388629,1,246,tt1030259,Mugiwara Kaizoku Dan Zenmetsu? Model Leopard no Kyoui,8.0,1638,IMDb
+247,4,247,tt0388629,1,247,tt1030265,Fune kara mo Aisareta Otoko! Usopp no Namida!,8.2,1687,IMDb
+248,4,248,tt0388629,1,248,tt1030260,Franky no Kako! Umi ressha ga Hashitta Hi,8.2,1670,IMDb
+249,4,249,tt0388629,1,249,tt1030263,Spandum no Inbou! Umi Ressha ga Yureta Hi,8.2,1677,IMDb
+250,4,250,tt0388629,1,250,tt1030264,Densetsu no Otoko no Saigo! Umi Ressha ga Naita Hi,9.0,3623,IMDb
+251,4,251,tt0388629,1,251,tt1030268,Uragiri no Shinsou! Robin no Kanashiki Ketsui!,8.9,3079,IMDb
+252,4,252,tt0388629,1,252,tt1030267,Nakama o Hikihanasu Kiteki! Hashiridasu Umi Ressha,8.0,1629,IMDb
+253,4,253,tt0388629,1,253,tt1030262,Sanji Totsunyuu! Arashi no Naka no Umiressha Battle!,7.8,1566,IMDb
+254,4,254,tt0388629,1,254,tt1030266,Nami Tamashii no Sakebi! Mugiwara no Luffy Fukkatsu!,8.1,1660,IMDb
+255,4,255,tt0388629,1,255,tt1030258,Mou Hitotsu no Umi Ressha! Rocketman Shutsugeki,7.9,1577,IMDb
+256,4,256,tt0388629,1,256,tt1030261,Nakama o Sukue! Tekidoushi ga Musunda Chikai no Kizuna!,7.8,1515,IMDb
+257,4,257,tt0388629,1,257,tt1034343,Nami o Kudake! Luffy to Zoro no Saikyou Combo,8.0,1599,IMDb
+258,4,258,tt0388629,1,258,tt1036268,Nazo no Otoko Toujou!? Sono Na wa Sogeking!,8.0,1629,IMDb
+259,4,259,tt0388629,1,259,tt1036269,Kokku Taiketsu! Sanji vs Ramen Kenpou,7.3,1501,IMDb
+260,4,260,tt0388629,1,260,tt1036271,Yane no Ue no Kettou! Franky VS Nero,7.7,1526,IMDb
+261,4,261,tt0388629,1,261,tt1036270,Gekitotsu! Onigiri Zoro VS Funekiri T-Bone,7.9,1565,IMDb
+262,4,262,tt0388629,1,262,tt1037203,Robin Soudatsusen! Sogeking no Kisaku!!,8.3,1914,IMDb
+263,4,263,tt0388629,1,263,tt1038853,Shihou no shima! Enies Lobby!,8.0,1568,IMDb
+264,95,264,tt0388629,1,264,tt1038852,Jouriku Sakusen Shidou! Mugiwara Ichimi Totsunyuu Seyo!,8.1,1611,IMDb
+265,95,265,tt0388629,1,265,tt1043240,Luffy Kaishingeki! Shihou no Shima de Daikessen!!,7.8,1534,IMDb
+266,95,266,tt0388629,1,266,tt1043239,Kyojinzoku to no Koubou! Daini no Tobira o Akero!,7.7,1504,IMDb
+267,95,267,tt0388629,1,267,tt1043241,Katsuro o Hirake! Sora o Tobu Rocketman!,7.9,1550,IMDb
+268,95,268,tt0388629,1,268,tt1043764,Luffy ni Oitsuke! Mugiwara Ichimi Souryokusen,7.9,1556,IMDb
+269,95,269,tt0388629,1,269,tt1043779,Uragirareta Robin! Sekai Seifu no Omowaku!,8.0,1585,IMDb
+270,95,270,tt0388629,1,270,tt1043766,Robin o Kaese! Luffy VS Blueno!,8.6,2684,IMDb
+271,95,271,tt0388629,1,271,tt1043765,Tachidomaru na! Hangeki no Noroshi o Agero!,8.1,1697,IMDb
+272,95,272,tt0388629,1,272,tt1043767,Luffy Mokuzen! Saibanshomae Hiroba e Shuuketsu se yo,8.5,2270,IMDb
+273,95,273,tt0388629,1,273,tt1044628,Subete wa Nakama wo Mamoru Tame ni! Gear Second Hatsudou,9.3,4642,IMDb
+274,95,274,tt0388629,1,274,tt1044629,Kotaero Robin! Mugiwara Ichimi no Sakebi!!,9.5,6551,IMDb
+275,95,275,tt0388629,1,275,tt1044631,Robin no Kako! Akuma to Yoba re ta Shoujo!,9.0,3964,IMDb
+276,95,276,tt0388629,1,276,tt1044633,Shukumei no Oyako! Sono Haha no Na wa Olvia!,9.1,3970,IMDb
+277,95,277,tt0388629,1,277,tt1044634,Ohara no Higeki! Buster Call no Kyoufu,9.5,5347,IMDb
+278,95,278,tt0388629,1,278,tt1044632,Ikitai to Ie! Oretachi wa Nakama da!!,9.7,23201,IMDb
+279,95,279,tt0388629,1,279,tt1044630,Taki ni Mukatte Tobe!! Luffy no Omoi!!,6.2,1254,IMDb
+280,95,280,tt0388629,1,280,tt1046715,"Otoko no Ikizama! Zoro no Waza, Usopp no Yume",5.8,1264,IMDb
+281,95,281,tt0388629,1,281,tt1046718,Namida ga Tsumuida Nakama no Kizuna! Nami no Sekai Chizu,6.0,1241,IMDb
+282,95,282,tt0388629,1,282,tt1046717,Wakare ga Otoko o Migaku! Sanji to Chopper,5.8,1231,IMDb
+283,95,283,tt0388629,1,283,tt1046716,Subete wa Nakama no Tame ni! Yami no Naka no Robin!,5.8,1223,IMDb
+284,95,284,tt0388629,1,284,tt1046719,Sekkeizu wa Watasanai! Franky no Ketsudan,8.1,1664,IMDb
+285,95,285,tt0388629,1,285,tt1047276,Itsutsu no Kagi o Ubae! Mugiwara Ichimi Tai CP9,7.8,1499,IMDb
+286,95,286,tt0388629,1,286,tt1047275,Akuma no Mi no Chikara! Kaku to Jabra Daihenshin,7.8,1510,IMDb
+287,95,287,tt0388629,1,287,tt1047273,Shinde mo Keran! Sanji Otoko no Kishidou!,7.8,1492,IMDb
+288,95,288,tt0388629,1,288,tt1047274,Fukurou no Gosan! Ore no Cola wa Inochi no Mizu!,8.1,1539,IMDb
+289,95,289,tt0388629,1,289,tt1047279,Zoro Shinwaza Sakuretsu! Katana no Na wa Sogeking?,8.0,1565,IMDb
+290,95,290,tt0388629,1,290,tt1047278,Seigyo Funou! Chopper Kindan no Rumble,8.6,2495,IMDb
+291,95,291,tt0388629,1,291,tt1047272,Luffy Oyabun Futatabi! Yume ka Utsutsu ka Tomikuji Soudou,5.8,1270,IMDb
+292,95,292,tt0388629,1,292,tt1047277,Oshiro de Mochi Maki Dai Race! Akai Hana no Inbou,5.6,1333,IMDb
+293,95,293,tt0388629,1,293,tt1050069,Awatsukai Kalifa! Nami ni Hakaru Sekken no Wana,7.9,1578,IMDb
+294,95,294,tt0388629,1,294,tt1051038,Hibikiwataru Kyouhou! Hatsudou Buster Call!,8.1,1610,IMDb
+295,95,295,tt0388629,1,295,tt1051034,Gonin no Nami? Hangeki wa Shinkirou to Tomo ni!,7.7,1470,IMDb
+296,95,296,tt0388629,1,296,tt1051037,Nami no Ketsudan! Bousou Chopper wo Ute!,8.1,1602,IMDb
+297,95,297,tt0388629,1,297,tt1051036,Kariudo Sanji Toujou? Usotsuki Ookami ni Okuru Banka,8.2,1598,IMDb
+298,95,298,tt0388629,1,298,tt1051039,Shakunetsu no Keri! Sanji Ashiwaza no Full Course,8.6,2383,IMDb
+299,95,299,tt0388629,1,299,tt1051035,Hakujin no Moushuu! Zoro Tai Kaku Kyouryoku Zangeki Taiketsu,8.3,1814,IMDb
+300,95,300,tt0388629,1,300,tt1051040,Kishin Zoro! Kihaku ga Miseta Asura no Keshin,9.2,4178,IMDb
+301,95,301,tt0388629,1,301,tt1054350,Spandam Kyougaku! Shihou no Tou ni Tatsu Eiyuu,9.2,3983,IMDb
+302,95,302,tt0388629,1,302,tt1054349,Robin Kaihou! Luffy Tai Lucci Choujou Kessen,8.2,1682,IMDb
+303,95,303,tt0388629,1,303,tt1054351,Hannin wa Luffy Oyabun? Kieta Oozakura o Oe,5.8,1266,IMDb
+304,95,304,tt0388629,1,304,tt1054348,Katenakya Daremo Mamorenai! Gear Third Shidou,9.0,3779,IMDb
+305,95,305,tt0388629,1,305,tt1054353,Senritsu no Kako! Yami no Seigi to Rob Lucci,8.9,3496,IMDb
+306,95,306,tt0388629,1,306,tt1054347,Maboroshi no Ningyo Arawaru? Usureyuku Ishiki no Naka de,8.1,1577,IMDb
+307,95,307,tt0388629,1,307,tt1054354,Houka ni Shizumu Shima! Franky Munen no Sakebi,8.3,1881,IMDb
+308,95,308,tt0388629,1,308,tt1054355,Luffy o Mate! Tamerai no Hashi no Shitou!,9.0,3709,IMDb
+309,95,309,tt0388629,1,309,tt1054352,Kobushi ni Kometa Omoi! Luffy Konshin no Gatling,9.7,24153,IMDb
+310,95,310,tt0388629,1,310,tt1054346,"Tomo, Umi yori Kitaru! Mugiwara Ichimi Saikyou no Kizuna",9.2,4038,IMDb
+311,95,311,tt0388629,1,311,tt1055052,Zen'in Dai Dasshutsu! Shousha no Michi wa Kaizoku no Tame ni,9.0,3696,IMDb
+312,95,312,tt0388629,1,312,tt1055053,Arigatou Merry! Yuki ni Kemuru Wakare no Umi,9.7,23742,IMDb
+313,95,313,tt0388629,1,313,tt1055051,Yaburareta Ansoku! Ai no Kobushi o Motsu Kaigun Chuujou,8.7,2641,IMDb
+314,95,314,tt0388629,1,314,tt1055054,Saikyou no Kakei? Akasareta Luffy no Chichi!,9.2,4052,IMDb
+315,95,315,tt0388629,1,315,tt1059029,Sono Na wa Shinsekai! Grand Line no Yukue,8.4,1895,IMDb
+316,95,316,tt0388629,1,316,tt1065032,Shanks Ugoku! Bousou Suru Jidai e no Kusabi,9.2,4171,IMDb
+317,95,317,tt0388629,1,317,tt1067877,Yagara o Sagasu Shoujo! Mizu no Miyako Daisousasen,6.3,1163,IMDb
+318,95,318,tt0388629,1,318,tt1067878,Haha wa Tsuyoshi! Zoro no Dotabata Kaji Tetsudai,6.2,1222,IMDb
+319,95,319,tt0388629,1,319,tt1074020,Sanji Shougeki! Nazo no Jii-san to Gekiuma Ryouri,6.7,1145,IMDb
+320,95,320,tt0388629,1,320,tt1099589,Tsui ni Zen'in Shoukin Kubi! 6-okugoe no Ichimi!,8.1,1594,IMDb
+321,95,321,tt0388629,1,321,tt1099590,Umi o Nozomu Hyakujuu no Ou! Yume no Fune Doudou Kansei!,7.9,1495,IMDb
+322,95,322,tt0388629,1,322,tt1099591,Saraba Itoshiki Kobun-tachi! Franky Tatsu,8.0,1517,IMDb
+323,95,323,tt0388629,1,323,tt1101407,Shukkou Mizu no Miyako! Otoko Usopp Kettou no Kejime,8.5,1768,IMDb
+324,95,324,tt0388629,1,324,tt1101406,Meguru Tehaisho! Kokyou wa Odoru Fune wa Susumu!,8.2,1655,IMDb
+325,95,325,tt0388629,1,325,tt1101408,Saikyou no Nouryoku! Ace o Osou Kurohige no Yami,9.3,4247,IMDb
+326,96,326,tt0388629,1,326,tt1120515,Nazo no Kaizoku Goikkou! Sunny-gou to Kiken na Wana,6.7,1058,IMDb
+327,96,327,tt0388629,1,327,tt1130438,Sunny-gou Pinch! Unare Chousoku no Himitsu Mecha,6.3,1068,IMDb
+328,96,328,tt0388629,1,328,tt1130440,Shinsekai ni Shizumu Yume! Shitsui no Kaizoku Puzzle,6.4,1058,IMDb
+329,96,329,tt0388629,1,329,tt1130439,Osoikuru Shikaku-tachi! Hyoujou Dai Battle Kaishi,6.5,1042,IMDb
+330,96,330,tt0388629,1,330,tt1141348,Dai Kusen Mugiwara Ichimi! Hata ni Kakeru Kaizoku Tamashii,6.3,1024,IMDb
+331,96,331,tt0388629,1,331,tt1141346,Atsukurushisa Zenkai! Semaru Futago no Jiryoku Power,6.4,1024,IMDb
+332,96,332,tt0388629,1,332,tt1141347,Dai Konran no Yakata! Ikaru Don to Toraware no Ichimi,6.5,1019,IMDb
+333,96,333,tt0388629,1,333,tt1141349,Fushichou Futatabi! Tomo ni Chikau Kaizokuki no Yume,6.3,1019,IMDb
+334,96,334,tt0388629,1,334,tt1141350,Atsu Atsu Choukessen! Luffy VS Shakunetsu no Don,6.6,1008,IMDb
+335,96,335,tt0388629,1,335,tt1156416,Shin Sekai de Matsu! Isamashiki Kaizoku to no Wakare,6.6,1015,IMDb
+336,97,336,tt0388629,1,336,tt1156414,Shutsudou Chopperman! Mamore Nagisa no TV-kyoku,5.2,1352,IMDb
+337,5,337,tt0388629,1,337,tt1156415,Ma no Umi Totsunyuu! Kiri ni Ukabu Nazo no Gaikotsu,8.2,1674,IMDb
+338,5,338,tt0388629,1,338,tt1171909,Hito ni Aeta Yorokobi! Gaikotsu Shinshi no Shoutai,8.1,1525,IMDb
+339,5,339,tt0388629,1,339,tt1171047,Kai Genshou Zokuzoku! Thriller Bark Jouriku,7.5,1380,IMDb
+340,5,340,tt0388629,1,340,tt1171046,Tensai to Yobareta Otoko! Hogback Arawaru!,7.4,1362,IMDb
+341,5,341,tt0388629,1,341,tt1171045,Nami Dai Pinch! Zombie Yashiki to Toumei Ningen,7.6,1380,IMDb
+342,5,342,tt0388629,1,342,tt1184226,Zombie no Nazo! Akumu no Hogback Kenkyuujo,7.5,1378,IMDb
+343,5,343,tt0388629,1,343,tt1185554,Sono Na wa Moriah! Kage o Nigiru Dai Kaizoku no Wana,7.6,1329,IMDb
+344,5,344,tt0388629,1,344,tt1185552,Zombie Song no Kyouen! Youchi no Kane wa Yami no Oto,7.5,1364,IMDb
+345,5,345,tt0388629,1,345,tt1185553,Doubutsu Ippai? Perona no Wonder Garden,6.9,1325,IMDb
+346,5,346,tt0388629,1,346,tt1185551,Kieru Mugiwara Ichimi! Arawareta Nazo no Kenshi!,7.4,1304,IMDb
+347,5,347,tt0388629,1,347,tt1202683,Nokoru Kishidou! Nami o Mamoru Uragiri Zombie,7.3,1306,IMDb
+348,5,348,tt0388629,1,348,tt1205041,Sora kara Sanjou! Kenkyou Hanauta wa Ano Otoko!,7.7,1329,IMDb
+349,5,349,tt0388629,1,349,tt1205042,Luffy Kinkyuujitai! Saikyou no Kage no Ikisaki,7.8,1335,IMDb
+350,5,350,tt0388629,1,350,tt1204610,Majin to Yobareta Senshi!! Oz Fukkatsu no Toki,7.7,1315,IMDb
+351,5,351,tt0388629,1,351,tt1217503,500-nenburi no Mezame!! Oars Kaigan!!,7.5,1304,IMDb
+352,5,352,tt0388629,1,352,tt1217504,Shinnen no Inochigoi!! Afro o Mamoru Brook,7.6,1309,IMDb
+353,5,353,tt0388629,1,353,tt1230398,Otoko no Chikai wa Shinazu!! Tooi Sora de Matsu Tomo e,8.3,1510,IMDb
+354,5,354,tt0388629,1,354,tt1230399,Kanarazu Ai ni Iku!! Brook to Yakusoku no Misaki,7.2,1317,IMDb
+355,5,355,tt0388629,1,355,tt1237221,Meshi to Nami to Kage!! Luffy Ikari no Daihangeki,7.6,1308,IMDb
+356,5,356,tt0388629,1,356,tt1239122,Usopp Saikyou? Negative wa Makasetoke,7.6,1307,IMDb
+357,5,357,tt0388629,1,357,tt1239123,General Zombie Shunsatsu!! Oars wa Bouken Kibun!!,7.8,1347,IMDb
+358,5,358,tt0388629,1,358,tt1245592,Honoo no Knight Sanji!! Keritsubuse Itsuwari no Kyoshiki,7.5,1302,IMDb
+359,5,359,tt0388629,1,359,tt1245590,Suke Suke no Innen? Ubawareta Sanji no Yume,7.5,1352,IMDb
+360,5,360,tt0388629,1,360,tt1245593,Tasukete Hero!? Teki wa Fujimi no Princess,7.7,1329,IMDb
+361,5,361,tt0388629,1,361,tt1245591,Perona Kyoufu!? Uso no U wa Usopp no U,7.8,1357,IMDb
+362,5,362,tt0388629,1,362,tt1262778,Yane ni Mau Zangeki!! Kecchaku Zoro Tai Ryuuma,8.2,1535,IMDb
+363,5,363,tt0388629,1,363,tt1262776,Chopper Gekido!! Hogback Ma no Ijutsu,7.6,1305,IMDb
+364,5,364,tt0388629,1,364,tt1262777,Oz Hoeru!! Detekoi Mugiwara no Ichimi,7.2,1300,IMDb
+365,5,365,tt0388629,1,365,tt1278287,Teki wa Luffy!! Saikyou Zombie Tai Mugiwara no Ichimi,7.5,1292,IMDb
+366,5,366,tt0388629,1,366,tt1278286,Taorero Absalom!! Nami Yuujou no Raigeki!!,7.4,1292,IMDb
+367,5,367,tt0388629,1,367,tt1284570,Ubae Down!! Hissatsu Mugiwara Docking?,8.0,1377,IMDb
+368,5,368,tt0388629,1,368,tt1284569,Ashioto Naki Shuurai!! Nazo no Boumonsha: Boukun Kuma,7.9,1388,IMDb
+369,5,369,tt0388629,1,369,tt1289319,Oars Plus Moriah: Chikara to Zunou no Saikyou Gattai,8.1,1394,IMDb
+370,5,370,tt0388629,1,370,tt1292005,Gyakuten e no Hisaku: Nightmare Luffy Kenzan,7.9,1375,IMDb
+371,5,371,tt0388629,1,371,tt1294961,"Kaimetsu, Mugiwara Ichimi: Kagekage no Chikara Zenkai",8.0,1389,IMDb
+372,5,372,tt0388629,1,372,tt1294963,Chouzetsu Battle Start! Luffy vs Luffy,8.9,3337,IMDb
+373,5,373,tt0388629,1,373,tt1294962,"Kecchaku Semaru! Tatakikome, Todome no Ichigeki",8.9,3009,IMDb
+374,5,374,tt0388629,1,374,tt1303605,Karada ga Kieru! Akumu no Shima ni Sasu Asahi!,8.5,1937,IMDb
+375,5,375,tt0388629,1,375,tt1307845,Owaranai Kiki! Mugiwara Ichimi Massatsu Shirei,8.2,1624,IMDb
+376,5,376,tt0388629,1,376,tt1311620,Subete o Hajiku: Kuma no Nikyunikyu no Chikara,9.1,3703,IMDb
+377,5,377,tt0388629,1,377,tt1322867,Nakama no Itami wa Waga Itami: Zoro Kesshi no Tatakai,9.7,68955,IMDb
+378,5,378,tt0388629,1,378,tt1326708,Tooi Hi no Yakusoku: Kaizoku no Uta to Chiisana Kujira,8.3,1754,IMDb
+379,5,379,tt0388629,1,379,tt1326707,Brook no Kako: Youki na Nakama Kanashiki Wakare,8.2,1575,IMDb
+380,5,380,tt0388629,1,380,tt1334504,Binks no Sake: Kako to Genzai o Tsunagu Uta,9.4,4532,IMDb
+381,5,381,tt0388629,1,381,tt1336960,Arata na Nakama! Ongakuka Hanauta no Brook,8.3,1549,IMDb
+382,98,382,tt0388629,1,382,tt1336961,Noronoro no Kyoui: Gingitsune no Foxy Futatabi,6.3,1039,IMDb
+383,98,383,tt0388629,1,383,tt1336962,Otakara Daisoudatsusen! Houkai! Spa Island Gou,6.3,1031,IMDb
+384,98,384,tt0388629,1,384,tt1346941,Brook's Hard Struggle the Difficult Path to Becoming a True Crewmate?,7.3,1145,IMDb
+385,98,385,tt0388629,1,385,tt1356387,Halfway Through the Grand Line Arrival! The Red Line,7.5,1357,IMDb
+386,98,386,tt0388629,1,386,tt1361271,Hatred of the Straw Hat Crew Enter Iron Mask Duval,7.4,1327,IMDb
+387,98,387,tt0388629,1,387,tt1365416,The Fated Reunion! Save the Imprisoned Fishman,7.3,1311,IMDb
+388,98,388,tt0388629,1,388,tt1365417,Tragedy! The Truth of the Unmasked Duval,7.6,1331,IMDb
+389,98,389,tt0388629,1,389,tt1379629,Explosion! The Sunny's Super Secret Weapon Gaon Cannon,7.7,1349,IMDb
+390,98,390,tt0388629,1,390,tt1384341,Gyojin-tou o Mezashite Jouriku: Sabaody Shotou,7.6,1440,IMDb
+391,98,391,tt0388629,1,391,tt1385405,Bougyaku! Sabaody no Shihaisha Tenryuubito,7.9,1665,IMDb
+392,98,392,tt0388629,1,392,tt1392081,Arata na Rival Shuuketsu! 11-nin no Choushinsei,8.4,1910,IMDb
+393,98,393,tt0388629,1,393,tt1397486,Hyouteki wa Camie!! Semaru Hitosaraiya no Mashu,8.2,1844,IMDb
+394,98,394,tt0388629,1,394,tt1397485,Camie o Sukue: Shotou ni Nokoru Ankoku no Rekishi,8.1,1710,IMDb
+395,98,395,tt0388629,1,395,tt1397487,Time Limit: Human Auction Kaimaku,8.3,1865,IMDb
+396,98,396,tt0388629,1,396,tt1411541,Tekken Sakuretsu! Auction wo Buttsubuse,9.7,17966,IMDb
+397,98,397,tt0388629,1,397,tt1418092,Dai Panic! Auction Kaijou no Shitou,9.3,4821,IMDb
+398,98,398,tt0388629,1,398,tt1418090,Taishou Kizaru Ugoku! Souzen Sabaody Shotou,9.1,3659,IMDb
+399,98,399,tt0388629,1,399,tt1418091,Houimou o Toppa Seyo! Kaigun Tai Sannin no Senchou,9.1,3643,IMDb
+400,98,400,tt0388629,1,400,tt1418352,Roger to Rayleigh: Kaizoku Ou to Sono Migiude,9.5,5142,IMDb
+401,98,401,tt0388629,1,401,tt1438166,Kaihi Fukanou!? Taishou Kizaru no Kousoku no Keri,9.1,3617,IMDb
+402,98,402,tt0388629,1,402,tt1438167,Attouteki! Kaigun no Sentou Heiki Pacifista,9.1,3694,IMDb
+403,98,403,tt0388629,1,403,tt1438165,Saranaru Kyouteki Arawaru! Masakari Katsuida Sentoumaru,9.2,3787,IMDb
+404,98,404,tt0388629,1,404,tt1438164,Taishou Kizaru no Moukou: Mugiwara Ichimi Zettaizetsumei!,9.6,7830,IMDb
+405,98,405,tt0388629,1,405,tt1453919,Kiesareta Nakama-tachi: Mugiwara Ichimi Saigo no Hi,9.8,59143,IMDb
+406,99,406,tt0388629,1,406,tt1453921,Jidaigeki Tokubetsu-hen: Luffy-Oyabun Futatabi Kenzan,5.6,1190,IMDb
+407,99,407,tt0388629,1,407,tt1453922,Jidaigeki Tokubetsu-hen: Yabure! Thriller Shoukai no Wana,5.5,1169,IMDb
+408,100,408,tt0388629,1,408,tt1453920,Jouriku! Danshi Kinsei no Shima Amazon Lily,7.5,1469,IMDb
+409,100,409,tt0388629,1,409,tt1469232,Isoge! Nakama-tachi no Moto e: Nyougashima no Bouken,7.6,1524,IMDb
+410,100,410,tt0388629,1,410,tt1472974,Minna Meromero! Kaizoku Jotei Hancock,7.7,1524,IMDb
+411,100,411,tt0388629,1,411,tt1480284,Senaka ni Kakusareta Himitsu: Souguu Luffy to Hebihime,7.8,1652,IMDb
+412,100,412,tt0388629,1,412,tt1486158,Hijou no Sabaki! Ishi ni Sareta Margaret!!,8.3,2110,IMDb
+413,100,413,tt0388629,1,413,tt1490497,Luffy Daikusen! Hebi Shimai no Haki no Chikara!!,8.9,3262,IMDb
+414,100,414,tt0388629,1,414,tt1501000,Nouryoku Zenkai Battle!! Gomugomu Tai Hebihebi,8.6,2287,IMDb
+415,100,415,tt0388629,1,415,tt1501285,Hancock no Kokuhaku: Shimai no Imawashiki Kako,8.9,3029,IMDb
+416,100,416,tt0388629,1,416,tt1505324,Ace o Sukue! Arata na Mokutekichi wa Daikangoku,8.6,2208,IMDb
+417,100,417,tt0388629,1,417,tt1510258,Koi wa Hurricane! Meromero Hancock,8.5,2219,IMDb
+418,100,418,tt0388629,1,418,tt1510261,Nakama-tachi no Yukue: Tenkou no Kagaku to Karakurishima,7.4,1303,IMDb
+419,100,419,tt0388629,1,419,tt1510260,Nakama-tachi no Yukue: Kyoudori no Shima to Momoiro no Rakuen!,6.9,1321,IMDb
+420,100,420,tt0388629,1,420,tt1510259,Nakama-tachi no Yukue: Shima wo Tsunagu Hashi to Shokujin Shokubutsu,7.4,1283,IMDb
+421,100,421,tt0388629,1,421,tt1526575,Nakama-tachi no Yukue: Negative Princess to Akuma Ou,7.5,1289,IMDb
+422,101,422,tt0388629,1,422,tt1526568,Kesshi no Sennyuu! Kaitei Kangoku Impel Down Sennyuu!,7.9,1359,IMDb
+423,101,423,tt0388629,1,423,tt1526570,Jigoku de Saikai!? Bara Bara no Mi no Jitsuryokusha!,7.9,1391,IMDb
+424,101,424,tt0388629,1,424,tt1526569,Yabure! Guren Jigoku: Buggy no Dohade Daisakusen,7.8,1320,IMDb
+425,101,425,tt0388629,1,425,tt1526576,Kangoku Saikyou no Otoko! Doku Ningen Magellan Toujou,7.7,1308,IMDb
+426,101,426,tt0388629,1,426,tt1526574,Eiga Rendou Special: Ugokidasu Kinjishi no Yabou,6.4,985,IMDb
+427,101,427,tt0388629,1,427,tt1526573,Eiga Rendou Special: Nerawareta Little East Blue,6.1,977,IMDb
+428,101,428,tt0388629,1,428,tt1526572,Eiga Rendou Special: Amigo Kaizokudan no Moukou,6.2,974,IMDb
+429,101,429,tt0388629,1,429,tt1526571,Eiga Rendou Special: Kessen! Luffy Tai Largo,6.2,968,IMDb
+430,101,430,tt0388629,1,430,tt1567592,Toraware no Ouka Shichibukai! Kaikyou no Jinbei,7.8,1316,IMDb
+431,101,431,tt0388629,1,431,tt1571558,Roubanchou Saldeath no Wana: Level 3 Kiga Jigoku,7.6,1279,IMDb
+432,101,432,tt0388629,1,432,tt1571559,Tokihanatareta Swan! Saikai! Bon Clay,7.9,1394,IMDb
+433,101,433,tt0388629,1,433,tt1581261,Shochou Magellan Ugoku: Kansei! Mugiwara Houimou,8.0,1490,IMDb
+434,101,434,tt0388629,1,434,tt1585965,Zensenryoku Shuuketsu! Level 4: Shounetsu Jigoku no Kessen,7.6,1334,IMDb
+435,101,435,tt0388629,1,435,tt1585968,Magellan Tsuyoshi! Bon Clay Tekizen Toubou,8.1,1624,IMDb
+436,101,436,tt0388629,1,436,tt1585967,Shiyuu Kessu! Sutemi no Luffy Saigo no Ichigeki,8.4,1772,IMDb
+437,101,437,tt0388629,1,437,tt1585966,Dachi dakara: Bon Clay Kesshi no Kyuushutsugyou,8.1,1818,IMDb
+438,101,438,tt0388629,1,438,tt1603776,Jigoku ni Rakuen! Impel Down Level Go ten Go,7.5,1332,IMDb
+439,101,439,tt0388629,1,439,tt1605591,Luffy Chiryou Kaishi! Iwa-san Kiseki no Chikara,7.2,1376,IMDb
+440,101,440,tt0388629,1,440,tt1610269,Kiseki wo Shinjite! Bon Clay Tamashii no Seien,7.8,1434,IMDb
+441,101,441,tt0388629,1,441,tt1610270,Luffy Fukkatsu! Iwa-san Datsugoku Keikaku Shidou!!,7.9,1391,IMDb
+442,101,442,tt0388629,1,442,tt1618354,Ace Gosou Kaishi: Saikasou Level 6 Koubou,8.2,1453,IMDb
+443,101,443,tt0388629,1,443,tt1622958,Saikyou Team Kessei: Shinkan! Impel Down,8.2,1432,IMDb
+444,101,444,tt0388629,1,444,tt1622957,Saranaru Konran! Kurohige Teach Shuurai!,8.2,1500,IMDb
+445,101,445,tt0388629,1,445,tt1622956,Kiken na Deai! Kurohige to Ame no Shiryuu,7.7,1332,IMDb
+446,101,446,tt0388629,1,446,tt1634782,Iji demo Taorenu! Honki no Hannyabal,8.4,1729,IMDb
+447,101,447,tt0388629,1,447,tt1641378,Ikari no Jet Pistol: Luffy vs Kurohige,9.0,3693,IMDb
+448,101,448,tt0388629,1,448,tt1641379,Magellan wo Tomero! Ivan-san Ougi Sakuretsu,7.9,1559,IMDb
+449,101,449,tt0388629,1,449,tt1641781,Magellan no Kisaku! Habamareta Datsugoku Sakusen,8.2,1603,IMDb
+450,101,450,tt0388629,1,450,tt1656590,Datsugoku Team Zettaizetsumei: Kinjite 'Venom Demon',8.9,3026,IMDb
+451,101,451,tt0388629,1,451,tt1656588,Okose Saigo no Kiseki: Seigi no Mon wo Toppaseyo,9.4,4589,IMDb
+452,101,452,tt0388629,1,452,tt1656589,Mezase Kaigun Honbu: Ace Kyuushutsu e no Funade,7.9,1477,IMDb
+453,101,453,tt0388629,1,453,tt1663968,Nakama-tachi no Yukue: Weatheria Report to Cyborg Animal,7.0,1258,IMDb
+454,101,454,tt0388629,1,454,tt1667997,Nakama-tachi no Yukue: Kyochou no Hina to Momoiro no Taiketsu,6.2,1339,IMDb
+455,101,455,tt0388629,1,455,tt1673345,Nakama-tachi no Yukue: Kakumeigun to Boushoku no Mori no Wana!,7.0,1239,IMDb
+456,101,456,tt0388629,1,456,tt1673346,Nakama-tachi no Yukue: Kyodai na Bohyou to Pantsu no On,7.0,1254,IMDb
+457,101,457,tt0388629,1,457,tt1680665,Marineford Chokuzen Kaisou Special: Kyoudai no Chikai!,6.7,1197,IMDb
+458,101,458,tt0388629,1,458,tt1688394,Marineford Chokuzen Kaisou Special: Shuuketsu! San Taishou,6.7,1305,IMDb
+459,6,459,tt0388629,1,459,tt1688397,Kessen no Toki Semaru! Kaigun Saikyou no Fujin Kansei!,9.3,4534,IMDb
+460,6,460,tt0388629,1,460,tt1688395,Kyodai Kantai Arawaru: Shuurai! Shirohige Kaizoku-dan,9.3,4423,IMDb
+461,6,461,tt0388629,1,461,tt1690915,Kessen no Makuake! Ace to Shirohige no Kako,9.4,4827,IMDb
+462,6,462,tt0388629,1,462,tt1712156,Sekai wo Horobosu Chikara! Gura Gura no Mi no Nouryoku,9.2,4186,IMDb
+463,6,463,tt0388629,1,463,tt1712154,Subete wo Yakitsukusu!! Taishou Akainu no Chikara!,9.3,4369,IMDb
+464,6,464,tt0388629,1,464,tt1712155,Majin no Shison! Little Oars Jr. Bakushin!,9.2,4137,IMDb
+465,6,465,tt0388629,1,465,tt1712157,Shousha dake ga Seigi: Hatsudou! Sengoku no Sakusen,9.4,4603,IMDb
+466,6,466,tt0388629,1,466,tt1726840,Mugiwara Team Touchaku: Fuuunkyuu wo Tsugeru Senjou,9.5,5695,IMDb
+467,6,467,tt0388629,1,467,tt1730291,Shindemo Tasukeru: Luffy VS Kaigun Battle Starts,9.4,4698,IMDb
+468,6,468,tt0388629,1,468,tt1738338,Gekisen no Renzoku! Nouryokusha Gundan VS Nouryokusha Gundan,9.3,4214,IMDb
+469,6,469,tt0388629,1,469,tt1738339,Kuma ni Okita Ihen Iva-san Ikari no Ichigeki,9.1,4213,IMDb
+470,6,470,tt0388629,1,470,tt1753074,Kengou Mihawk: Luffy ni Semaru Kokutou no Zangeki,9.2,4168,IMDb
+471,6,471,tt0388629,1,471,tt1753073,Senmetsu Sakusen Shidou: Pacifista Gundan no Iryoku,9.2,3982,IMDb
+472,6,472,tt0388629,1,472,tt1789622,Akainu no Bouryaku! Otoshiirerareta Shirohige,9.4,4403,IMDb
+473,6,473,tt0388629,1,473,tt1791426,Houi Sakusen Sadou! Shirohige Kaizoku-dan Zettaizetsumei!!,9.2,4064,IMDb
+474,6,474,tt0388629,1,474,tt1799490,Shokei Shikkou Meirei Kudaru: Houiheki wo Toppaseyo!,9.7,8434,IMDb
+475,6,475,tt0388629,1,475,tt1799492,Saishuu Kyokumen Totsunyuu! Shirohige Kishikaisei no Itte,9.3,4440,IMDb
+476,6,476,tt0388629,1,476,tt1799491,Luffy Chikaratsuku! Oris Hiroba no Souryokusen!!,9.3,4182,IMDb
+477,6,477,tt0388629,1,477,tt1799493,Inochi wo Kezuru Chikara: Tenshon Hormone Futatabi,9.2,3990,IMDb
+478,6,478,tt0388629,1,478,tt1799495,Yakusoku no Tame ni!! Gekitotsu! Luffy to Coby,9.5,5057,IMDb
+479,6,479,tt0388629,1,479,tt1799494,Shokeidai Mokuzen! Hirakareta Ace e no Michi!!,9.3,4166,IMDb
+480,6,480,tt0388629,1,480,tt1799489,Sorezore no Eranda Michi: Luffy vs Garp!,9.7,8525,IMDb
+481,6,481,tt0388629,1,481,tt1805117,Ace Kyuushutsu! Shirohige Saigo no Senchou Meirei!,9.7,9992,IMDb
+482,6,482,tt0388629,1,482,tt1806725,Hi wo mo Yakitsukusu Chikara: Akainu Hijou no Tsuigeki,9.7,53480,IMDb
+483,6,483,tt0388629,1,483,tt1821284,Kotae wo Sagashite: Hiken no Ace Senjou ni Shisu,9.7,62066,IMDb
+484,6,484,tt0388629,1,484,tt1824873,Kaigun Honbu Houkai! Shirohige Kotobanaki Ikari!,9.8,55205,IMDb
+485,6,485,tt0388629,1,485,tt1830404,Kejime wo Tsukeru: Shirohige VS Kurohige Kaizoku-dan,9.8,63084,IMDb
+486,6,486,tt0388629,1,486,tt1842257,Show no Kaimaku: Akasareta Kurohige no Takurami,9.5,6405,IMDb
+487,6,487,tt0388629,1,487,tt1841452,Akainu no Shuunen! Luffy wo Osou Maguma no Kobushi,9.3,4699,IMDb
+488,6,488,tt0388629,1,488,tt1848733,Hisshi no Sakebi: Unmei o Kaeru Yuuki Aru Suubyou,9.6,8608,IMDb
+489,6,489,tt0388629,1,489,tt1858363,Shanks Kenzan! Choujou Sensou Tsui ni Shuuketsu,9.6,8664,IMDb
+490,6,490,tt0388629,1,490,tt1869198,Gunyuukakkyosu! Atarashii Jidai no Hajimari!,8.6,2755,IMDb
+491,6,491,tt0388629,1,491,tt1874353,Nyougashima Jouriku: Luffy o Semeru Kakoku na Genjitsu,8.7,2925,IMDb
+492,6,492,tt0388629,1,492,tt1926942,"Saikyou Tag! Funtou, Luffy to Toriko!",5.2,1330,IMDb
+493,6,493,tt0388629,1,493,tt1926941,Luffy to Ace: Kyoudai no Deai no Monogatari!,8.2,2292,IMDb
+494,6,494,tt0388629,1,494,tt1934945,Sabo Toujou! Gray Terminal no Shounen,8.1,1985,IMDb
+495,6,495,tt0388629,1,495,tt1934946,Ore wa Nigenai: Ace Kesshi no Kyuushutsu Sakusen,7.8,1817,IMDb
+496,6,496,tt0388629,1,496,tt1934947,Itsuka Umi e! Sannin no Akudou Chikai no Sakazuki!,8.2,2027,IMDb
+497,6,497,tt0388629,1,497,tt1941349,Dadan Ikka to no Wakare!? Kansei! Himitsu Kichi,7.9,1774,IMDb
+498,6,498,tt0388629,1,498,tt1941350,Luffy Deshiiri!? Kaizoku Ou to Tatakatta Otoko!,7.4,1555,IMDb
+499,6,499,tt0388629,1,499,tt1954051,Ootora to no Kessen! Senchou ni Naru no wa Dare Da!,7.4,1528,IMDb
+500,6,500,tt0388629,1,500,tt1961116,Ubawareta Jiyuu! Sankyoudai ni Semaru Kizoku no Wana,7.8,1648,IMDb
+501,6,501,tt0388629,1,501,tt1961117,Hanatareta Honoo: Gray Terminal no Kiki,7.9,1666,IMDb
+502,6,502,tt0388629,1,502,tt1964330,Jiyuu wa Doko ni Aru? Shounen no Kanashiki Funade,7.9,1693,IMDb
+503,6,503,tt0388629,1,503,tt1971298,Yoroshiku Tanomu! Kyoudai kara Todoita Tegami!,9.0,3297,IMDb
+504,6,504,tt0388629,1,504,tt1977645,Yakusoku o Hatasu Tame: Sorezore no Tabidachi!,8.4,1973,IMDb
+505,6,505,tt0388629,1,505,tt1984977,Aitsura ni Aitee! Luffy Namida no Sakebi,9.3,3780,IMDb
+506,6,506,tt0388629,1,506,tt1988500,Mugiwara no Ichimi Gekishin! Motarasareta Kyouhou,8.0,1672,IMDb
+507,6,507,tt0388629,1,507,tt1995218,Meiou Rayleigh to no Saikai: Luffy Ketsudan no Toki,7.9,1621,IMDb
+508,6,508,tt0388629,1,508,tt2011835,Senchou no Moto e: Sorajima no Datsugoku to Fuyujima no Jiken,7.3,1350,IMDb
+509,6,509,tt0388629,1,509,tt2022280,Sesshoku! Daikengou Mihawk: Zoro Iji no Shitou,7.6,1349,IMDb
+510,6,510,tt0388629,1,510,tt2022279,Sanji no Junan: Oukoku e to Kikan Shita Joou!,7.5,1336,IMDb
+511,6,511,tt0388629,1,511,tt2042402,Masaka no Saijouriku! Luffy Marineford e!,8.3,1624,IMDb
+512,6,512,tt0388629,1,512,tt2042403,Nakama ni Todoke: Kakemeguru Dai News!,7.9,1509,IMDb
+513,6,513,tt0388629,1,513,tt2048663,Ugokidasu Kaizoku-tachi! Kyoutendouchi no Shinsekai,7.4,1320,IMDb
+514,6,514,tt0388629,1,514,tt2055540,Jigoku o Ikinuke: Sanji Otoko o Kaketa Shoubu,7.2,1291,IMDb
+515,6,515,tt0388629,1,515,tt2063546,Madamada Tsuyoku Naru! Zoro Senchou e no Chikai,7.8,1355,IMDb
+516,6,516,tt0388629,1,516,tt2081067,Luffy Shugyou Kaishi: 2-nengo ni Yakusoku no Basho de,9.2,3671,IMDb
+517,7,517,tt0388629,1,517,tt2081068,Shinshou Kaimaku: Saishuuketsu! Mugiwara no Ichimi,9.2,3868,IMDb
+518,7,518,tt0388629,1,518,tt2081066,Isshokusokuhatsu! Luffy Tai Nise Luffy,8.2,1799,IMDb
+519,7,519,tt0388629,1,519,tt2093030,Kaigun Shutsudou: Nerawareta Mugiwara no Ichimi,7.9,1603,IMDb
+520,7,520,tt0388629,1,520,tt2093029,Oomono Shuuketsu: Nise Mugiwara Ichimi no Kyoui,7.8,1482,IMDb
+521,7,521,tt0388629,1,521,tt2175465,Sentou Kaishi! Misero Shugyou no Seika!,9.2,3770,IMDb
+522,7,522,tt0388629,1,522,tt2192933,Zen'in Shuugou: Luffy Shinsekai e no Funade,8.6,2195,IMDb
+523,7,523,tt0388629,1,523,tt2235381,Kyougaku no Shinjitsu: Sunny-gou o Mamotta Otoko,7.9,1677,IMDb
+524,7,524,tt0388629,1,524,tt2240741,Kaichuu no Shitou: Arawareta Oounabara no Akuma,7.5,1214,IMDb
+525,7,525,tt0388629,1,525,tt2240743,Shinkai de Sounan: Hagureta Mugiwara no Ichimi,7.5,1185,IMDb
+526,7,526,tt0388629,1,526,tt2246485,Kaitei Kazan Funka! Nagasarete Gyojintou,7.5,1167,IMDb
+527,7,527,tt0388629,1,527,tt2261087,Gyojintou Jouriku: Uruwashiki Ningyo-tachi,7.6,1186,IMDb
+528,7,528,tt0388629,1,528,tt2261085,Koufun Bakuhatsu! Sanji Seimei no Kiki!,7.3,1194,IMDb
+529,7,529,tt0388629,1,529,tt2264771,Gyojintou Metsubou!? Sharley no Yogen,7.3,1365,IMDb
+530,7,530,tt0388629,1,530,tt2202482,Gyojintou no Ou: Kaishin Neptune!,7.3,1170,IMDb
+531,7,531,tt0388629,1,531,tt2293140,Ryuuguujou! Tasuketa Same ni Tsurerarete,7.1,1164,IMDb
+532,7,532,tt0388629,1,532,tt2293144,Yowamushi de Nakimushi! Koukakutou no Ningyo Hime,7.2,1173,IMDb
+533,7,533,tt0388629,1,533,tt2293142,Kinkyuu Jitai Hassei: Senkyo Sareta Ryuuguujou,7.3,1148,IMDb
+534,7,534,tt0388629,1,534,tt2223925,Ryuuguujou Gekishin! Shirahoshi Yuukai Jiken,7.5,1136,IMDb
+535,7,535,tt0388629,1,535,tt2293146,Hody Shuurai: Fukushuu Keikaku no Hajimari,7.2,1138,IMDb
+536,7,536,tt0388629,1,536,tt2293150,Ryuuguujou no Kessen! Zoro Tai Hody,7.7,1171,IMDb
+537,7,537,tt0388629,1,537,tt2293152,Shirahoshi o Mamore: Decken no Tsuigeki,7.7,1159,IMDb
+538,7,538,tt0388629,1,538,tt2293156,Ichimi Haiboku!? Hody Ryuuguujou Seiatsu,7.6,1136,IMDb
+539,7,539,tt0388629,1,539,tt2293158,Yomigaeru Innen! Nami to Gyojin Kaizokudan!,7.5,1151,IMDb
+540,7,540,tt0388629,1,540,tt2325411,Dorei Kaihou no Eiyuu: Boukenka Tiger,7.7,1172,IMDb
+541,7,541,tt0388629,1,541,tt2293162,Kizaru Toujou! Tiger o Nerau Wana!,8.3,1606,IMDb
+542,7,542,tt0388629,1,542,tt2293164,Team Kessei! Chopper o Sukue,5.3,1003,IMDb
+543,7,543,tt0388629,1,543,tt2293168,Eiyuu no Saigo: Tiger Shougeki no Shinjitsu,8.4,1713,IMDb
+544,7,544,tt0388629,1,544,tt2293170,Kaizokudan Bunretsu: Jinbe Tai Arlong,7.6,1172,IMDb
+545,7,545,tt0388629,1,545,tt2293172,Yureru Gyojintou! Hyouchaku Shita Tenryuubito,7.3,1188,IMDb
+546,7,546,tt0388629,1,546,tt2293176,Totsuzen no Higeki! Mirai o Tozasu Kyoudan,8.0,1277,IMDb
+547,7,547,tt0388629,1,547,tt2293178,Futatabi Genzai e! Ugokidasu Hody,7.7,1146,IMDb
+548,7,548,tt0388629,1,548,tt2293180,Oukoku Gekishin: Neptune Shokei Shirei,7.5,1130,IMDb
+549,7,549,tt0388629,1,549,tt2293182,Shoujita Kiretsu! Luffy Tai Jinbe,7.5,1130,IMDb
+550,7,550,tt0388629,1,550,tt2293184,Hody no Ihen: Kyouyaku no Shin no Chikara!,6.9,1169,IMDb
+551,7,551,tt0388629,1,551,tt2293190,Kessen Hajimaru: Gyoncorde Hiroba!,7.0,1130,IMDb
+552,7,552,tt0388629,1,552,tt2293192,Shougeki no Kokuhaku: Otohime Ansatsu no Shinjitsu,7.2,1130,IMDb
+553,7,553,tt0388629,1,553,tt2293194,Shirahoshi no Namida! Luffy Tsui ni Toujou,8.3,1529,IMDb
+554,7,554,tt0388629,1,554,tt2293196,Dai Gekitotsu! Mugiwara Ichimi VS 10 Man no Teki,9.0,3208,IMDb
+555,7,555,tt0388629,1,555,tt2293198,Oowaza Sakuretsu! Zoro Sanji Shutsugeki!,7.9,1251,IMDb
+556,7,556,tt0388629,1,556,tt2293204,Hatsu Hirou! Sunny Gou no Himitsu Heiki!,7.6,1138,IMDb
+557,7,557,tt0388629,1,557,tt2307172,Iron Pirate! Franky Shougun Toujou,7.6,1118,IMDb
+558,7,558,tt0388629,1,558,tt2307260,Noah Sekkin! Gyojintou Kaimetsu no Kiki!,7.3,1117,IMDb
+559,7,559,tt0388629,1,559,tt2320246,Isoge Luffy! Shirahoshi Zettaizetsumei,7.1,1113,IMDb
+560,7,560,tt0388629,1,560,tt2320252,Gekitou Kaishi! Luffy Tai Hody!,7.3,1126,IMDb
+561,7,561,tt0388629,1,561,tt2320254,Dairansen! Ichimi Tai Shin Gyojin Kaizokudan!,7.3,1113,IMDb
+562,7,562,tt0388629,1,562,tt2407320,Luffy Haiboku!? Hody Fukushuu no Toki,7.1,1118,IMDb
+563,7,563,tt0388629,1,563,tt2407332,Shougeki no Jijitsu! Hody no Shoutai!,6.9,1160,IMDb
+564,7,564,tt0388629,1,564,tt2407334,Zero ni! Luffy e no Atsuki Negai!,7.2,1128,IMDb
+565,7,565,tt0388629,1,565,tt2407328,Luffy Konshin no Ichigeki! Red Hawk Sakuretsu,7.7,1315,IMDb
+566,7,566,tt0388629,1,566,tt2517694,Tsui ni Kecchaku! Hody Saishuu Kessen,7.7,1256,IMDb
+567,7,567,tt0388629,1,567,tt2517698,Tomare Noah! Kesshi no Elephant Gatling!,7.7,1273,IMDb
+568,7,568,tt0388629,1,568,tt2517700,Mirai e! Taiyou e to Tsuzuku Michi!,8.0,1490,IMDb
+569,7,569,tt0388629,1,569,tt2517704,Akasareta Himitsu: Kodai Heiki no Shinjitsu,7.5,1234,IMDb
+570,7,570,tt0388629,1,570,tt2517706,Ichimi Kyougaku! Aratanaru Kaigun Gensui!,8.0,1341,IMDb
+571,7,571,tt0388629,1,571,tt2517714,Okashizuki! Yonkou Big Mom,8.1,1311,IMDb
+572,7,572,tt0388629,1,572,tt2517716,Zento Tanan: Shin Sekai ni Machiukeru Wana,7.6,1125,IMDb
+573,7,573,tt0388629,1,573,tt2517718,Tsui ni Shukkou! Sayonara Gyojin-tou,7.5,1130,IMDb
+574,7,574,tt0388629,1,574,tt2517724,Shin Sekai e! Saikyou no Umi o Mezashite,7.5,1123,IMDb
+575,102,575,tt0388629,1,575,tt2517726,Z no Yabou Hen: Chiisana Kyojin Lily!,6.8,916,IMDb
+576,102,576,tt0388629,1,576,tt2517730,Z no Yabou Hen: Nazo no Saikyou Gundan Toujou!,6.8,892,IMDb
+577,102,577,tt0388629,1,577,tt2488760,Z no Yabou Hen: Kesshi no Dai Dasshutsu Sakusen!,6.6,886,IMDb
+578,102,578,tt0388629,1,578,tt2519316,Z no Yabou Hen: Luffy VS Shuzo!,6.6,915,IMDb
+579,103,579,tt0388629,1,579,tt3164816,Jouriku! Moeru Shima Punk Hazard,7.6,1184,IMDb
+580,103,580,tt0388629,1,580,tt3164832,Shakunetsu no Tatakai! Luffy Tai Kyodai Ryuu!,7.5,1139,IMDb
+581,103,581,tt0388629,1,581,tt3164822,Ichimi Souzen! Shougeki no Kubi dake Samurai Toujou!,7.2,1119,IMDb
+582,103,582,tt0388629,1,582,tt3164828,Kyougaku! Tsui ni Akasareru Shima no Himitsu,7.3,1122,IMDb
+583,103,583,tt0388629,1,583,tt3183550,Kodomo-tachi o Sukue! Ichimi Sentou Kaishi,7.3,1105,IMDb
+584,103,584,tt0388629,1,584,tt3183560,Kenjutsu Shoubu: Brook Tai Nazo no Doutai Samurai,7.5,1095,IMDb
+585,103,585,tt0388629,1,585,tt3183562,Shichibukai! Trafalgar Law,7.9,1185,IMDb
+586,103,586,tt0388629,1,586,tt3183566,Dai Pinch: Luffy Gokkan no Mizuumi ni Shizumu,7.9,1183,IMDb
+587,103,587,tt0388629,1,587,tt3183568,Gekitotsu! Law VS Smoker Chuujou,8.4,1389,IMDb
+588,103,588,tt0388629,1,588,tt3183572,2 Nenburi no Saikai! Luffy to Law,7.9,1148,IMDb
+589,103,589,tt0388629,1,589,tt3183574,Sekai Saiaku Kyoufu no Kagakusha Caesar,7.4,1077,IMDb
+590,103,590,tt0388629,1,590,tt2893336,Jijou Saikyou Colabo VS Umi no Taishokukan,5.9,1753,IMDb
+591,103,591,tt0388629,1,591,tt3183578,Chopper Gekido Master Hidounaru Jikken,7.4,1088,IMDb
+592,103,592,tt0388629,1,592,tt3183582,Ichimi Massatsu! Densetsu no Koroshiya Raishuu!,7.2,1075,IMDb
+593,103,593,tt0388629,1,593,tt3183586,Nami o Sukue! Luffy Yukiyama no Tatakai,7.7,1076,IMDb
+594,103,594,tt0388629,1,594,tt3183588,Kessei! Luffy-Law Kaizoku Doumei!,7.9,1153,IMDb
+595,103,595,tt0388629,1,595,tt3183590,Master o Toraero: Kaizoku Doumei Sakusen Kaishi!,7.5,1072,IMDb
+596,103,596,tt0388629,1,596,tt3183594,Zenmetsu no Kiki: Shi no Monster Hirai,7.4,1061,IMDb
+597,103,597,tt0388629,1,597,tt3183598,Dai-Gekisen: Caesar Shin no Nouryoku Hatsudou!,8.0,1123,IMDb
+598,103,598,tt0388629,1,598,tt3183610,Honoo Kirisaku Samurai! Kitsunebi no Kin'emon!,7.6,1062,IMDb
+599,103,599,tt0388629,1,599,tt3183612,Shougeki! Nazo no Otoko Vergo no Shoutai!,7.7,1079,IMDb
+600,103,600,tt0388629,1,600,tt3183618,Kodomo-tachi o Mamore! Semaru Master no Ma no Te,7.2,1078,IMDb
+601,103,601,tt0388629,1,601,tt3207476,Shin Sekai Gekishin: Caesar Akumu no Jikken,7.2,1059,IMDb
+602,103,602,tt0388629,1,602,tt3207478,Shijou Saiaku no Satsuriku Heiki! Shinokuni,7.3,1063,IMDb
+603,103,603,tt0388629,1,603,tt3207482,Hangeki Kaishi! Luffy-Law Daidasshutsu,7.9,1097,IMDb
+604,103,604,tt0388629,1,604,tt3207484,Mezase R-tou! Kaizoku Doumei Kaishingeki!,7.6,1057,IMDb
+605,103,605,tt0388629,1,605,tt3207486,Tashigi no Namida: G-5 Kesshi no Toppa Sakusen,7.4,1083,IMDb
+606,103,606,tt0388629,1,606,tt3207490,Uragiri no Chuujou! Kichiku no Vergo,7.5,1060,IMDb
+607,103,607,tt0388629,1,607,tt3207492,Hakunetsu no Gekisen: Luffy VS Caesar,8.1,1166,IMDb
+608,103,608,tt0388629,1,608,tt3207494,Yami no Kuromaku! Doflamingo Ugoku!,7.7,1086,IMDb
+609,103,609,tt0388629,1,609,tt3207496,Luffy Toushi!? Kyoufu no Yukionna Monet!,7.7,1078,IMDb
+610,103,610,tt0388629,1,610,tt3207500,Butsukaru Kobushi! Futari no Chuujou no Tatakai,7.4,1076,IMDb
+611,103,611,tt0388629,1,611,tt3207504,Chiisana Dragon! Momonosuke Arawaru,7.4,1064,IMDb
+612,103,612,tt0388629,1,612,tt3207506,Fubuki no Shitou: Mugiwara no Ichimi Tai Yukionna,7.6,1181,IMDb
+613,103,613,tt0388629,1,613,tt3207508,Ougi Sakuretsu! Zoro Saikyou no Ittou-ryuu!,8.9,2907,IMDb
+614,103,614,tt0388629,1,614,tt3207510,Tomodachi o Mamoru! Mocha Inochi-gake no Tousou,8.1,1341,IMDb
+615,103,615,tt0388629,1,615,tt3207512,Chahige Hitsuu! Luffy Ikari no Ichigeki,7.9,1273,IMDb
+616,103,616,tt0388629,1,616,tt3232148,Shougeki no Kecchaku! Smoker Tai Vergo!,9.2,3316,IMDb
+617,103,617,tt0388629,1,617,tt3239934,Caesar Gekiha! Saikyou no Grizzly Magnum,8.3,1333,IMDb
+618,103,618,tt0388629,1,618,tt3256530,Shuurai! Dressrosa kara no Shikaku,7.6,1077,IMDb
+619,103,619,tt0388629,1,619,tt3256532,Ooabare! Muteki no Franky Shougun,7.9,1115,IMDb
+620,103,620,tt0388629,1,620,tt3256536,Zettai Zetsumei! Punk Hazard Dai-Bakuhatsu,8.0,1188,IMDb
+621,103,621,tt0388629,1,621,tt3320786,Caesar o Hokaku-seyo - General Canon Sakuretsu,7.9,1144,IMDb
+622,103,622,tt0388629,1,622,tt3328046,Kandou no Saikai! Momonosuke to Kin'emon,7.8,1107,IMDb
+623,103,623,tt0388629,1,623,tt3328148,Sekibetsu no Toki - Punk Hazard Shukkou!,7.7,1092,IMDb
+624,103,624,tt0388629,1,624,tt3328150,G-5 Kaimetsu! Doflamingo Kyuushuu!,8.4,1725,IMDb
+625,103,625,tt0388629,1,625,tt3386340,Kinpaku! Aokiji tai Doflamingo,8.1,1463,IMDb
+626,103,626,tt0388629,1,626,tt3395452,Kieta Caesar! Kaizoku Doumei Shutsugeki,6.7,888,IMDb
+627,103,627,tt0388629,1,627,tt3395454,Luffy Umi ni Shisu!? Kaizoku Doumei Houkai,6.6,928,IMDb
+628,103,628,tt0388629,1,628,tt3424902,Daigyakuten! Sakuretsu Luffy Ikari no Tekken,6.6,934,IMDb
+629,8,629,tt0388629,1,629,tt3424904,Gekishin! Shinsekai Ugokasu Dai News,8.2,1559,IMDb
+630,8,630,tt0388629,1,630,tt3461094,Bouken! Ai to Jounetsu no Kuni Dressrosa,7.8,1349,IMDb
+631,8,631,tt0388629,1,631,tt3461096,Nekkyou Uzumaku: Corrida Colosseum,8.0,1416,IMDb
+632,8,632,tt0388629,1,632,tt3461104,Kiken na Koi: Odoriko Violet,7.7,1316,IMDb
+633,8,633,tt0388629,1,633,tt3522668,Saikyou no Mumei Senshi! Lucy Toujou,7.7,1290,IMDb
+634,8,634,tt0388629,1,634,tt3526596,Kaizoku Kikoushi Cavendish,7.9,1341,IMDb
+635,8,635,tt0388629,1,635,tt3526598,Unmei no Saikai: Hyena no Bellamy,7.8,1334,IMDb
+636,8,636,tt0388629,1,636,tt3571486,Choushinsei! Hitokui no Bartolomeo,7.8,1345,IMDb
+637,8,637,tt0388629,1,637,tt3586910,Gun'yuu Kakkyo! Hakunetsu no B Block!,7.8,1292,IMDb
+638,8,638,tt0388629,1,638,tt3586916,Ichigeki Hissatsu! Kyoui no King Punch,8.0,1366,IMDb
+639,8,639,tt0388629,1,639,tt3586924,Tougyo Shuurai! Shi no Tekkyou o Toppa Seyo,7.7,1276,IMDb
+640,8,640,tt0388629,1,640,tt3647742,Bouken! Yousei no Shima Green Bit,7.4,1136,IMDb
+641,8,641,tt0388629,1,641,tt3660966,Shirarezaru Sekai Tontatta Oukoku,7.5,1187,IMDb
+642,8,642,tt0388629,1,642,tt3660976,Seiki no Bouryaku: Doflamingo Ugoku,8.4,1847,IMDb
+643,8,643,tt0388629,1,643,tt3660982,Tenchi Yurugasu! Taishou Fujitora no Jitsuryoku,8.4,1862,IMDb
+644,8,644,tt0388629,1,644,tt3710728,Ikari no Ichigeki! Kyojin vs Lucy,7.9,1357,IMDb
+645,8,645,tt0388629,1,645,tt3710730,Hakai-hou Sakuretsu! Lucy Kikiippatsu,7.6,1148,IMDb
+646,8,646,tt0388629,1,646,tt3732112,Densetsu no Kaizoku - Don Chinjao!,9.0,3098,IMDb
+647,8,647,tt0388629,1,647,tt3732114,Hikari to Kage - Dressrosa ni Hisomu Yami!,7.7,1160,IMDb
+648,8,648,tt0388629,1,648,tt3732116,Shutsugeki - Densetsu no Hero Usoland,7.6,1135,IMDb
+649,8,649,tt0388629,1,649,tt3784574,Gekisen Kecchaku! Lucy VS Chinjao!,8.4,1820,IMDb
+650,8,650,tt0388629,1,650,tt3793750,Luffy to Shukumei no Ken Toushi Rebecca,8.0,1371,IMDb
+651,8,651,tt0388629,1,651,tt3793752,Mamorinuku! Rebecca to Omocha no Heitai,8.2,1411,IMDb
+652,8,652,tt0388629,1,652,tt3793760,Saigo no Chou Gekisen Ku - D Block Kaisen,7.6,1129,IMDb
+653,8,653,tt0388629,1,653,tt3851126,Kessen! Joura vs Mugiwara no Ichimi,7.4,1116,IMDb
+654,8,654,tt0388629,1,654,tt3860858,Yoshiken! Hakuba no Cavendish,7.9,1305,IMDb
+655,8,655,tt0388629,1,655,tt3860860,Dai Kessen! Sanji VS Doflamingo,8.5,1900,IMDb
+656,8,656,tt0388629,1,656,tt3860862,Rebecca no Shi no Ken! Haisui no Kenbu,7.7,1253,IMDb
+657,8,657,tt0388629,1,657,tt3923032,Saikyou no Senshi! Logan vs Rebecca,7.6,1114,IMDb
+658,8,658,tt0388629,1,658,tt3945260,Shougeki! Omocha no Heitai no Shoutai!,7.9,1312,IMDb
+659,8,659,tt0388629,1,659,tt3945264,Senritsu no Kako! Dressrosa no Himitsu,8.3,1575,IMDb
+660,8,660,tt0388629,1,660,tt3945262,Akumu! Dressrosa Higeki no Ichiya,8.4,1601,IMDb
+661,8,661,tt0388629,1,661,tt4022280,Shichibukai Taiketsu Law VS Doflamingo,9.2,3143,IMDb
+662,8,662,tt0388629,1,662,tt4027082,Ryouyuu Aimamieru! Mugiwara to Ten Yasha,9.2,3094,IMDb
+663,8,663,tt0388629,1,663,tt4027084,Luffy Kyougaku: Ace no Ishi o Tsugu Otoko,9.5,5251,IMDb
+664,8,664,tt0388629,1,664,tt4027088,SOP Sakusen Kaishi: Usoland Totsugeki,7.6,1148,IMDb
+665,8,665,tt0388629,1,665,tt4087918,Atsuki Omoi - Rebecca vs. Suleiman,7.5,1110,IMDb
+666,8,666,tt0388629,1,666,tt4111088,Shousha Kettei!? D Block Shougeki no Ketsumatsu,7.7,1246,IMDb
+667,8,667,tt0388629,1,667,tt4111090,Taishou no Ketsudan - Fujitora vs. Doflamingo,7.9,1335,IMDb
+668,8,668,tt0388629,1,668,tt4111094,Kesshou Kaishi: Eiyuu Diamante Toujou,7.8,1247,IMDb
+669,8,669,tt0388629,1,669,tt4111096,Ugoku Shiro! Saikou Kanbu Pica Shutsugen,7.6,1226,IMDb
+670,8,670,tt0388629,1,670,tt4185176,Ryuu no Tsume Sakuretsu! Lucy Kyoui no Ichigeki!,7.9,1358,IMDb
+671,8,671,tt0388629,1,671,tt4190760,Tatou Sugar: Kodomo no Heitai Totsugeki!,7.6,1225,IMDb
+672,8,672,tt0388629,1,672,tt4190762,Saigo no Hikari: Warera ga Taichou no Himitsu!,7.9,1280,IMDb
+673,8,673,tt0388629,1,673,tt4190764,Panku Ningen: Gladius Dai Bakuhatsu!,7.7,1208,IMDb
+674,8,674,tt0388629,1,674,tt4265648,Usotsuki Usoland Tousouchuu!,8.0,1471,IMDb
+675,8,675,tt0388629,1,675,tt4277068,Unmei no Deai: Kyros to Riku Ou,8.4,1822,IMDb
+676,8,676,tt0388629,1,676,tt4277070,Sakusen Shippai! Eiyuu Usoland Shisu!?,8.7,2039,IMDb
+677,8,677,tt0388629,1,677,tt4317148,Densetsu Fukkatsu! Kyros Konshin no Ichigeki,9.3,3848,IMDb
+678,8,678,tt0388629,1,678,tt4359248,Kaken Sakuretsu! Fukkatsu Meramera no Mi no Chikara,9.4,3991,IMDb
+679,8,679,tt0388629,1,679,tt4359252,Sassou Toujou: Kakumeigun Sanbou Souchou Sabo!,8.6,1964,IMDb
+680,8,680,tt0388629,1,680,tt4359254,Akuma no Wana: Dressrosa Senmetsu Sakusen,8.7,1966,IMDb
+681,8,681,tt0388629,1,681,tt4416190,Go-oku no Otoko: Nerawareta Usoland!,8.2,1485,IMDb
+682,8,682,tt0388629,1,682,tt4429484,Tekijin Toppa: Luffy Zoro Hangeki Kaishi,7.7,1172,IMDb
+683,8,683,tt0388629,1,683,tt4453514,Daichi Meidou: Hakai Kami Kyoudai Pica Kourin,8.0,1393,IMDb
+684,8,684,tt0388629,1,684,tt4539342,Daishuuketsu! Luffy to Kyouaku Senshi Gundan,7.8,1285,IMDb
+685,8,685,tt0388629,1,685,tt4539346,Kaishingeki! Luffy Gundan vs Pica!,8.0,1385,IMDb
+686,8,686,tt0388629,1,686,tt4559752,Shougeki Kokuhaku! Law Atsuki Tamashii no Chikai!,7.9,1359,IMDb
+687,8,687,tt0388629,1,687,tt4559754,Daigekitotsu! Sanbou Souchou Sabo vs Taishou Fujitora,8.6,1965,IMDb
+688,8,688,tt0388629,1,688,tt4581698,Zettaizetsumei: Wana ni Kakatta Luffy!,7.7,1275,IMDb
+689,8,689,tt0388629,1,689,tt4625638,Daidasshutsu! Luffy Kishikaisei no Elephant Gun,7.9,1321,IMDb
+690,8,690,tt0388629,1,690,tt4625640,Kyoudousensen: Luffy Shouri e no Toppakou,7.5,1123,IMDb
+691,8,691,tt0388629,1,691,tt4673882,Futarime no Samurai: Yuudachi Kanjuurou Toujou,7.5,1124,IMDb
+692,8,692,tt0388629,1,692,tt4673888,Funtou to no Pica: Zoro Ichi Todome no Ichigeki,8.1,1645,IMDb
+693,8,693,tt0388629,1,693,tt4673900,Kobito no Hime: Toraware no Mansherry,7.3,1141,IMDb
+694,8,694,tt0388629,1,694,tt4692308,Fujimi! Kyoufu no Atamawari Ningyou Gundan,7.2,1127,IMDb
+695,8,695,tt0388629,1,695,tt4692312,Inochi Kakete! Luffy wa Shouri no Kirifuda,8.1,1375,IMDb
+696,8,696,tt0388629,1,696,tt4692314,Namida no Saikai: Rebecca to Kyros,8.5,1925,IMDb
+697,8,697,tt0388629,1,697,tt4768016,Ichigeki Hissatsu: Dressrosa o Sukuu Otoko,9.1,3245,IMDb
+698,8,698,tt0388629,1,698,tt4768018,Ikari Bakuhatsu: Luffy Law Saikyou no Hisaku,9.3,4026,IMDb
+699,8,699,tt0388629,1,699,tt4768024,Kedakaki Ichizoku! Doflamingo no Shoutai!,9.2,3231,IMDb
+700,8,700,tt0388629,1,700,tt4768038,Kyuukyoku no Chikara: Op-Op no Jitsu no Himitsu!,8.9,2994,IMDb
+701,8,701,tt0388629,1,701,tt4845782,Kanashiki Kioku: Shiroi Machi no Shounen Law!,9.3,3493,IMDb
+702,8,702,tt0388629,1,702,tt4845784,Tenryuubito! Doffy no Souzetsu Naru Kako,9.3,3422,IMDb
+703,8,703,tt0388629,1,703,tt4845792,Kunan no Michi: Law to Corazon Inochi no Tabi,9.4,3972,IMDb
+704,8,704,tt0388629,1,704,tt4845794,Toki Sameru! Op-Op no Mi o Ubae!,9.3,3442,IMDb
+705,8,705,tt0388629,1,705,tt4927308,Kakugo no Toki: Corazon Wakare no Egao!,9.4,4045,IMDb
+706,8,706,tt0388629,1,706,tt4927314,Yuke Law: Yasashiki Otoko Saigo no Tatakai!,9.7,15057,IMDb
+707,8,707,tt0388629,1,707,tt4927318,Jiyuu e! Law Injection Shot Sakuretsu,8.4,1897,IMDb
+708,8,708,tt0388629,1,708,tt4927320,Atsuki Tatakai: Law vs Doflamingo,9.1,3146,IMDb
+709,8,709,tt0388629,1,709,tt5008594,Kanbu Kessen: Hokori Takaki Hajrudin,7.8,1360,IMDb
+710,8,710,tt0388629,1,710,tt5021128,Ai no Kessen: Shintouryou Sai tai Baby 5,8.2,1478,IMDb
+711,8,711,tt0388629,1,711,tt5021132,Otoko no Iji: Bellamy Saigo no Totsugeki!,7.8,1318,IMDb
+712,8,712,tt0388629,1,712,tt5021134,Shippuudotou: Hakuba tai Dellinger,8.2,1767,IMDb
+713,8,713,tt0388629,1,713,tt5084370,Baribari: Homage Shinken Hatsudou!,8.6,2048,IMDb
+714,8,714,tt0388629,1,714,tt5097830,Iyashi no Hime: Mansherry o Sukue!,7.6,1288,IMDb
+715,8,715,tt0388629,1,715,tt5097834,Otoko no Kettou: Senor Ai no Banka,9.2,3376,IMDb
+716,8,716,tt0388629,1,716,tt5097844,Shi no Hoshikuzu: Diamante Moukou no Arashi,8.9,2446,IMDb
+717,8,717,tt0388629,1,717,tt5098326,Trueno Bastardo: Kyros Ikari no Ichigeki,8.7,2116,IMDb
+718,8,718,tt0388629,1,718,tt5185940,Daichi Oudan: Kyozou Pica Kishuu Sakusen!,8.3,1842,IMDb
+719,8,719,tt0388629,1,719,tt5191382,Kuuchuu Kessen: Zoro Shin Hissastsu Ougi Sakuretsu!,9.5,5086,IMDb
+720,8,720,tt0388629,1,720,tt5191384,Abayo! Bellamy Wakare no Ichigeki!,9.0,2991,IMDb
+721,8,721,tt0388629,1,721,tt5191394,Law Shisu: Luffy Fundo no Moukougeki!,9.1,2955,IMDb
+722,8,722,tt0388629,1,722,tt5256704,Shuunen no Yaiba: Gyakushuu no Gamma Knife!,9.3,3225,IMDb
+723,8,723,tt0388629,1,723,tt5261554,Haki Gekitotsu: Luffy tai Doflamingo,9.6,6014,IMDb
+724,8,724,tt0388629,1,724,tt5261558,Kougeki Funou: Trebol Shougeki no Himitsu,9.1,2956,IMDb
+725,8,725,tt0388629,1,725,tt5276048,Ikari Bakuhatsu: Ore ga Zenbu Hikiukeru,9.4,4636,IMDb
+726,8,726,tt0388629,1,726,tt5326246,Gear Fourth! Kyoui no Bounce Man!,9.7,24328,IMDb
+727,8,727,tt0388629,1,727,tt5326252,Daigyakushuu! Doflamingo no Kakusei!,8.9,2588,IMDb
+728,8,728,tt0388629,1,728,tt5326256,Luffy! Konshin no Leo Bazooka,9.3,3549,IMDb
+729,8,729,tt0388629,1,729,tt5326268,Kaen Ryuuou: Luffy no Inochi o Mamorinuke,8.7,2234,IMDb
+730,8,730,tt0388629,1,730,tt5446554,Kiseki no Namida: Mansherry no Tatakai!,7.8,1345,IMDb
+731,8,731,tt0388629,1,731,tt5456994,Inochi no Kagiri: Shi no Tori Kago o Tomero!,7.7,1179,IMDb
+732,8,732,tt0388629,1,732,tt5456996,Sei ka Shi ka: Unmei no Countdown,8.1,1412,IMDb
+733,8,733,tt0388629,1,733,tt5457002,Ten o Utsu: Luffy Ikari no King Kong Gun,9.5,4540,IMDb
+734,8,734,tt0388629,1,734,tt5542688,Jiyuu e! Yorokobi no Dressrosa!,7.7,1312,IMDb
+735,8,735,tt0388629,1,735,tt5542692,Zendaimimon: Taishou Fujitora Shougeki no Ketsudan!,8.4,1882,IMDb
+736,8,736,tt0388629,1,736,tt5542696,Gekishin Hashiru: Ugokidasu Saiaku no Sedai!,9.1,3055,IMDb
+737,8,737,tt0388629,1,737,tt5620774,Densetsu Tanjou: Kakumei Senshi Sabo no Bouken!,8.7,2133,IMDb
+738,8,738,tt0388629,1,738,tt5620780,Kyoudai no Kizuna: Luffy Sabo Saikai Hiwa,9.1,3035,IMDb
+739,8,739,tt0388629,1,739,tt5620782,Saikyou no Seibutsu: Yonkou - Hyakujuu no Kaidou,9.2,3409,IMDb
+740,8,740,tt0388629,1,740,tt5620790,Fujitora Ugoku: Mugiwara no Ichimi Kanzen Houimou,7.8,1310,IMDb
+741,8,741,tt0388629,1,741,tt5713490,Hijoujitai: Sarawareta Rebecca!,7.7,1262,IMDb
+742,8,742,tt0388629,1,742,tt5721750,Oyako no Kizuna: Kyros to Rebecca!,7.8,1242,IMDb
+743,8,743,tt0388629,1,743,tt5721754,Otoko no Iji: Luffy tai Fujitora Makkou Shoubu,9.1,2979,IMDb
+744,8,744,tt0388629,1,744,tt5721756,Nigeba Nashi: Taishou Fujitora Hijou no Tsuigeki!,9.3,3287,IMDb
+745,8,745,tt0388629,1,745,tt5785298,Kobun no Sakazuki: Kessei! Mugiwara Daisendan!,9.2,3125,IMDb
+746,8,746,tt0388629,1,746,tt5814288,Gun'yuukakyo: Arekuruu Shinsekai no Kaibutsu-tachi,8.8,2174,IMDb
+747,104,747,tt0388629,1,747,tt5814294,Gin no Yousai: Luffy to Barto Daibouken,6.4,890,IMDb
+748,104,748,tt0388629,1,748,tt5814298,Chika Meikyuu: Luffy tai Torokko Ningen,6.2,886,IMDb
+749,104,749,tt0388629,1,749,tt5872360,Kengi Hakunetsu: Law Zoro Tsui ni Kenzan!,6.2,866,IMDb
+750,104,750,tt0388629,1,750,tt5872364,Zettaizetsumei: Luffy Kyokugen no Shakunetsu Kessen,6.3,864,IMDb
+751,105,751,tt0388629,1,751,tt5872366,"Bouken Kaimaku: Maboroshi no Shima ""Zou"" Touchaku!",7.1,1011,IMDb
+752,105,752,tt0388629,1,752,tt5872370,Shin Shichi Bukai: Densetsu Shirohige no Musuko Toujou,7.6,1036,IMDb
+753,105,753,tt0388629,1,753,tt5974144,Kesshi no Tozou: Kyozou no Se no Daibouken!,7.4,1035,IMDb
+754,105,754,tt0388629,1,754,tt5974146,Sentou Kaishi: Luffy vs Mink-zoku!,7.5,1015,IMDb
+755,105,755,tt0388629,1,755,tt5974154,Garchuu! Mugiwara no Ichimi Saishuuketsu,7.6,1062,IMDb
+756,105,756,tt0388629,1,756,tt6045346,Hangeki Kaishi: Guruwara no Ichimi Daikatsuyaku!,7.5,1024,IMDb
+757,105,757,tt0388629,1,757,tt6089402,Kyoui Shuurai: Hyakujuu Kaizokudan Jack!,7.5,1014,IMDb
+758,105,758,tt0388629,1,758,tt6089406,Hiru no Ou: Inuarashi Koushaku Toujou!,7.4,1017,IMDb
+759,105,759,tt0388629,1,759,tt6089412,Yoru no Ou: Nekomamushi no Danna Kenzan,7.7,1180,IMDb
+760,105,760,tt0388629,1,760,tt6137030,Shuto Kaimetsu: Guruware no Ichimi Jouriku!,7.7,1173,IMDb
+761,105,761,tt0388629,1,761,tt6137036,Limit Semaru: Mink-zoku to Ichimi no Kizuna!,7.6,1073,IMDb
+762,105,762,tt0388629,1,762,tt6137050,Akudou Kikyou: Yonkou Big Mom no Shikaku,7.9,1264,IMDb
+763,105,763,tt0388629,1,763,tt6137052,Shissou no Shinjitsu: Sanji Kyougaku no Shoutaijou,8.4,1800,IMDb
+764,105,764,tt0388629,1,764,tt6240342,Yarou Domo e: Sanji Wakare no Okitegami,8.6,1958,IMDb
+765,105,765,tt0388629,1,765,tt6240350,Nekomamushi no Danna ni Ai ni Ikou,7.3,1073,IMDb
+766,105,766,tt0388629,1,766,tt6278094,Luffy Ketsudan: Sanji Dattai no Kiki!,7.6,1202,IMDb
+767,105,767,tt0388629,1,767,tt6299816,Isshokusokuhatsu: Inu to Neko to Samurai!,9.2,3210,IMDb
+768,105,768,tt0388629,1,768,tt6323758,Sanninme! Ninja Kiri no Raizou Toujou,7.8,1281,IMDb
+769,105,769,tt0388629,1,769,tt6381252,"Akai Ishi! ""One Piece"" e no Michishirube",8.7,2173,IMDb
+770,105,770,tt0388629,1,770,tt6381258,Wano Kuni no Himitsu: Kouzuki-ke to Rekishi no Ponegliffs,9.1,2984,IMDb
+771,105,771,tt0388629,1,771,tt6381264,Okoto no Chikai: Luffy to Kouzuki Momonosuke,8.2,1246,IMDb
+772,105,772,tt0388629,1,772,tt6427244,Densetsu no Koukai: Inu to Neko to Kaizokuou!,8.0,1163,IMDb
+773,105,773,tt0388629,1,773,tt6446554,Akumu Futatabi: Fujimi no Jack Kyoushuu,8.0,1102,IMDb
+774,105,774,tt0388629,1,774,tt6446566,Zou Boueisen: Luffy to Zunesha!,8.2,1220,IMDb
+775,105,775,tt0388629,1,775,tt6446584,Zunesha o Sukue: Mugiwara Rescue Daisakusen!,7.2,1007,IMDb
+776,105,776,tt0388629,1,776,tt6529904,Wakare no Gezou: Sanji Dakkan no Funade!,7.5,1018,IMDb
+777,105,777,tt0388629,1,777,tt6529910,Reverie e: Oujo Vivi to Shirahoshi-hime,7.0,1093,IMDb
+778,105,778,tt0388629,1,778,tt6579678,Reverie e: Rebecca to Sakura Oukoku,7.1,1057,IMDb
+779,105,779,tt0388629,1,779,tt6579680,Kaidou Futatabi: Kyoui Semaru Saiaku no Sedai!,7.7,1033,IMDb
+780,106,780,tt0388629,1,780,tt6669630,Harapeko Sensen: Luffy to Kaigun Rookie!,6.8,881,IMDb
+781,106,781,tt0388629,1,781,tt6669634,Shuunen no 3 Nin: Mugiwara Ichimi Dai Chase!,6.7,886,IMDb
+782,106,782,tt0388629,1,782,tt6729076,Akuma no Kobushi: Kessen! Luffy tai Grant,7.0,879,IMDb
+783,9,783,tt0388629,1,783,tt6759860,Sanji Kikyou: Big Mom no Nawabari e!,7.6,1255,IMDb
+784,9,784,tt0388629,1,784,tt6759868,Rei to Yon: Souguu! Germa Double Six,7.6,1253,IMDb
+785,9,785,tt0388629,1,785,tt6787274,Moudoku no Kiki: Luffy to Reiju!,8.3,2026,IMDb
+786,9,786,tt0388629,1,786,tt6812406,Totto Land! Yonkou Big Mom Toujou,7.9,1335,IMDb
+787,9,787,tt0388629,1,787,tt6839796,Yonkou no Musume: Sanji no Fiancee Purin,7.7,1243,IMDb
+788,9,788,tt0388629,1,788,tt6888542,Dai Shingeki! Kui Wazurai no Mom,7.4,1199,IMDb
+789,9,789,tt0388629,1,789,tt6888546,Shuto Houkai!? Big Mom to Jinbee,7.8,1252,IMDb
+790,9,790,tt0388629,1,790,tt6888548,Yonkou No Shiro: Whole Cake Island Touchaku,7.7,1239,IMDb
+791,9,791,tt0388629,1,791,tt6888552,Okashi na Mori: Luffy tai Luffy!?,7.2,1098,IMDb
+792,9,792,tt0388629,1,792,tt6971448,Mom no Shikaku: Luffy to Yuuwaku no Mori!,7.3,1079,IMDb
+793,9,793,tt0388629,1,793,tt7033692,Kaiyuu Kokka: Germa no Ou Judge,8.2,1331,IMDb
+794,9,794,tt0388629,1,794,tt7033696,Oyako Taiketsu: Judge tai Sanji!,7.9,1306,IMDb
+795,9,795,tt0388629,1,795,tt7033700,Kyoudai na Yabou: Big Mom to Caesar,7.5,1207,IMDb
+796,9,796,tt0388629,1,796,tt7033702,Tamashii no Kuni: Mom no Osorubeki Nouryoku!,7.6,1200,IMDb
+797,9,797,tt0388629,1,797,tt7146850,Daikanbu! Sanshousei Cracker Toujou!,7.7,1239,IMDb
+798,9,798,tt0388629,1,798,tt7146852,8 Oku no Teki: Luffy tai Senshu no Cracker,8.1,1715,IMDb
+799,9,799,tt0388629,1,799,tt7146858,Zenryoku Shoubu: Gear Fourth tai Bisbis no Chikara,8.5,2037,IMDb
+800,9,800,tt0388629,1,800,tt7146860,Ichi to Ni: Shuuketsu! Vinsmoke-ke,8.6,2010,IMDb
+801,9,801,tt0388629,1,801,tt7251872,Onjin no Inochi: Sanji to Owner Zeff,8.3,1807,IMDb
+802,9,802,tt0388629,1,802,tt7329606,Ikari no Sanji: Germa Double Six no Himitsu,8.8,2601,IMDb
+803,9,803,tt0388629,1,803,tt7329608,Suteta Kako: Vinsmoke Sanji,9.2,3203,IMDb
+804,9,804,tt0388629,1,804,tt7329610,East Blue e: Sanji Ketsui no Funade,9.6,5709,IMDb
+805,9,805,tt0388629,1,805,tt7329612,Genkai Shoubu: Luffy to Mugen Biscuit,8.9,2853,IMDb
+806,9,806,tt0388629,1,806,tt7406738,Manpuku no Chikara: Shin Gear Fourth Tan Man!,9.1,3285,IMDb
+807,9,807,tt0388629,1,807,tt7406740,Kanashiki Kettou: Luffy tai Sanji (Zenpen),8.3,2460,IMDb
+808,9,808,tt0388629,1,808,tt7453430,Kanashiki Kettou: Luffy tai Sanji (Kouhen),9.7,46555,IMDb
+809,9,809,tt0388629,1,809,tt7453434,Fukushuu no Arashi: Ikari no Gundan Shuurai!,9.0,3211,IMDb
+810,9,810,tt0388629,1,810,tt7516412,Bouken no Owari: Sanji Ketsui no Propose,9.1,3027,IMDb
+811,9,811,tt0388629,1,811,tt7570098,Koko de Matsu: Luffy tai Ikari no Gundan,8.9,2828,IMDb
+812,9,812,tt0388629,1,812,tt7602572,Chateau Sennyuu: Ubae! Road Ponegliff,8.8,2698,IMDb
+813,9,813,tt0388629,1,813,tt7870672,Innnen no Taimen: Luffy to Big Mom!,8.5,2076,IMDb
+814,9,814,tt0388629,1,814,tt7653002,Tamashii no Sakebi: Brook & Pedro Dengeki Sakusen,8.5,2070,IMDb
+815,9,815,tt0388629,1,815,tt7704306,Sayonara: Purin Namida no Ketsui,8.9,2760,IMDb
+816,9,816,tt0388629,1,816,tt7704308,Hidari Me no Innen: Pedro tai Tamago-Danshaku,9.0,2943,IMDb
+817,9,817,tt0388629,1,817,tt7704314,Shikemoku: Sanji no Kekkon Zen'ya,9.6,6986,IMDb
+818,9,818,tt0388629,1,818,tt7759674,Fukutsu no Soul: Brook tai Big Mom,9.2,3177,IMDb
+819,9,819,tt0388629,1,819,tt7759676,Sora no Negai: Germa no Shippaisaku Sanji,9.2,3232,IMDb
+820,9,820,tt0388629,1,820,tt7831824,Sanji no Moto e: Luffy Gyakushuu no Dai Gekisou!,8.9,2955,IMDb
+821,9,821,tt0388629,1,821,tt7863914,Chateau Douran: Luffy Yakusoku no Basho e,8.6,2185,IMDb
+822,9,822,tt0388629,1,822,tt7869744,Wakare no Ketsui: Sanji to Mugiwara Bentou,8.0,1565,IMDb
+823,9,823,tt0388629,1,823,tt7901126,Yonkou no Negaeri: Brook Kyuushutsu Daisakusen!,8.3,1905,IMDb
+824,9,824,tt0388629,1,824,tt7933526,"The Rendezvous! Luffy, a One-on-One at His Limit!",8.8,2295,IMDb
+825,9,825,tt0388629,1,825,tt7993942,A Liar! Luffy and Sanji!!,9.6,5381,IMDb
+826,9,826,tt0388629,1,826,tt7993944,Sanji Comes Back! Crash! The Tea Party from Hell!,8.9,2757,IMDb
+827,9,827,tt0388629,1,827,tt8079594,A Secret Meeting! Luffy vs. the Fire Tank Pirates!,7.9,1521,IMDb
+828,9,828,tt0388629,1,828,tt8099742,The Deadly Pact! Luffy & Bege's Allied Forces!,8.4,1998,IMDb
+829,9,829,tt0388629,1,829,tt8191248,Luffy Engages in a Secret Maneuver! The Wedding Full of Conspiracies Starts Soon!,7.9,1404,IMDb
+830,9,830,tt0388629,1,830,tt8191256,The Family Gets Together! The Hellish Tea Party Starts!,8.7,2249,IMDb
+831,9,831,tt0388629,1,831,tt8238082,The Broken Couple! Sanji and Pudding Enter!,7.9,1409,IMDb
+832,9,832,tt0388629,1,832,tt8285666,A Deadly Kiss! The Mission to Assassinate the Emperor Kicks Off!,9.2,3205,IMDb
+833,9,833,tt0388629,1,833,tt8285674,Returning the Sake Cup! The Manly Jimbei Pays His Debt!,9.5,5374,IMDb
+834,9,834,tt0388629,1,834,tt8349918,The Mission Failed?! The Big Mom Pirates Strike Back!,9.1,2944,IMDb
+835,9,835,tt0388629,1,835,tt8349922,"Run, Sanji! SOS! Germa 66!",9.1,2886,IMDb
+836,9,836,tt0388629,1,836,tt8466718,Mom's Secret! The Giant's Island Elbaph and a Little Monster!,8.0,1480,IMDb
+837,9,837,tt0388629,1,837,tt8466720,The Birth of Mom! The Day That Carmel Vanished!,8.8,2621,IMDb
+838,9,838,tt0388629,1,838,tt8466722,The Launcher Blasts! The Moment of Big Mom's Assassination!,8.2,1437,IMDb
+839,9,839,tt0388629,1,839,tt8513912,The Evil Army! Transform! Germa 66!,8.4,1914,IMDb
+840,9,840,tt0388629,1,840,tt8513916,Cutting the Father-Son Relationship! Sanji and Judge!,7.9,1360,IMDb
+841,9,841,tt0388629,1,841,tt8573348,Escape From the Tea Party! Luffy vs. Big Mom!,8.6,2008,IMDb
+842,9,842,tt0388629,1,842,tt8573350,"The Execution Begins! Luffy's Allied Forces Are Annihilated?!""",8.6,2010,IMDb
+843,9,843,tt0388629,1,843,tt8664290,The Chateau Collapses! The Straw Hat's Great Escape Begins!,7.8,1319,IMDb
+844,9,844,tt0388629,1,844,tt8664294,The Spear of Elbaph! Onslaught! The Flying Big Mom!,7.7,1275,IMDb
+845,9,845,tt0388629,1,845,tt8705538,Pudding's Determination! Ablaze! The Seducing Woods!,7.8,1312,IMDb
+846,9,846,tt0388629,1,846,tt8705540,A Lightning Counterattack! Nami and Zeus the Thundercloud!,7.8,1303,IMDb
+847,9,847,tt0388629,1,847,tt8773158,A Coincidental Reunion! Sanji and the Lovestruck Evil Pudding!,7.8,1314,IMDb
+848,9,848,tt0388629,1,848,tt8773160,Save the Sunny! Fighting Bravely! Chopper and Brook!,7.8,1345,IMDb
+849,9,849,tt0388629,1,849,tt8799554,"Before the Dawn! Pedro, the Captain of the Guardians!",9.4,4292,IMDb
+850,9,850,tt0388629,1,850,tt8832930,"I'll Be Back! Luffy, Deadly Departure!",9.3,4087,IMDb
+851,9,851,tt0388629,1,851,tt8912186,"The Man with a Bounty of Billion! The Strongest Sweet General, Katakuri!",8.9,2839,IMDb
+852,9,852,tt0388629,1,852,tt8912196,A Hard Battle Starts! Luffy vs. Katakuri!,9.0,2988,IMDb
+853,9,853,tt0388629,1,853,tt9004952,"The Green Room! An Invincible Helmsman, Jimbei!",8.5,2113,IMDb
+854,9,854,tt0388629,1,854,tt9063584,The Threat of the Mole! Luffy's Silent Fight!,8.8,2662,IMDb
+855,9,855,tt0388629,1,855,tt9063588,The End of the Deadly Battle?! Katakuri's Awakening in Anger!,8.6,2112,IMDb
+856,9,856,tt0388629,1,856,tt9063592,The Forbidden Secret! Katakuri's Merienda!,9.3,3824,IMDb
+857,9,857,tt0388629,1,857,tt9162250,Luffy Fights Back! The Invincible Katakuri's Weak Point!,9.0,2949,IMDb
+858,9,858,tt0388629,1,858,tt9162254,Another Crisis! Gear Four vs. Unstoppable Donuts!,7.9,1501,IMDb
+859,9,859,tt0388629,1,859,tt9194484,"The Rebellious Daughter, Chiffon! Sanji's Big Plan for Transporting the Cake!",7.6,1166,IMDb
+860,9,860,tt0388629,1,860,tt9233582,A Man's Way of Life! Bege and Luffy's Determination as Captains,7.9,1307,IMDb
+861,9,861,tt0388629,1,861,tt9289508,The Cake Sank?! Sanji and Bege's Getaway Battle!,7.7,1188,IMDb
+862,9,862,tt0388629,1,862,tt9289620,Sulong! Carrot's Big Mystic Transformation!,9.1,3251,IMDb
+863,9,863,tt0388629,1,863,tt9300406,Break Through! The Straw Hat's Mighty Sea Battle!,8.2,1403,IMDb
+864,9,864,tt0388629,1,864,tt9319948,Finally Clash - Yonko VS Straw Hat Crew,9.0,2927,IMDb
+865,9,865,tt0388629,1,865,tt9403894,Dark King's Direct Precepts! The Battle Against Katakuri Turns Around!,8.6,2050,IMDb
+866,9,866,tt0388629,1,866,tt9445424,"Finally He Returns! Sanji, the Man Who'll Stop the Emperor of the Sea!",8.1,1525,IMDb
+867,9,867,tt0388629,1,867,tt9485050,Lurking in the Darkness! An Assassin Targeting Luffy!,8.6,2266,IMDb
+868,9,868,tt0388629,1,868,tt9560850,One Man's Determination! Katakuri's Deadly Big Fight!,9.5,5546,IMDb
+869,9,869,tt0388629,1,869,tt9603100,Wake Up! The Color of Observation Able to Top the Strongest!,9.3,3917,IMDb
+870,9,870,tt0388629,1,870,tt9632460,A Fist of Divine Speed! Another Gear Four Application Activated!,9.7,22730,IMDb
+871,9,871,tt0388629,1,871,tt9632528,Finally Concluded - An Outcome of the Fierce Battle with Katakuri,9.6,10813,IMDb
+872,9,872,tt0388629,1,872,tt9710546,A Desperate Situation! The Iron-Tight Entrapment of Luffy!,8.9,2901,IMDb
+873,9,873,tt0388629,1,873,tt9772918,Pulling Back from the Brink! The Formidable Reinforcements - Germa!,9.1,3098,IMDb
+874,9,874,tt0388629,1,874,tt9796592,The Last Hope! The Sun Pirates Emerge!,8.6,2148,IMDb
+875,9,875,tt0388629,1,875,tt9796630,A Fascinating Taste - Sanji's Cake of Happiness,8.6,2169,IMDb
+876,9,876,tt0388629,1,876,tt9875652,"The Man of Humanity and Justice - Jinbe, a Desperate Massive Ocean Current",8.9,2906,IMDb
+877,9,877,tt0388629,1,877,tt9915898,Time for Farewell! Pudding's One Last Request!,9.5,5260,IMDb
+878,107,878,tt0388629,1,878,tt9915906,The World in Shock! The Fifth Emperor of the Sea Arrives!,8.7,2458,IMDb
+879,107,879,tt0388629,1,879,tt9915912,To the Levely! Gathering of the Straw Hat Allies!,7.8,1208,IMDb
+880,107,880,tt0388629,1,880,tt10180876,Sabo Goes into Action! All the Captains of the Revolutionary Army Appear!,7.7,1197,IMDb
+881,107,881,tt0388629,1,881,tt10241724,Going into Action! The Implacable New Admiral of the Fleet - Sakazuki,6.4,1323,IMDb
+882,107,882,tt0388629,1,882,tt10241728,The Paramount War! The Inherited Will of the King of the Pirates!,6.5,1214,IMDb
+883,107,883,tt0388629,1,883,tt10241730,One Step Ahead of the Dream - Shirahoshi's Path to the Sun!,6.7,1199,IMDb
+884,107,884,tt0388629,1,884,tt10322754,I Miss Him! Vivi and Rebecca's Sentiments!,6.7,1219,IMDb
+885,107,885,tt0388629,1,885,tt10322760,In the Dark Recesses of the Holyland! A Mysterious Giant Straw Hat!,7.4,1377,IMDb
+886,107,886,tt0388629,1,886,tt10322766,The Uproarious Holy Land - Princess Shirahoshi is being targeted!,7.4,1250,IMDb
+887,107,887,tt0388629,1,887,tt10322768,On the Verge - The Two Yonko Targeting Luffy,8.2,1935,IMDb
+888,107,888,tt0388629,1,888,tt10322770,Sabo Gets Angry - Tragedy of the Revolutionary Army Officer Kuma,7.7,1241,IMDb
+889,107,889,tt0388629,1,889,tt10497150,"Finally, It Starts! The Conspiracy-filled Reverie!",7.7,1266,IMDb
+890,107,890,tt0388629,1,890,tt10544152,Marco! The Keeper of Whitebeard's Last Memento!,7.3,1267,IMDb
+891,107,891,tt0388629,1,891,tt10544154,Climbing Up a Waterfall! A Great Journey Through the Land of Wano's Sea Zone!,8.6,2451,IMDb
+892,10,892,tt0388629,1,892,tt10544156,Wano Country! To the Land of Dancing Sakura and Samurai,9.3,5237,IMDb
+893,10,893,tt0388629,1,893,tt10636680,Otama Appears! Luffy vs. Kaido's Army!,8.9,3261,IMDb
+894,10,894,tt0388629,1,894,tt10636682,He'll Come! The Legend of Ace in the Land of Wano!,9.1,3370,IMDb
+895,10,895,tt0388629,1,895,tt10712508,"Side Story! The World's Greatest Bounty Hunter, Cidre!",5.8,1094,IMDb
+896,10,896,tt0388629,1,896,tt10712510,Side Story! Clash! Luffy vs. the King of Carbonation!,5.7,1106,IMDb
+897,10,897,tt0388629,1,897,tt10753892,"Save Otama! Straw Hat, Bounding through the Wasteland!",8.8,2922,IMDb
+898,10,898,tt0388629,1,898,tt10783998,The Headliner! Hawkings the Magician Appears!,8.6,2283,IMDb
+899,10,899,tt0388629,1,899,tt10882910,Defeat is Inevitable! The Strawman's Fierce Attack!,9.1,3526,IMDb
+900,10,900,tt0388629,1,900,tt10892772,The Greatest Day of My Life! Otama and Her Sweet Red-bean Soup!,8.6,2220,IMDb
+901,10,901,tt0388629,1,901,tt10892774,Entering Enemy Territory! The Protagonists Spread into the Town of Bakura!,7.6,1415,IMDb
+902,10,902,tt0388629,1,902,tt10935302,The Yokozuna Appears! The Invincible Urashima Goes After Okiku!,7.5,1382,IMDb
+903,10,903,tt0388629,1,903,tt10961312,A Climactic Sumo Battle! Straw Hat vs. the Strongest Ever Yokozuna!,7.1,1355,IMDb
+904,10,904,tt0388629,1,904,tt10997062,Luffy Rages! Rescue Otama from Danger!,7.0,1310,IMDb
+905,10,905,tt0388629,1,905,tt10997076,Fighting for Otama! Fight against Holdem!,8.5,2152,IMDb
+906,10,906,tt0388629,1,906,tt11079686,Duel! The Magician and the Surgeon of Death!,8.5,2148,IMDb
+907,10,907,tt0388629,1,907,tt11115276,Romance Dawn,6.1,1109,IMDb
+908,10,908,tt0388629,1,908,tt11152388,The Coming of the Treasure Ship! Luffytaro Returns the Favor!,8.5,2191,IMDb
+909,10,909,tt0388629,1,909,tt11152390,Nazo no Bohyo - Oden Joseki de no Saikai!,9.0,3082,IMDb
+910,10,910,tt0388629,1,910,tt11296112,A Legendary Samurai! The Man Who Roger Admired!,8.9,2967,IMDb
+911,10,911,tt0388629,1,911,tt11296116,Bringing Down the Emperor of the Sea! A Secret Raid Operation Begins!,8.2,1923,IMDb
+912,10,912,tt0388629,1,912,tt11296118,"The Strongest Man in the World! Shutenmaru, the Thieves Brigade Chief!",9.2,4069,IMDb
+913,10,913,tt0388629,1,913,tt11296124,Everyone is Annihilated! Kaido's Furious Blast Breath!,9.3,4035,IMDb
+914,10,914,tt0388629,1,914,tt11411938,Finally Clashing! The Ferocious Luffy vs. Kaido!,9.7,10969,IMDb
+915,10,915,tt0388629,1,915,tt11411940,Hakai-teki! Ichigeki Hissatsu no Raimei Hakke!,9.6,9072,IMDb
+916,10,916,tt0388629,1,916,tt11411944,Iki-jigoku! Rufi Kutsujoku no Dai Tankutsu-jo,8.9,3177,IMDb
+917,10,917,tt0388629,1,917,tt11559356,The Holyland in Tumult! Emperor of the Sea Blackbeard Cackles!,9.0,3577,IMDb
+918,10,918,tt0388629,1,918,tt11559358,Ugokidasu - Dato Kaido Daikeikaku!,8.0,1866,IMDb
+919,10,919,tt0388629,1,919,tt11638410,Rampage! The Prisoners - Luffy and Kid!,8.1,1887,IMDb
+920,10,920,tt0388629,1,920,tt11638416,Dai Hyoban! Sanji no Ohako Soba!,7.5,1537,IMDb
+921,10,921,tt0388629,1,921,tt11638418,Goka Kenran - Wano Kuni Ichi no Bijo: Komurasaki,6.9,1568,IMDb
+922,10,922,tt0388629,1,922,tt11760504,A Tale of Chivalry! Zoro and Tonoyasu's Little Trip!,8.0,2005,IMDb
+923,10,923,tt0388629,1,923,tt11802324,A State of Emergency! Big Mom Closes in!,8.1,1964,IMDb
+924,10,924,tt0388629,1,924,tt11849740,The Capital in an Uproar! Another Assassin Targets Sanji!,8.8,3163,IMDb
+925,10,925,tt0388629,1,925,tt11973196,Dashing! The Righteous Soba Mask!,9.0,3304,IMDb
+926,10,926,tt0388629,1,926,tt11973202,Zettai Zetsumei - Kyoi no Orochi Oniwabanshu,7.7,1496,IMDb
+927,10,927,tt0388629,1,927,tt11973210,Shura-jo! Osoreru Daija Shogun Orochi,7.5,1350,IMDb
+928,10,928,tt0388629,1,928,tt12111830,The Flower Falls! The Final Moment of the Most Beautiful Woman in the Land of Wano!,7.5,1334,IMDb
+929,10,929,tt0388629,1,929,tt12163460,The Bond Between Prisoners! Luffy and Old Man Hyo!,7.4,1325,IMDb
+930,10,930,tt0388629,1,930,tt12174958,A Lead Performer! Queen the Plague Emerges!,7.6,1402,IMDb
+931,10,931,tt0388629,1,931,tt12653762,Goes up. Luffy's Desperate Escape!,7.5,1337,IMDb
+932,10,932,tt0388629,1,932,tt12661116,Dead or Alive! Queen's Sumo Inferno!,7.9,1541,IMDb
+933,10,933,tt0388629,1,933,tt12734784,Gyukimaru! Zoro Fights a Duel on Bandit's Bridge,8.9,3260,IMDb
+934,10,934,tt0388629,1,934,tt12773772,A Big Turnover! The Three-Sword Style Overcomes Danger!,9.4,5131,IMDb
+935,10,935,tt0388629,1,935,tt12780302,"Zoro, Stunned! The Shocking Identity of the Mysterious Woman!",8.1,1634,IMDb
+936,10,936,tt0388629,1,936,tt12821948,Get the Hang of It! The Land of Wano's Haki - Ryuo!,7.9,1539,IMDb
+937,10,937,tt0388629,1,937,tt12913762,Tonoyasu! Ebisu's most beloved!,7.7,1480,IMDb
+938,10,938,tt0388629,1,938,tt12967064,Shaking the nation. The identity of Ushimitsu Kozo,7.7,1354,IMDb
+939,10,939,tt0388629,1,939,tt13020782,The Straw Hats are running! Save the captive Tonoyasu,8.8,2897,IMDb
+940,10,940,tt0388629,1,940,tt13021876,Zoro's Fury! The Truth About the Smile!,9.4,5053,IMDb
+941,10,941,tt0388629,1,941,tt13045964,Toko's Tears! Orochi's Pitiless Bullets!,9.2,3441,IMDb
+942,10,942,tt0388629,1,942,tt13084694,The Straw Hats Step In! An Uproarious Deadly Battle at the Execution Ground!,8.9,3063,IMDb
+943,10,943,tt0388629,1,943,tt13136042,Luffy's Determination! Win Through the Sumo Inferno!,8.6,2251,IMDb
+944,10,944,tt0388629,1,944,tt13179750,The Coming of the Storm! Big Mom's Great Rampage!,7.8,1563,IMDb
+945,10,945,tt0388629,1,945,tt13216550,A Grudge Over Oshiruko - Luffy Gets into a Desperate Situation,8.6,2358,IMDb
+946,10,946,tt0388629,1,946,tt13262122,Stop the Emperor of the Sea! Queen's Secret Plan!,7.8,1526,IMDb
+947,10,947,tt0388629,1,947,tt13302972,The Ultimate Weapon! Excite Bullets Aimed at Luffy,7.6,1511,IMDb
+948,10,948,tt0388629,1,948,tt13344554,Start Fighting Back! Luffy and the Red Scabbard Samurai!,7.7,1547,IMDb
+949,10,949,tt0388629,1,949,tt13425260,We're Here to Win! Luffy's Desperate Scream!,9.1,3460,IMDb
+950,10,950,tt0388629,1,950,tt13425262,Warriors' Dream! Luffy's Conquer of Udon!,8.9,3210,IMDb
+951,10,951,tt0388629,1,951,tt13472128,Orochi's Pursuers! Ninja Army Corps vs. Zoro,8.2,2139,IMDb
+952,10,952,tt0388629,1,952,tt13551404,Tension Rises in Onigashima! Two Emperors of the Sea Meet?!,8.6,2458,IMDb
+953,10,953,tt0388629,1,953,tt13555338,Hiyori's Confession! Reunion on Oihagi Bridge,8.6,2541,IMDb
+954,10,954,tt0388629,1,954,tt13598264,Its Name is Enma! Oden's Meito!,8.5,2434,IMDb
+955,10,955,tt0388629,1,955,tt13646988,A New Alliance?! Kaido's Army Gathers,8.2,2310,IMDb
+956,10,956,tt0388629,1,956,tt13701032,Ticking Down to the Great Battle! The Straw Hats Go into Combat Mode!,9.0,3743,IMDb
+957,10,957,tt0388629,1,957,tt13701034,Big News! The Warlords Attack Incident,9.6,14243,IMDb
+958,10,958,tt0388629,1,958,tt13810850,The Legendary Battle! Garp and Roger,9.6,11178,IMDb
+959,10,959,tt0388629,1,959,tt13810866,The Promised Port - Opening of Third Act of Wano Country!,9.0,5502,IMDb
+960,10,960,tt0388629,1,960,tt13810872,The Greatest Samurai of Wano Country! Kozuki Oden Appears!,8.9,5771,IMDb
+961,10,961,tt0388629,1,961,tt13810880,The Crying Apprentice! Oden and Kin'emon!,8.9,5309,IMDb
+962,10,962,tt0388629,1,962,tt13942964,Changing Destiny - The Whitebeard Pirates Cast Ashore!,9.2,5884,IMDb
+963,10,963,tt0388629,1,963,tt13942968,Oden's Determination! Whitebeard's Trials!,9.4,7318,IMDb
+964,10,964,tt0388629,1,964,tt13942970,Whitebeard's Little Brother! Oden's Great Adventure!,9.2,5636,IMDb
+965,10,965,tt0388629,1,965,tt14045250,Blades Crossed! Roger and Whitebeard!,9.6,15318,IMDb
+966,10,966,tt0388629,1,966,tt14132834,Roger's Wish! A New Journey!,9.5,8761,IMDb
+967,10,967,tt0388629,1,967,tt14132844,Devoting His Life! Roger's Adventure,9.5,8274,IMDb
+968,10,968,tt0388629,1,968,tt14180486,The Pirate King is Born: Arriving at the Last Island!,9.7,33589,IMDb
+969,10,969,tt0388629,1,969,tt14387198,To Wano Country! The Roger Pirates Disband,9.5,7363,IMDb
+970,10,970,tt0388629,1,970,tt14440222,Sad News: The Opening of the Great Pirate Era,9.2,5173,IMDb
+971,10,971,tt0388629,1,971,tt14442406,Raid! Oden and the Nine Red Scabbards,9.2,5125,IMDb
+972,10,972,tt0388629,1,972,tt14442438,The Moment of Conclusion! Oden vs. Kaido!,9.6,9374,IMDb
+973,10,973,tt0388629,1,973,tt14442444,Sentenced to Boil! Oden's Deadly Hour!,9.4,6317,IMDb
+974,10,974,tt0388629,1,974,tt14571480,Oden Wouldn't Be Oden If It Wasn't Boiled!,9.7,16143,IMDb
+975,10,975,tt0388629,1,975,tt14571500,The Castle on Fire! The Fate of the Kozuki Clan!,9.4,6048,IMDb
+976,10,976,tt0388629,1,976,tt14571508,Back to the Present Day! 20 Years Later!,9.2,5160,IMDb
+977,10,977,tt0388629,1,977,tt14571516,The Sea Is For Pirates! Raid! To Onigashima,9.5,7514,IMDb
+978,10,978,tt0388629,1,978,tt14778798,The Worst Generation Charges in! The Battle of the Stormy Sea,9.5,7911,IMDb
+979,10,979,tt0388629,1,979,tt14879984,Good Luck!? Leader Kin'emon's Plot,9.0,4762,IMDb
+980,10,980,tt0388629,1,980,tt14935948,A Tearful Promise! The Kidnapped Momonosuke!,9.1,4538,IMDb
+981,10,981,tt0388629,1,981,tt14941394,A New Member! Knight of the Sea Jinbe!,9.1,4870,IMDb
+982,10,982,tt0388629,1,982,tt14984112,Kaido's Trump Card - Introducing the Tobi Roppo,9.6,19477,IMDb
+983,10,983,tt0388629,1,983,tt15024164,The Samurai Warriors' Earnestness! The Straw Hats Land at Onigashima,8.4,3316,IMDb
+984,10,984,tt0388629,1,984,tt15024166,Luffy Goes Out of Control?! Sneaking into Kaido's Banquet,7.6,2745,IMDb
+985,10,985,tt0388629,1,985,tt15112596,Thinking of O-Tama - Luffy's Furious Strike,7.8,2539,IMDb
+986,10,986,tt0388629,1,986,tt15116336,Fighting Music! The Ability to Attack Luffy!,7.7,2406,IMDb
+987,10,987,tt0388629,1,987,tt15192826,The Failing Dream? The Plot to Lure Sanji!,8.0,2655,IMDb
+988,10,988,tt0388629,1,988,tt15192830,Arrival of Reinforcements! Captain of the Whitebeard Pirates!,8.8,3694,IMDb
+989,10,989,tt0388629,1,989,tt15192832,Oath of Man! Fierce Battle of the Brachiotank,8.2,2697,IMDb
+990,10,990,tt0388629,1,990,tt15192836,Thunder Bagua! The Appearance of Kaido's Son,8.9,3787,IMDb
+991,10,991,tt0388629,1,991,tt15355072,Enemy or Ally? Luffy and Yamato!,7.9,2623,IMDb
+992,10,992,tt0388629,1,992,tt15428886,Desire to be Oden! Yamato's Dream!,8.9,3865,IMDb
+993,10,993,tt0388629,1,993,tt15452268,Explosive?! The Handcuffs that Shackle Yamato's Freedom!,7.8,2492,IMDb
+994,10,994,tt0388629,1,994,tt15500334,The Scabbards Face-off - Kikunojo vs. Kanjuro,9.0,4413,IMDb
+995,10,995,tt0388629,1,995,tt15566072,Raid! Inheriting Oden's Will,9.6,9073,IMDb
+996,10,996,tt0388629,1,996,tt15717762,Onigashima in Tumult! Luffy's All-Out War Begins!,9.2,4421,IMDb
+997,10,997,tt0388629,1,997,tt15758608,"The Battle Under the Moon! The Berserker, Sulong the Moon Lion!",8.9,4000,IMDb
+998,10,998,tt0388629,1,998,tt15858442,Zeus' Treason?! The Cornered Nami!,8.9,3972,IMDb
+999,10,999,tt0388629,1,999,tt15989500,I'll Protect You! Yamato Meets Momonosuke!,8.2,2882,IMDb
+1000,10,1000,tt0388629,1,1000,tt16152400,Overwhelming Strength! The Straw Hats Come Together!,9.5,8698,IMDb
+1001,10,1001,tt0388629,1,1001,tt16253472,A Risky Invitation! A Plot to Eliminate Queen!,8.9,4419,IMDb
+1002,10,1002,tt0388629,1,1002,tt16343158,A New Rivalry! Nami and Ulti!,7.8,2850,IMDb
+1003,10,1003,tt0388629,1,1003,tt16409672,"A Heroic Blade! Akazaya vs. Kaido, Again Once More!",8.3,3623,IMDb
+1004,10,1004,tt0388629,1,1004,tt16481334,An Inherited Technique! Unleashing Oden's Secret Swordplay!,8.8,5127,IMDb
+1005,10,1005,tt0388629,1,1005,tt16987356,The Power of Ice Oni! A New Version of the Plague Rounds!,6.8,6527,IMDb
+1006,10,1006,tt0388629,1,1006,tt17057722,I Won't Forgive Him! Chopper's Determination!,6.9,5466,IMDb
+1007,10,1007,tt0388629,1,1007,tt17323738,Zoro's Pursuit! Ice Oni Tag!,6.6,4238,IMDb
+1008,10,1008,tt0388629,1,1008,tt17527372,Nami Surrenders?! Ulti's Fierce Headbutt!,7.4,3800,IMDb
+1009,10,1009,tt0388629,1,1009,tt17888006,Sasaki's Onslaught! Armored Division vs. Yamato!,7.1,3346,IMDb
+1010,10,1010,tt0388629,1,1010,tt18233460,Eliminate the Ice Oni! Chopper's Fire Trick!,8.1,3104,IMDb
+1011,10,1011,tt0388629,1,1011,tt18285208,It's Not Okay! The Spider Lures Sanji!,7.8,2674,IMDb
+1012,10,1012,tt0388629,1,1012,tt18340636,A Turnaround Move! The Flames of Marco the Phoenix!,7.7,2609,IMDb
+1013,10,1013,tt0388629,1,1013,tt18482450,Yamato's Past! The Man Who Came for an Emperor of the Sea!,8.9,4200,IMDb
+1014,10,1014,tt0388629,1,1014,tt19722088,Marco's Tears! The Bond of the Whitebeard Pirates!,8.4,3554,IMDb
+1015,10,1015,tt0388629,1,1015,tt19811660,Straw Hat Luffy! The Man Who Will Become the King of the Pirates!,9.8,93025,IMDb
+1016,10,1016,tt0388629,1,1016,tt20123178,The Battle of the Monsters! The Three Stubborn Captains!,9.3,6927,IMDb
+1017,10,1017,tt0388629,1,1017,tt20236974,Barrage of Powerful Techniques! The Fierce Attacks of the Worst Generation!,9.7,23890,IMDb
+1018,10,1018,tt0388629,1,1018,tt20240964,Kaido Laughs! The Emperors of the Sea vs. the New Generation!,9.1,4951,IMDb
+1019,10,1019,tt0388629,1,1019,tt20240968,Otama's Secret Plan! Operation Kibi Dango!,7.7,2318,IMDb
+1020,10,1020,tt0388629,1,1020,tt20240972,Sanji's Scream! An SOS Echoes Over the Island!,7.6,2419,IMDb
+1021,10,1021,tt0388629,1,1021,tt20603586,Spank Strikes! Sanji's Woman-trouble!,7.7,2322,IMDb
+1022,10,1022,tt0388629,1,1022,tt21080704,"No Regrets! Luffy and Boss, a Master-Disciple Bond!",7.8,2056,IMDb
+1023,10,1023,tt0388629,1,1023,tt21211224,All Set! Chopperphage Nebulizer!,7.6,1967,IMDb
+1024,10,1024,tt0388629,1,1024,tt21248864,Oden Appears! The Confused Hearts of the Akazaya Members,7.8,2059,IMDb
+1025,10,1025,tt0388629,1,1025,tt21301430,The Worst Generation Gets Wiped Out?! The Emperors' Deadly Attack!,9.1,4302,IMDb
+1026,10,1026,tt0388629,1,1026,tt21357656,The Supernovas Strike Back! The Mission to Tear Apart the Emperors!,9.6,7328,IMDb
+1027,10,1027,tt0388629,1,1027,tt21405938,Defend Luffy! Zoro and Law's Sword Technique!,9.6,8235,IMDb
+1028,10,1028,tt0388629,1,1028,tt21480058,Surpass the Emperor of the Sea! Luffy Strikes Back with an Iron Fist!,9.7,12252,IMDb
+1029,10,1029,tt0388629,1,1029,tt21626102,A Faint Memory! Luffy and Red-Haired's Daughter Uta!,7.0,1894,IMDb
+1030,10,1030,tt0388629,1,1030,tt21808640,The Oath of the New Era! Luffy and Uta!,7.5,1792,IMDb
+1031,10,1031,tt0388629,1,1031,tt21859800,Nami's Scream - The Desperate Death Race!,7.8,2016,IMDb
+1032,10,1032,tt0388629,1,1032,tt21981660,The Dawn of the Land of Wano - The All-Out Battle Heats Up!,7.7,1940,IMDb
+1033,10,1033,tt0388629,1,1033,tt22050490,The Conclusion! Luffy's Accelerating Fist of the Supreme King,9.6,9562,IMDb
+1034,10,1034,tt0388629,1,1034,tt22170812,Luffy Defeated! The Straw Hats in Jeopardy?!,7.7,1897,IMDb
+1035,10,1035,tt0388629,1,1035,tt22405322,The Animal Kingdom Pirates Trample Down! The End of the Kozuki Clan!,7.7,1913,IMDb
+1036,10,1036,tt0388629,1,1036,tt22698148,Fight Against the Dark Night - The Commander-in-Chief of Wano Country Sounds Off,9.0,4075,IMDb
+1037,10,1037,tt0388629,1,1037,tt22812978,Believe in Luffy! The Alliance's Counterattack Begins!,7.3,1833,IMDb
+1038,10,1038,tt0388629,1,1038,tt23018866,Nami's Lethal Attack! O-Tama's Desperate Challenge!,8.4,2372,IMDb
+1039,10,1039,tt0388629,1,1039,tt23144218,A Dramatic Increase of Allies! Straw Hats Fight Back!,7.7,1981,IMDb
+1040,10,1040,tt0388629,1,1040,tt23470588,A Helmsman's Pride - An Angry Jinbe!,8.5,2303,IMDb
+1041,10,1041,tt0388629,1,1041,tt23650632,Showdown Battles of the Monsters! Yamato and Franky,7.3,1862,IMDb
+1042,10,1042,tt0388629,1,1042,tt23777620,The Predator's Trap - Black Maria's Temptation,7.1,1973,IMDb
+1043,10,1043,tt0388629,1,1043,tt23853394,Slash the Nightmare - Brook Draws His Freezing Sword!,8.1,2179,IMDb
+1044,10,1044,tt0388629,1,1044,tt24057288,"Clutch! A Demon Incarnate, Robin!",9.4,5478,IMDb
+1045,10,1045,tt0388629,1,1045,tt24247648,A Spell! Kid and Zoro Facing Threats!,9.1,4070,IMDb
+1046,10,1046,tt0388629,1,1046,tt24895396,Taking a Chance! The Two Arms Go into Battle!,9.4,9528,IMDb
+1047,10,1047,tt0388629,1,1047,tt25970434,Rise to Dawn! The Peach Colored Dragon Rages!,7.9,4206,IMDb
+1048,10,1048,tt0388629,1,1048,tt26258362,For the Future! Yamato and the Great Swordsmen's Pledge!,9.1,6842,IMDb
+1049,10,1049,tt0388629,1,1049,tt26448430,Luffy Soars! Revenge Against the King of the Beasts!,9.4,9380,IMDb
+1050,10,1050,tt0388629,1,1050,tt26542293,Two Dragons Face Off! Momonosuke's Determination!,8.2,3985,IMDb
+1051,10,1051,tt0388629,1,1051,tt26659651,A Legend All Over Again! Luffy's Fist Roars in the Sky,9.2,6977,IMDb
+1052,10,1052,tt0388629,1,1052,tt26732391,The Situation Has Grown Tense! The End of Onigashima!,8.1,3614,IMDb
+1053,10,1053,tt0388629,1,1053,tt26765749,Sanji's Mutation - The Two Arms in Crisis!,8.1,4220,IMDb
+1054,10,1054,tt0388629,1,1054,tt26928373,Death to Your Partner! Killer's Deadly Gamble!,8.9,4137,IMDb
+1055,10,1055,tt0388629,1,1055,tt27201294,A Shadowy Figure Pulls the Strings! Onigashima in Flames,7.5,3358,IMDb
+1056,10,1056,tt0388629,1,1056,tt27303977,A Countercharge! Law and Kid's Return-Attack Combination,8.8,4115,IMDb
+1057,10,1057,tt0388629,1,1057,tt27418789,For Luffy - Sanji and Zoro's Oath,8.7,4088,IMDb
+1058,10,1058,tt0388629,1,1058,tt27458432,The Onslaught of Kazenbo: Orochi's Evil Clutches Close in,7.6,3377,IMDb
+1059,10,1059,tt0388629,1,1059,tt27542695,Zoro's Hardship - A Monster! King the Wildfire,8.3,4199,IMDb
+1060,10,1060,tt0388629,1,1060,tt27590650,Secrets of Enma! The Cursed Sword Entrusted to Zoro,9.2,8220,IMDb
+1061,10,1061,tt0388629,1,1061,tt27647886,The Strike of an Ifrit! Sanji vs. Queen,9.6,33713,IMDb
+1062,10,1062,tt0388629,1,1062,tt27715317,The Three-Sword Style of the Supreme King! Zoro vs. King,9.7,105124,IMDb
+1063,10,1063,tt0388629,1,1063,tt27830669,Luffy on the Move! The Turning Point of a New Era!,8.2,5410,IMDb
+1064,10,1064,tt0388629,1,1064,tt27880449,Shuron Hakke! A Lawless Dragon Closing in on Luffy,8.8,5663,IMDb
+1065,10,1065,tt0388629,1,1065,tt27953251,"The Destruction of the Alliance?! Fire up, the Will of the New Generation!",8.4,5107,IMDb
+1066,10,1066,tt0388629,1,1066,tt28069649,The Top Billing is Coming! Deadly Attack of Shockwave and Magnetism,9.7,18756,IMDb
+1067,10,1067,tt0388629,1,1067,tt28220214,Towards A New Era! Conclusion! The Brats' Resolution,9.4,12151,IMDb
+1068,10,1068,tt0388629,1,1068,tt28277911,Moon Princess Echoes! The Final Phase of the Land of Wano,9.0,10002,IMDb
+1069,10,1069,tt0388629,1,1069,tt28345575,There is Only One Winner - Luffy vs. Kaido,9.3,14075,IMDb
+1070,10,1070,tt0388629,1,1070,tt28453133,Luffy is Defeated?! The Determination of Those Left Behind,9.4,25663,IMDb
+1071,10,1071,tt0388629,1,1071,tt28475739,Luffy's Peak: Attained! Gear Fifth,9.2,76738,IMDb
+1072,10,1072,tt0388629,1,1072,tt28598913,The Ridiculous Power! GEAR 5 in Full Play,9.4,34288,IMDb
+1073,10,1073,tt0388629,1,1073,tt28638079,No Way Out! A Hellish Scene on Onigasima,7.9,14052,IMDb
+1074,10,1074,tt0388629,1,1074,tt28704920,Believe in Momo - Luffy's Final Powerful Technique!,9.5,59014,IMDb
+1075,10,1075,tt0388629,1,1075,tt28970499,20 Years Worth of Prayers! Take Back Wano Country,9.1,18584,IMDb
+1076,10,1076,tt0388629,1,1076,tt29082210,The World That Luffy Wants,9.6,25710,IMDb
+1077,10,1077,tt0388629,1,1077,tt29123172,Closing the Curtain! Winner - Straw Hat Luffy!,8.7,6372,IMDb
+1078,10,1078,tt0388629,1,1078,tt29295465,"The Shogun of the Land of Wano, Kozuki Momonosuke",8.8,4795,IMDb
+1079,10,1079,tt0388629,1,1079,tt29418901,The Morning Arrives! Luffy and Everyone's Relaxation!,8.4,4157,IMDb
+1080,10,1080,tt0388629,1,1080,tt29488634,The Festival Banquet! New Emperors of the Sea,9.0,5370,IMDb
+1081,10,1081,tt0388629,1,1081,tt29612840,The World Will Burn! The Onslaught of a Navy Admiral,9.0,6455,IMDb
+1082,10,1082,tt0388629,1,1082,tt29715977,The Coming of the New Era! The Red-Haired's Imperial Rage,8.5,6207,IMDb
+1083,10,1083,tt0388629,1,1083,tt29885063,"The World That Moves On! A New Organization, Cross Guild",8.0,3843,IMDb
+1084,10,1084,tt0388629,1,1084,tt29965047,Time to Depart - The Land of Wano and the Straw Hats,7.9,3684,IMDb
+1085,10,1085,tt0388629,1,1085,tt30136423,The Last Curtain! Luffy and Momonosuke's Vow,8.5,3890,IMDb

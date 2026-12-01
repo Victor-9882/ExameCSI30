@@ -1,0 +1,22 @@
+id_anime,anime,episodios_projeto,episodios_com_nota_e_votos,episodios_sem_nota_ou_votos,cobertura_pct,episodios_por_temporada_imdb,ajuste_mapeamento
+1,One Piece,1085,1085,0,100.00,tt0388629 T1=1085,"Episódios 1 a 1085, conforme o recorte do projeto."
+2,Naruto,220,220,0,100.00,tt0409591 T1=220,
+3,Bleach,366,366,0,100.00,"tt0434665 T1=20, T2=21, T3=22, T4=28, T5=18, T6=22, T7=20, T8=16, T9=22, T10=16, T11=7, T12=17, T13=36, T14=51, T15=26, T16=24",
+4,Dragon Ball Z,291,291,0,100.00,tt0121220 T1=291,
+5,Hunter x Hunter (2011),148,148,0,100.00,tt2098220 T1=148,
+6,Attack on Titan,89,89,0,100.00,"tt2560140 T1=25, T2=12, T3=22, T4=30",Os dois especiais finais contam como episódios 88 e 89.
+7,Tokyo Ghoul,48,48,0,100.00,"tt3741634 T1=12 | tt5497534 T1=12 | tt8213522 T1=12, T2=12","Tokyo Ghoul, Root A e Tokyo Ghoul: re, nessa ordem."
+8,Death Note,37,37,0,100.00,tt0877057 T1=37,
+9,Fullmetal Alchemist: Brotherhood,64,64,0,100.00,tt1355642 T1=64,
+10,Hajime no Ippo,76,76,0,100.00,tt0481256 T1=76,
+11,Yu Yu Hakusho,112,112,0,100.00,tt0185133 T1=112,
+12,Jujutsu Kaisen,47,47,0,100.00,"tt12343534 T1=24, T2=23","Somente temporadas 1 e 2, conforme o recorte do projeto."
+13,Baki the Grappler,48,48,0,100.00,"tt0981456 T1=24, T2=24",
+14,Yu-Gi-Oh! Duel Monsters,224,224,0,100.00,"tt0247902 T1=49, T2=95, T3=40, T4=14, T5=26",
+15,JoJos Bizarre Adventure,190,190,0,100.00,"tt2359704 T1=26, T2=48, T3=39, T4=39, T5=38",
+16,Slam Dunk,101,101,0,100.00,tt0965547 T1=101,
+17,Cavaleiros do Zodiaco,114,114,0,100.00,"tt0161952 T1=73, T2=26, T3=15",
+18,Black Clover,170,170,0,100.00,"tt7441658 T1=51, T2=51, T3=52, T4=16","Somente temporadas 1 a 4, conforme o recorte do projeto."
+19,Steins;Gate,24,24,0,100.00,tt1910272 T1=24,
+20,Sword Art Online,96,96,0,100.00,"tt2250192 T1=25, T2=24, T3=24, T4=23","Excluídas as quatro recapitulações Debriefing, Recollection, Reflection e Reminiscence."
+21,The Promised Neverland,23,23,0,100.00,"tt8788458 T1=12, T2=11",

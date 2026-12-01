@@ -1,0 +1,90 @@
+id_arco,anime,nome_no_projeto,inicio_projeto,fim_projeto,resultado,observacao,fonte
+1,One Piece,East Blue,1,61,faixa compatível,"East Blue, 1–61.",https://one-piece.com/story/
+2,One Piece,Alabasta,62,135,limite ou rótulo divergente,O guia oficial termina Alabasta no 130.,https://one-piece.com/story/
+3,One Piece,Skypiea,136,206,limite ou rótulo divergente,O guia oficial delimita a saga da Ilha do Céu em 144–195.,https://one-piece.com/story/
+4,One Piece,Water 7 e Enies Lobby,207,325,limite ou rótulo divergente,207–228 é Davy Back Fight. Water 7 é 229–263 e Enies Lobby é 264–325.,https://one-piece.com/story/
+5,One Piece,Thriller Bark,326,384,limite ou rótulo divergente,O guia oficial delimita Thriller Bark em 337–381.,https://one-piece.com/story/
+6,One Piece,Guerra de Marineford,385,516,limite ou rótulo divergente,"Marineford é 459–516 no guia oficial. O bloco inclui Sabaody, Amazon Lily e Impel Down.",https://one-piece.com/story/
+7,One Piece,Ilha dos Homens-Peixe,517,574,faixa compatível,"Ilha dos Homens-Peixe, 517–574.",https://one-piece.com/story/
+8,One Piece,Dressrosa,575,746,limite ou rótulo divergente,Dressrosa é 629–746. Punk Hazard ocupa 579–628.,https://one-piece.com/story/
+9,One Piece,Whole Cake Island,747,877,limite ou rótulo divergente,Whole Cake Island é 783–877. Zou ocupa 751–779.,https://one-piece.com/story/
+10,One Piece,Pais de Wano,878,1085,limite ou rótulo divergente,Reverie é 878–891. Wano começa no 892 e vai até 1088 no guia oficial. A base termina no 1085.,https://one-piece.com/story/
+11,Naruto,Pais das Ondas,1,19,faixa compatível,Faixa compatível com a divisão do guia.,https://www.crunchyroll.com/hi/news/guides/2023/10/3/naruto-arcs-order-shippuden-boruto
+12,Naruto,Exames Chunin,20,67,faixa compatível,Faixa compatível com a divisão do guia.,https://www.crunchyroll.com/hi/news/guides/2023/10/3/naruto-arcs-order-shippuden-boruto
+13,Naruto,Destruicao de Konoha,68,80,faixa compatível,Faixa compatível com a divisão do guia.,https://www.crunchyroll.com/hi/news/guides/2023/10/3/naruto-arcs-order-shippuden-boruto
+14,Naruto,Busca por Tsunade,81,100,faixa compatível,Faixa compatível com a divisão do guia.,https://www.crunchyroll.com/hi/news/guides/2023/10/3/naruto-arcs-order-shippuden-boruto
+15,Naruto,Resgate de Sasuke,101,135,limite ou rótulo divergente,"Resgate de Sasuke começa no 107, depois do episódio avulso 101 e do arco 102–106.",https://www.crunchyroll.com/hi/news/guides/2023/10/3/naruto-arcs-order-shippuden-boruto
+16,Naruto,Missoes Pos-Sasuke (Filler),136,220,agrupamento ou convenção,Agrupa várias missões. O episódio 220 também faz a transição para a viagem de Naruto.,https://www.crunchyroll.com/hi/news/guides/2023/10/3/naruto-arcs-order-shippuden-boruto
+17,Bleach,Agente Shinigami,1,20,faixa compatível,Faixa compatível com a divisão do guia.,https://bleachfillerlist.co/blog/bleach-all-arcs-in-order/
+18,Bleach,Soul Society,21,63,faixa compatível,"Faixa global da Soul Society, reunindo a entrada e o resgate.",https://bleachfillerlist.co/blog/bleach-all-arcs-in-order/
+19,Bleach,Os Bounts (Filler),64,109,faixa compatível,Reúne as duas fases dos Bounts.,https://bleachfillerlist.co/blog/bleach-all-arcs-in-order/
+20,Bleach,Arrancar e Hueco Mundo,110,229,limite ou rótulo divergente,Inclui a história do novo capitão Amagai em 168–189.,https://bleachfillerlist.co/blog/bleach-all-arcs-in-order/
+21,Bleach,Zanpakuto Rebeldes (Filler),230,265,faixa compatível,Faixa compatível com a divisão do guia.,https://bleachfillerlist.co/blog/bleach-all-arcs-in-order/
+22,Bleach,Batalha de Karakura e Fullbring,266,366,agrupamento ou convenção,"Reúne várias histórias, incluindo a invasão do Gotei 13.",https://bleachfillerlist.co/blog/bleach-all-arcs-in-order/
+23,Dragon Ball Z,Saga Saiyajin,1,35,agrupamento ou convenção,Grande saga delimitada em nível mais amplo que as subdivisões do guia.,https://dragonball.fandom.com/wiki/Dragon_Ball_Z
+24,Dragon Ball Z,Saga Freeza,36,107,agrupamento ou convenção,O bloco de Namek/Freeza reúne subarcos.,https://dragonball.fandom.com/wiki/Dragon_Ball_Z
+25,Dragon Ball Z,Saga Garlic Jr. (Filler),108,117,faixa compatível,Faixa compatível com a divisão do guia.,https://dragonball.fandom.com/wiki/Dragon_Ball_Z
+26,Dragon Ball Z,Saga Androides e Cell,118,194,agrupamento ou convenção,A faixa também inclui a chegada de Trunks.,https://dragonball.fandom.com/wiki/Dragon_Ball_Z
+27,Dragon Ball Z,Saga Majin Boo,195,291,limite ou rótulo divergente,"195–199 pertencem ao torneio do Outro Mundo, antes do salto temporal no 200.",https://dragonball.fandom.com/wiki/Dragon_Ball_Z
+28,Hunter x Hunter (2011),Exame Hunter,1,26,agrupamento ou convenção,Uma convenção agrupa a visita à família Zoldyck no bloco 1–26. Outros guias a individualizam.,https://www.animesparks.blog/tools/anime-arc-explorer/hunter-x-hunter
+29,Hunter x Hunter (2011),Torre Celestial,27,36,faixa compatível,Faixa compatível com a divisão do guia.,https://www.animesparks.blog/tools/anime-arc-explorer/hunter-x-hunter
+30,Hunter x Hunter (2011),Yorknew City,37,58,faixa compatível,Faixa compatível com a divisão do guia.,https://www.animesparks.blog/tools/anime-arc-explorer/hunter-x-hunter
+31,Hunter x Hunter (2011),Greed Island,59,75,faixa compatível,Faixa compatível com a divisão do guia.,https://www.animesparks.blog/tools/anime-arc-explorer/hunter-x-hunter
+32,Hunter x Hunter (2011),Formigas Quimera,76,136,faixa compatível,Faixa compatível com a divisão do guia.,https://www.animesparks.blog/tools/anime-arc-explorer/hunter-x-hunter
+33,Hunter x Hunter (2011),Eleicao do Presidente,137,148,faixa compatível,Faixa compatível com a divisão do guia.,https://www.animesparks.blog/tools/anime-arc-explorer/hunter-x-hunter
+34,Attack on Titan,Queda de Shiganshina e Trost,1,13,agrupamento ou convenção,"Reúne queda, treinamento e batalha de Trost.",https://www.imdb.com/title/tt2560140/episodes/?season=1
+35,Attack on Titan,Tita Femea,14,25,agrupamento ou convenção,Grande bloco do fim da primeira temporada. A expedição da Titã Fêmea começa no episódio 17.,https://www.imdb.com/title/tt2560140/episodes/?season=1
+36,Attack on Titan,Choque de Titas,26,37,faixa compatível,"Corresponde à segunda temporada, Choque de Titãs.",https://www.imdb.com/title/tt2560140/episodes/?season=2
+37,Attack on Titan,Retorno a Shiganshina,38,59,limite ou rótulo divergente,38–49 são o Governo Real. O retorno a Shiganshina ocupa 50–59.,https://attackontitan.fandom.com/wiki/Royal_Government_arc_%28Anime%29
+38,Attack on Titan,Marley e Guerra pelo Paraiso,60,89,agrupamento ou convenção,Agrupa Marley e a guerra final.,https://www.imdb.com/title/tt2560140/episodes/?season=4
+39,Tokyo Ghoul,Despertar Ghoul e Aogiri (Temp. 1),1,12,agrupamento ou convenção,"Primeira temporada, com diversas histórias.",https://www.imdb.com/title/tt3741634/episodes/
+40,Tokyo Ghoul,Rota A (Temp. 2),13,24,agrupamento ou convenção,Temporada Root A.,https://www.imdb.com/title/tt5497534/episodes/
+41,Tokyo Ghoul,Esquadrao Quinx (:re Parte 1),25,36,agrupamento ou convenção,Primeira metade de :re.,https://www.imdb.com/title/tt8213522/episodes/
+42,Tokyo Ghoul,Guerra Final (:re Parte 2),37,48,agrupamento ou convenção,Segunda metade de :re.,https://www.imdb.com/title/tt8213522/episodes/
+43,Death Note,O Caderno e o Confronto com L,1,15,agrupamento ou convenção,Rótulo descritivo para um bloco do projeto.,https://www.imdb.com/title/tt0877057/episodes/
+44,Death Note,Confinamento e Grupo Yotsuba,16,25,agrupamento ou convenção,Bloco temático que inclui confinamento e Yotsuba.,https://www.imdb.com/title/tt0877057/episodes/
+45,Death Note,Sucessores Near e Mello,26,37,agrupamento ou convenção,Recorte final da narrativa. O 26 também recapitula acontecimentos.,https://www.imdb.com/title/tt0877057/episodes/
+46,Fullmetal Alchemist: Brotherhood,Alquimista Federal e Laboratorio 5,1,14,limite ou rótulo divergente,O episódio 13 já se passa em Dublith.,https://www.crunchyroll.com/watch/GYWEXE8GY/beasts-of-dublith
+47,Fullmetal Alchemist: Brotherhood,"Dublith, Briggs e Conspiracao",15,45,limite ou rótulo divergente,"Dublith já aparece antes do início do bloco, inclusive no episódio 13.",https://www.crunchyroll.com/watch/GYWEXE8GY/beasts-of-dublith
+48,Fullmetal Alchemist: Brotherhood,Dia Prometido,46,64,agrupamento ou convenção,Bloco final inclui a preparação para o Dia Prometido.,https://www.crunchyroll.com/watch/GYWEXE8GY/beasts-of-dublith
+49,Hajime no Ippo,Estreia Profissional e Torneio de Novatos,1,28,agrupamento ou convenção,O torneio dos novatos se estende à luta contra Sendo depois do episódio 28.,https://www.imdb.com/title/tt0481256/episodes/
+50,Hajime no Ippo,Torneio Classe A e Desafio ao Titulo,29,57,agrupamento ou convenção,"O episódio 29 ainda apresenta o adversário do campeonato dos novatos, Sendo.",https://www.imdb.com/title/tt0481256/episodes/
+51,Hajime no Ippo,Cinturao Japones contra Sendo,58,76,agrupamento ou convenção,O 76 é um especial sobre o passado de Takamura.,https://ippo.fandom.com/wiki/Episode_76_%28Season_1%29
+52,Yu Yu Hakusho,Detetive Espiritual e Bestas Sagradas,1,25,agrupamento ou convenção,Faixa da saga do Detetive Espiritual com várias missões.,https://mangalounge.com/news/anime/yu-yu-hakusho/
+53,Yu Yu Hakusho,Torneio das Trevas,26,66,faixa compatível,Faixa compatível com a divisão do guia.,https://mangalounge.com/news/anime/yu-yu-hakusho/
+54,Yu Yu Hakusho,Capitulo Negro (Sensui),67,94,faixa compatível,Faixa compatível com a divisão do guia.,https://mangalounge.com/news/anime/yu-yu-hakusho/
+55,Yu Yu Hakusho,Tres Reis do Makai,95,112,faixa compatível,Faixa compatível com a divisão do guia.,https://mangalounge.com/news/anime/yu-yu-hakusho/
+56,Jujutsu Kaisen,Amaldicoados e Intercambio,1,24,agrupamento ou convenção,"Corresponde à primeira temporada, que reúne vários arcos.",https://jujutsu-kaisen.fandom.com/wiki/List_of_Episodes
+57,Jujutsu Kaisen,Inventario Oculto e Incidente de Shibuya,25,47,agrupamento ou convenção,"Corresponde à segunda temporada, agrupando arcos.",https://jujutsu-kaisen.fandom.com/wiki/List_of_Episodes
+58,Baki the Grappler,Treinamento Infantil e Saga Yasha,1,24,limite ou rótulo divergente,No episódio 16 a história já avança três anos e retoma o circuito subterrâneo.,https://www.imdb.com/title/tt0981456/episodes/
+59,Baki the Grappler,Torneio Maximo Subterraneo,25,48,faixa compatível,Faixa compatível com a divisão do guia.,https://www.imdb.com/title/tt0981456/episodes/
+60,Yu-Gi-Oh! Duel Monsters,Reino dos Duelistas,1,51,agrupamento ou convenção,O torneio principal já chegou à decisão no 40. O bloco inclui histórias posteriores.,https://en.wikipedia.org/wiki/List_of_Yu-Gi-Oh%21_episodes
+61,Yu-Gi-Oh! Duel Monsters,Cidade das Batalhas,52,97,agrupamento ou convenção,Primeira parte da Cidade das Batalhas.,https://en.wikipedia.org/wiki/List_of_Yu-Gi-Oh%21_episodes
+62,Yu-Gi-Oh! Duel Monsters,Mundo Virtual de Noah (Filler),98,121,faixa compatível,Faixa compatível com a divisão do guia.,https://en.wikipedia.org/wiki/List_of_Yu-Gi-Oh%21_episodes
+63,Yu-Gi-Oh! Duel Monsters,Finais da Cidade das Batalhas,122,144,faixa compatível,Faixa compatível com a divisão do guia.,https://en.wikipedia.org/wiki/List_of_Yu-Gi-Oh%21_episodes
+64,Yu-Gi-Oh! Duel Monsters,Despertar dos Dragoes (Filler),145,184,faixa compatível,Faixa compatível com a divisão do guia.,https://en.wikipedia.org/wiki/List_of_Yu-Gi-Oh%21_episodes
+65,Yu-Gi-Oh! Duel Monsters,Memorias do Farao,185,224,limite ou rótulo divergente,185–198 são o KC Grand Prix. A saga final começa no 199.,https://en.wikipedia.org/wiki/List_of_Yu-Gi-Oh%21_episodes
+66,JoJos Bizarre Adventure,Phantom Blood e Battle Tendency,1,26,agrupamento ou convenção,O bloco reúne as partes 1 e 2 da adaptação de 2012.,https://jojowiki.com/Category%3AEpisodes
+67,JoJos Bizarre Adventure,Stardust Crusaders,27,74,faixa compatível,Faixa compatível com a divisão do guia.,https://jojowiki.com/Category%3AEpisodes
+68,JoJos Bizarre Adventure,Diamond is Unbreakable,75,113,faixa compatível,Faixa compatível com a divisão do guia.,https://jojowiki.com/Category%3AEpisodes
+69,JoJos Bizarre Adventure,Golden Wind,114,152,faixa compatível,Faixa compatível com a divisão do guia.,https://jojowiki.com/Category%3AEpisodes
+70,JoJos Bizarre Adventure,Stone Ocean,153,190,faixa compatível,Faixa compatível com a divisão do guia.,https://jojowiki.com/Category%3AEpisodes
+71,Slam Dunk,Inicio no Shohoku e Jogos Treino,1,30,limite ou rótulo divergente,O torneio classificatório já está em andamento no 30.,https://www.imdb.com/title/tt0965547/episodes/
+72,Slam Dunk,Eliminatorias de Kanagawa,31,84,limite ou rótulo divergente,O episódio 31 continua a partida contra Miuradai iniciada no bloco anterior.,https://www.imdb.com/title/tt0965547/episodes/
+73,Slam Dunk,Preparacao Nacional (Misto),85,101,agrupamento ou convenção,A transição para o nacional é tema do episódio 85.,https://www.imdb.com/title/tt0965547/episodes/
+74,Cavaleiros do Zodiaco,Guerra Galactica e Cavaleiros Negros,1,22,agrupamento ou convenção,O bloco inclui a história de Dócrates depois da batalha contra Ikki.,https://www.animefillerguide.com/anime/saint-seiya/
+75,Cavaleiros do Zodiaco,Cavaleiros de Prata e Doze Casas,23,73,agrupamento ou convenção,Subdivisão interna do Santuário. A fonte confirma a faixa geral 1–73.,https://en.wikipedia.org/wiki/Saint_Seiya_%28TV_series%29
+76,Cavaleiros do Zodiaco,Saga de Asgard (Filler),74,99,faixa compatível,Faixa compatível com a divisão do guia.,https://en.wikipedia.org/wiki/Saint_Seiya_%28TV_series%29
+77,Cavaleiros do Zodiaco,Saga de Poseidon,100,114,faixa compatível,Faixa compatível com a divisão do guia.,https://en.wikipedia.org/wiki/Saint_Seiya_%28TV_series%29
+78,Black Clover,Entrada nos Touros Negros e Masmorra,1,27,agrupamento ou convenção,Agrupamento que também cobre a capital real.,https://blackclover.fandom.com/wiki/List_of_Story_Arcs
+79,Black Clover,Olho do Sol da Meia-Noite e Floresta das Bruxas,28,72,agrupamento ou convenção,Agrupamento que também cobre o Templo Subaquático.,https://blackclover.fandom.com/wiki/List_of_Story_Arcs
+80,Black Clover,Reencarnacao dos Elfos,73,129,limite ou rótulo divergente,O episódio 73 dá início à seleção dos Cavaleiros Reais.,https://blackclover.fandom.com/wiki/List_of_Story_Arcs
+81,Black Clover,Treinamento Heart e Triade Negra,130,170,agrupamento ou convenção,Bloco que reúne treinamento e conflito com Spade.,https://blackclover.fandom.com/wiki/List_of_Story_Arcs
+82,Steins;Gate,Experimentos com o Micro-ondas Telefonico,1,12,agrupamento ou convenção,Divisão temática do projeto em duas metades.,https://www.tvguide.com/tvshows/steins-gate/episodes-season-1/1060524689/
+83,Steins;Gate,Convergencia Alfa e Steins Gate,13,24,agrupamento ou convenção,Divisão temática do projeto em duas metades.,https://www.tvguide.com/tvshows/steins-gate/episodes-season-1/1060524689/
+84,Sword Art Online,Aincrad,1,14,faixa compatível,Faixa compatível com a divisão do guia.,https://en.wikipedia.org/wiki/List_of_Sword_Art_Online_episodes
+85,Sword Art Online,Fairy Dance,15,25,faixa compatível,Faixa compatível com a divisão do guia.,https://en.wikipedia.org/wiki/List_of_Sword_Art_Online_episodes
+86,Sword Art Online,Phantom Bullet e Mother Rosario,26,49,agrupamento ou convenção,O bloco da segunda temporada inclui Calibur entre Phantom Bullet e Mother's Rosario.,https://en.wikipedia.org/wiki/List_of_Sword_Art_Online_episodes
+87,Sword Art Online,Alicization e Guerra do Submundo,50,96,agrupamento ou convenção,Reúne Alicization e War of Underworld.,https://en.wikipedia.org/wiki/List_of_Sword_Art_Online_episodes
+88,The Promised Neverland,Fuga de Grace Field House (Temp. 1),1,12,agrupamento ou convenção,Primeira temporada e fuga de Grace Field.,https://www.primevideo.com/detail/0GUGNRTYTLLHHG9SBJR0KZZ78C
+89,The Promised Neverland,Mundo Exterior e Corte de Arcos (Temp. 2),13,23,agrupamento ou convenção,Segunda temporada. O nome sintetiza a adaptação.,https://www.primevideo.com/detail/0GUGNRTYTLLHHG9SBJR0KZZ78C
