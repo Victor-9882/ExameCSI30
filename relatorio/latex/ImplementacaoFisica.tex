@@ -1,0 +1,17 @@
+\section{Implementação física e origem dos dados}
+O fluxo de dados tem cinco etapas, cada uma com uma fonte pública ou uma ferramenta identificada:
+\begin{enumerate}
+    \item \textbf{IMDb:} nota e número de votos de cada episódio, a partir dos datasets oficiais não comerciais;
+    \item \textbf{MyAnimeList:} marcação de filler e de recapitulação e datas de exibição;
+    \item \textbf{Wikipédia e guias:} divisão em arcos, estreias de personagens e as datas que faltavam no MyAnimeList;
+    \item \textbf{PostgreSQL:} carga dos dados nas sete tabelas do modelo;
+    \item \textbf{SQL e regressão:} consultas de produção de informação e análise estatística em Python.
+\end{enumerate}
+
+O PostgreSQL armazena 21 obras, 116 arcos ou blocos narrativos, 3.573 episódios, 136 cadastros de personagens e 3.573 avaliações, que somam 12.677.418 votos. Cada episódio recebeu a nota e o número de votos publicados pelo IMDb na coleta de 30 de novembro de 2026. Para o vínculo, usamos a série, a temporada e o episódio de \texttt{title.episode}, o título de \texttt{title.basics} e o identificador comum a \texttt{title.ratings}. O campo \texttt{imdb\_id\_episodio} identifica o registro externo e \texttt{data\_coleta} situa a avaliação no tempo. A cobertura é integral no recorte das 21 obras. A quantidade de votos pode mudar em coletas posteriores. \href{https://developer.imdb.com/non-commercial-datasets/}{Documentação do IMDb.}
+
+A revisão da divisão narrativa partiu de 89 blocos. Em \emph{One Piece}, o recorte vai até o episódio 1.085. Em \emph{Attack on Titan}, os dois especiais finais ocupam as posições 88 e 89. Em \emph{Sword Art Online}, quatro recapitulações foram excluídas ao alinhar as temporadas. A divisão pode reunir uma saga, uma temporada ou um especial, segundo a obra. \href{https://one-piece.com/story/}{Guia oficial de One Piece.}
+
+Na tabela de personagens, \texttt{id\_episodio\_estreia} identifica a primeira aparição documentada e \texttt{id\_episodio\_apresentacao} permite registrar uma apresentação posterior. Identidades alternativas se vinculam ao cadastro original por \texttt{id\_personagem\_original}. A fonte e a observação da estreia acompanham o registro. A visão \texttt{vw\_dataset\_analitico\_arcos} agrega as estreias por episódio antes de combinar os dados de avaliação. Assim, a presença de vários estreantes em uma cena preserva o peso de um episódio na média do arco.
+
+A migração substituiu 7.146 avaliações simuladas. Uma segunda migração, no arquivo \texttt{atualizar\_fillers\_datas.sql} da pasta \texttt{banco}, substituiu a classificação dos episódios e as datas de exibição, que ainda vinham do gerador sintético. A classificação passou a seguir as marcações oficiais do MyAnimeList: \emph{Filler}, \emph{Recap} (recapitulação, valor acrescentado à restrição da coluna) ou \emph{Canonico}. A única exceção é a Saga de Asgard de \emph{Cavaleiros do Zodíaco}, história original do anime (episódios 74 a 99) que o MAL não marca e que conta como filler. As datas vêm do MyAnimeList em 3.504 episódios e da Wikipédia nos 69 restantes (68 de \emph{Cavaleiros do Zodíaco} e o especial 76 de \emph{Hajime no Ippo}). A duração dos arcos em dias foi recalculada a partir dessas datas. Cada alteração, com o valor anterior e a fonte, está em \texttt{dados/auditoria/auditoria\_fillers\_datas.csv}. O backup PostgreSQL e as exportações CSV contêm a base atualizada. \href{https://myanimelist.net/anime/21/One_Piece/episode}{Exemplo de lista de episódios do MyAnimeList.}

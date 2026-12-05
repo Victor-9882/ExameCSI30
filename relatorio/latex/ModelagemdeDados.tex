@@ -1,0 +1,72 @@
+\section{Modelagem de Dados}
+
+Para um modelamento correto e eficiente do banco de dados, procurou-se nesta etapa formular precisamente quais entidades, atributos, chaves primárias, chaves estrangeiras e cardinalidade presente em cada um dos elementos neste banco de dados. 
+
+
+\subsection{Representação Gráfica do Modelo de Dados}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{imagens/ModeloRelacional.png}
+    \caption{Modelo relacional inicial do projeto}
+    \label{fig:ModeloRelacional}
+\end{figure}
+
+A figura~\ref{fig:ModeloRelacional} apresenta o modelo relacional implementado no PostgreSQL. O episódio é a tabela central: cada episódio pertence a um arco, foi exibido por uma emissora, pode marcar a estreia de personagens e recebe avaliações, uma por fonte. Na coleta analisada, a única fonte é o IMDb. Todas as relações são do tipo um para muitos.
+
+\subsection{Descrição da Tabela e Atributos}
+
+\begin{table}[H]
+    \centering
+    \small % Reduz levemente a fonte para evitar quebras feias nos nomes das colunas
+    \renewcommand{\arraystretch}{1.4} % Aumenta o espaçamento vertical entre as linhas
+    \begin{tabularx}{\textwidth}{
+        >{\bfseries}l 
+        >{\RaggedRight\arraybackslash}p{2.8cm} 
+        >{\RaggedRight\arraybackslash}p{3.2cm} 
+        >{\RaggedRight\arraybackslash}X
+    }
+        \toprule
+        \textbf{Tabela} & \textbf{Chave Primária (PK)} & \textbf{Chaves Estrangeiras (FK)} & \textbf{Demais Atributos e Tipos} \\
+        \midrule
+        
+        Estudio & \texttt{id\_estudio} (INT) & -- & \texttt{nome} (VARCHAR) \\
+        \midrule
+        
+        Emissora & \texttt{id\_emissora} (INT) & -- & \texttt{nome} (VARCHAR), \texttt{horario\_exibicao} (VARCHAR) \\
+        \midrule
+        
+        Anime & \texttt{id\_anime} (INT) & \texttt{id\_estudio} (INT) & \texttt{titulo} (VARCHAR), \texttt{data\_estreia} (DATE), \texttt{data\_encerramento} (DATE), \texttt{material\_origem} (VARCHAR) \\
+        \midrule
+        
+        Arco & \texttt{id\_arco} (INT) & \texttt{id\_anime} (INT) & \texttt{nome} (VARCHAR), \texttt{tema\_central} (VARCHAR), \texttt{ordem\_cronologica} (INT), \texttt{qtd\_episodios} (INT), \texttt{tempo\_decorrido\_dias} (INT) \\
+        \midrule
+        
+        Episodio & \texttt{id\_episodio} (INT) & \texttt{id\_arco} (INT), \texttt{id\_emissora} (INT) & \texttt{numero\_geral} (INT), \texttt{titulo\_episodio} (VARCHAR), \texttt{data\_exibicao} (DATE), \texttt{tipo\_canonico} (VARCHAR: Canonico, Filler ou Recap; o valor Misto, previsto na restrição, deixou de ser usado) \\
+        \midrule
+        
+        Personagem & \texttt{id\_personagem} (INT) & \texttt{id\_anime} (INT), \texttt{id\_episodio\_estreia} (INT) & \texttt{nome} (VARCHAR), \texttt{faccao} (VARCHAR) \\
+        \midrule
+        
+        Avaliacao\_Publico & \texttt{id\_avaliacao} (INT) & \texttt{id\_episodio} (INT) & \texttt{nota} (DECIMAL), \texttt{num\_votos} (INT), \texttt{fonte} (VARCHAR: IMDb na coleta analisada) \\
+        \bottomrule
+    \end{tabularx}
+    \caption{Estrutura inicial das tabelas. A extensão para auditoria das estreias e rastreabilidade das avaliações é descrita na seção seguinte.}
+    \label{tab:descricao_tabelas}
+\end{table}
+
+
+A tabela ~\ref{tab:descricao_tabelas} descreve as diferentes entidades, juntamente com seus respectivos atributos e chaves, presentes no modelamento do banco de dados.
+
+\subsection{Definição dos Relacionamentos}
+
+Os relacionamentos definidos entre as entidades podem ser definidos da seguinte forma:
+
+\begin{itemize}
+  \item Estúdio -- Anime (1:N): Um estúdio (ex.: Pierrot, Toei Animation, Madhouse, WIT Studio) produz vários animes; cada registro de anime é vinculado a um estúdio principal.
+  \item Anime -- Arco (1:N): Um anime é dividido em vários arcos narrativos sequenciais; cada arco pertence a um único anime.
+  \item Arco -- Episódio (1:N): Um arco é composto por diversos episódios; cada episódio pertence a um único arco.
+  \item Emissora -- Episódio (1:N): Uma emissora exibe vários episódios ao longo da grade; cada episódio registra sua emissora de exibição original.
+  \item Episódio -- Personagem (1:N -- Ligação Cruzada): Um episódio específico pode marcar a primeira aparição de zero, um ou vários personagens; quatro cadastros têm a estreia em aberto. O episódio de apresentação pode ser registrado separadamente. A identidade alternativa aponta para o personagem original.
+  \item Episódio -- Avaliação do Público (1:N): Cada avaliação pertence a um episódio. Na coleta analisada há um registro IMDb por episódio, com identificador externo e data de coleta.
+\end{itemize}

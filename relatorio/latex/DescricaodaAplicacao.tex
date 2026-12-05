@@ -1,0 +1,32 @@
+\section{Descrição da Aplicação}
+
+\subsection{Contexto do Problema}
+
+Como a avaliação dos episódios varia ao longo de uma obra? O projeto reúne a nota publicada e o número de votos de cada episódio no IMDb e os relaciona à divisão narrativa e à estreia dos personagens. A nota resume a avaliação de quem votou. O número de votos mede a participação desse público na plataforma.
+
+A base reúne 21 animes exibidos entre 1986 (\emph{Cavaleiros do Zodíaco}) e 2023 (\emph{Jujutsu Kaisen}), com 3.573 episódios, todos com nota no IMDb, que somam 12,7 milhões de votos. A seleção combina séries longas com muitos fillers, como \emph{One Piece} e \emph{Naruto}, e séries curtas, como \emph{Death Note} e \emph{Steins;Gate}. Cada informação vem de uma fonte pública rastreável: nota e votos dos datasets oficiais do IMDb; marcação de filler e de recapitulação e datas de exibição do MyAnimeList; divisão em arcos e estreias de personagens revisadas com guias e com a Wikipédia, que também completou as datas ausentes no MyAnimeList.
+
+Como as obras têm extensões diferentes, o relatório apresenta tanto as médias por obra e por arco quanto comparações entre episódios do mesmo arco. Cada episódio recebe uma observação na análise, inclusive nas obras mais longas.
+
+\subsection{Mapa Conceitual}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{imagens/MapaConceitual.png}
+    \caption{Mapa Conceitual inicial do projeto}
+    \label{fig:MapaConceitual}
+\end{figure}
+
+A figura ~\ref{fig:MapaConceitual} apresenta o Mapa Conceitual inicialmente formulado na proposta de projeto. Os blocos com borda preta são os conceitos principais do domínio e as setas relações entre eles. Além disso, uma adaptação prática foi feita com o objetivo de se adequar à escassez de dados: a análise usa avaliações e votos do IMDb. O banco carece de medidas históricas comparáveis de audiência de TV para as 21 obras.
+
+\subsection{Requisitos de Recuperação de Informação}
+
+Estrutura-se o banco de dados com o objetivo de conseguir responder a diferentes perguntas (consultas) que permitam medir como a estrutura de uma obra (arco, tipo do episódio, estreias de personagens e época de exibição) se relaciona com a nota e com o número de votos de cada episódio. Entre as perguntas possíveis ao banco de dados, destacam-se:
+
+\begin{itemize}
+  \item Qual é a diferença na nota média entre episódios canônicos e episódios fillers (episódios sem conexão com a história original, sendo acrescentados para dar tempo de produzir a história original), e quais obras sofrem maior queda de avaliação durante blocos de fillers?
+  \item Arcos de história que introduzem um maior número de novos personagens por episódio apresentam notas médias superiores às de arcos com poucas introduções?
+  \item Existe correlação entre a duração de um arco (em número de episódios) e a queda de avaliação do público entre o início e o fim do arco?
+  \item Como a avaliação média evolui ao longo da cronologia de exibição em obras de formatos distintos (ex.: arcos longos contínuos versus temporadas curtas, obras com quedas bruscas em comparação com obras consistentes etc.)?
+  \item A época do ano (trimestre/estação de estreia) ou o estúdio de produção influenciam o volume de votos e a nota média alcançada pelos arcos?
+\end{itemize}
